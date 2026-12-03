@@ -2,7 +2,7 @@
   "format": 1,
   "id": "calc",
   "title": "Calculus",
-  "updated": "2026-11-18",
+  "updated": "2026-12-03",
   "resources": [
     {
       "title": "Khan Academy · AP Calculus AB",
@@ -173,440 +173,1458 @@
       "prompt": "If f″(x) > 0 on an interval, f is concave down there.",
       "isTrue": false,
       "explain": "f″ > 0 means concave up (∪). f″ < 0 means concave down (∩)."
+    },
+    {
+      "id": "calc-f-velocity",
+      "type": "choice",
+      "skill": "Straight-line motion",
+      "prompt": "v(t) = ?",
+      "choices": [
+        "x″(t)",
+        "∫x(t) dt",
+        "x′(t)",
+        "|x(t)|"
+      ],
+      "correct": 2,
+      "explain": "Velocity is the derivative of position."
+    },
+    {
+      "id": "calc-f-accel",
+      "type": "choice",
+      "skill": "Straight-line motion",
+      "prompt": "a(t) = ?",
+      "choices": [
+        "v′(t)",
+        "x′(t)",
+        "|v(t)|",
+        "v(t)/t"
+      ],
+      "correct": 0,
+      "explain": "Acceleration is the derivative of velocity (= x″)."
+    },
+    {
+      "id": "calc-f-speeding-up",
+      "type": "choice",
+      "skill": "Straight-line motion",
+      "prompt": "A particle is speeding up when…",
+      "choices": [
+        "a > 0",
+        "v > 0",
+        "v and a have the same sign",
+        "v = 0"
+      ],
+      "correct": 2,
+      "explain": "Same sign → speeding up; opposite → slowing down."
+    },
+    {
+      "id": "calc-f-direction",
+      "type": "truefalse",
+      "skill": "Straight-line motion",
+      "prompt": "A particle changes direction whenever v(t) = 0.",
+      "isTrue": false,
+      "explain": "v must change sign, not just touch 0."
+    },
+    {
+      "id": "calc-f-units",
+      "type": "choice",
+      "skill": "Derivatives in context",
+      "prompt": "Units of f′(x) = ?",
+      "choices": [
+        "units of f × units of x",
+        "units of f ÷ units of x",
+        "units of x ÷ units of f",
+        "same as f"
+      ],
+      "correct": 1,
+      "explain": "A rate is output per input."
+    },
+    {
+      "id": "calc-f-chain-t",
+      "type": "choice",
+      "skill": "Intro to related rates",
+      "prompt": "d/dt (x²) = ?",
+      "choices": [
+        "2x",
+        "x² · dx/dt",
+        "2 · dx/dt",
+        "2x · dx/dt"
+      ],
+      "correct": 3,
+      "explain": "Chain rule with respect to t."
+    },
+    {
+      "id": "calc-f-linearization",
+      "type": "choice",
+      "skill": "Local linearity & linearization",
+      "prompt": "Linearization of f at a: L(x) = ?",
+      "choices": [
+        "f(a) + f′(a)(x − a)",
+        "f′(a) + f(a)(x − a)",
+        "f(a)(x − a)",
+        "f(x) − f′(a)"
+      ],
+      "correct": 0,
+      "explain": "Tangent line: point-slope form."
+    },
+    {
+      "id": "calc-f-concave-under",
+      "type": "blank",
+      "skill": "Local linearity & linearization",
+      "prompt": "If f″ > 0, the tangent-line estimate is an ___estimate.",
+      "accept": [
+        "under",
+        "underestimate"
+      ],
+      "explain": "Concave up → tangent below the curve."
+    },
+    {
+      "id": "calc-f-lhopital",
+      "type": "multi",
+      "skill": "L'Hôpital's rule",
+      "prompt": "L'Hôpital's rule works for which forms?",
+      "choices": [
+        "0/0",
+        "1/0",
+        "∞/∞",
+        "0/∞"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explain": "Only the indeterminate forms 0/0 and ∞/∞."
+    },
+    {
+      "id": "calc-f-cone",
+      "type": "choice",
+      "skill": "Solving related rates",
+      "prompt": "Volume of a cone?",
+      "choices": [
+        "πr²h",
+        "(1/3)πr²h",
+        "(4/3)πr³",
+        "½πr²h"
+      ],
+      "correct": 1,
+      "explain": "V = (1/3)πr²h."
     }
   ],
   "units": [
     {
-      "id": "calc-u5",
-      "number": 5,
-      "title": "Analyzing functions",
-      "subtitle": "MVT, extrema, increasing/decreasing, concavity, optimization",
-      "color": "orange",
+      "id": "calc-u4",
+      "number": 4,
+      "title": "Contextual applications of derivatives",
+      "subtitle": "Rates in context, motion, related rates, linearization, L'Hôpital",
+      "color": "teal",
       "resources": [
         {
-          "title": "Khan Academy · Unit 5",
-          "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-diff-analytical-applications-new",
-          "subtitle": "Analytical applications of differentiation"
+          "title": "Khan Academy · Unit 4",
+          "subtitle": "Contextual applications of differentiation",
+          "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-contextual-applications-new"
         }
       ],
       "lessons": [
         {
-          "id": "calc-u5-diagnostic",
-          "title": "Unit 5 diagnostic",
+          "id": "calc-u4-diagnostic",
+          "title": "Unit 4 diagnostic",
           "kind": "diagnostic",
           "steps": [
             {
-              "type": "number",
-              "skill": "Mean Value Theorem",
-              "prompt": "f(x) = x² + 2x on [0, 4]. Find the value c guaranteed by the Mean Value Theorem.",
-              "value": 2,
-              "tolerance": 0.001,
-              "hint": "The average rate of change is (f(4) − f(0)) / 4.",
-              "explain": "Average rate = (24 − 0)/4 = 6. f′(c) = 2c + 2 = 6 → c = 2."
-            },
-            {
-              "type": "truefalse",
-              "skill": "Mean Value Theorem",
-              "prompt": "The Mean Value Theorem applies to f(x) = 1/x on [−1, 1].",
-              "isTrue": false,
-              "explain": "1/x isn't continuous at x = 0, which is inside [−1, 1], so the MVT doesn't apply."
-            },
-            {
-              "type": "number",
-              "skill": "Critical points & extrema",
-              "prompt": "Find the critical point of f(x) = x³ − 12x with x > 0.",
-              "value": 2,
-              "tolerance": 0.001,
-              "hint": "Set f′(x) = 0.",
-              "explain": "f′(x) = 3x² − 12 = 0 → x² = 4 → x = 2 (the positive one)."
+              "type": "choice",
+              "prompt": "V(t) is the gallons of water in a tank, t in minutes. What does V′(4) = −3 mean?",
+              "choices": [
+                "At 4 minutes the tank holds 3 gallons less",
+                "At 4 minutes the water is draining at 3 gallons per minute",
+                "After 4 minutes, 3 gallons have drained",
+                "The tank empties in 3 minutes"
+              ],
+              "correct": 1,
+              "explain": "V′ is a **rate**: gallons per minute. Negative means the amount is going down, so it drains at 3 gal/min at t = 4.",
+              "image": "images/calc-u4/dg-tank.png",
+              "alt": "Graph of V(t) decreasing, with a tangent at t = 4",
+              "skill": "Derivatives in context"
             },
             {
               "type": "number",
-              "skill": "Critical points & extrema",
-              "prompt": "What is the absolute maximum value of f(x) = −x² + 4x on [0, 3]?",
-              "value": 4,
-              "tolerance": 0.001,
-              "hint": "Compare f at the endpoints and at the critical point.",
-              "explain": "f′ = −2x + 4 = 0 → x = 2. f(0) = 0, f(2) = 4, f(3) = 3. Max = 4."
+              "prompt": "x(t) = t³ − 6t² + 9t. At what time t > 0 is the particle first at rest?",
+              "value": 1,
+              "tolerance": 0.01,
+              "explain": "v(t) = 3t² − 12t + 9 = 3(t − 1)(t − 3). First zero: **t = 1**.",
+              "image": "images/calc-u4/dg-xt.png",
+              "alt": "Graph of x(t) = t³ − 6t² + 9t from 0 to 4",
+              "skill": "Straight-line motion",
+              "hint": "Set v(t) = x′(t) = 0 and factor."
             },
             {
               "type": "choice",
-              "skill": "First derivative test",
-              "prompt": "f′(x) = x(x − 3). Where is f increasing?",
+              "prompt": "A tank gains water at E(t) and loses it at L(t) gal/hr. At t = 2, E(2) = 12 and L(2) = 15. The water amount is…",
               "choices": [
-                "(−∞, 0) and (3, ∞)",
-                "(0, 3)",
-                "(−∞, 3)",
-                "(0, ∞)"
+                "increasing at 27 gal/hr",
+                "decreasing at 3 gal/hr",
+                "increasing at 3 gal/hr",
+                "decreasing at 15 gal/hr"
+              ],
+              "correct": 1,
+              "explain": "Net rate = in − out = 12 − 15 = −3 gal/hr, so it's **decreasing at 3 gal/hr**.",
+              "image": "images/calc-u4/dg-inout.png",
+              "alt": "Table: E(2) = 12, L(2) = 15",
+              "skill": "Rates of change in context",
+              "hint": "Net rate = rate in − rate out."
+            },
+            {
+              "type": "choice",
+              "prompt": "Differentiate A = πr² with respect to t.",
+              "choices": [
+                "dA/dt = 2πr",
+                "dA/dt = 2πr · dr/dt",
+                "dA/dt = πr² · dr/dt",
+                "dA/dt = 2π · dr/dt"
+              ],
+              "correct": 1,
+              "explain": "Chain rule: d/dt(r²) = 2r · dr/dt. So dA/dt = **2πr · dr/dt**.",
+              "image": "images/calc-u4/dg-circle.png",
+              "alt": "Growing circles with radius r",
+              "skill": "Intro to related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "A 10 ft ladder leans on a wall. The bottom slides away at 2 ft/s. How fast is the top sliding down when the bottom is 6 ft from the wall? (answer as a positive speed)",
+              "value": 1.5,
+              "tolerance": 0.02,
+              "explain": "x² + y² = 100 → 2x·x′ + 2y·y′ = 0. At x = 6, y = 8: 2(6)(2) + 2(8)y′ = 0 → y′ = −1.5. Sliding down at **1.5 ft/s**.",
+              "image": "images/calc-u4/dg-ladder.png",
+              "alt": "Ladder 10 ft, bottom 6 ft from the wall, moving away",
+              "skill": "Solving related rates",
+              "hint": "Pythagoras first, then differentiate with respect to t."
+            },
+            {
+              "type": "number",
+              "prompt": "Use the tangent line to f(x) = √x at x = 4 to estimate √4.1.",
+              "value": 2.025,
+              "tolerance": 0.001,
+              "explain": "f(4) = 2, f′(x) = 1/(2√x) → f′(4) = 1/4. L(4.1) = 2 + ¼(0.1) = **2.025**.",
+              "image": "images/calc-u4/dg-sqrt.png",
+              "alt": "Graph of √x with its tangent at x = 4",
+              "skill": "Local linearity & linearization",
+              "hint": "L(x) = f(a) + f′(a)(x − a)."
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→0 (sin 3x)/x = ?",
+              "value": 3,
+              "tolerance": 0.001,
+              "explain": "0/0 form. L'Hôpital: lim 3cos 3x / 1 = 3·1 = **3**.",
+              "image": "images/calc-u4/dg-sin3x.png",
+              "alt": "Graph of sin(3x)/x approaching 3 at x = 0",
+              "skill": "L'Hôpital's rule",
+              "hint": "Plug in first: what form do you get?"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "If f′(3) = 0, then f(3) = 0.",
+              "isTrue": false,
+              "explain": "f′(3) = 0 means the **rate** is zero (flat tangent), not the value. f(3) can be anything.",
+              "image": "images/calc-u4/dg-flat.png",
+              "alt": "A parabola with its vertex at x = 3, height 5",
+              "skill": "Derivatives in context"
+            },
+            {
+              "type": "choice",
+              "prompt": "v(t) = t² − 5t + 4 and a(t) = 2t − 5. At t = 2 the particle is…",
+              "choices": [
+                "speeding up",
+                "slowing down",
+                "at rest",
+                "changing direction"
               ],
               "correct": 0,
-              "hint": "Test the sign of f′ in each of the three intervals.",
-              "explain": "f′ > 0 when x < 0 (−·− = +) and when x > 3 (+·+ = +); it's negative on (0, 3)."
+              "explain": "v(2) = 4 − 10 + 4 = −2 < 0 and a(2) = −1 < 0. **Same sign → speeding up.**",
+              "image": "images/calc-u4/dg-vt.png",
+              "alt": "Velocity graph v(t) = t² − 5t + 4",
+              "skill": "Straight-line motion",
+              "hint": "Compare the signs of v and a."
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-context",
+          "title": "Derivatives in context",
+          "symbol": "text.bubble",
+          "steps": [
+            {
+              "type": "read",
+              "title": "What f′(a) means",
+              "text": "**f′(a) = the rate of change of f at a.**\n\nUnits of f′ = **(units of f) ÷ (units of input)**.\n\nExample: if h(t) is height in **meters** and t in **seconds**, h′(t) is in **m/s**."
+            },
+            {
+              "type": "read",
+              "title": "The perfect sentence",
+              "text": "AP graders want 4 things:\n\n1. **When** (at t = 3 hours)\n2. **What** (the water level)\n3. **Direction** (rising / falling)\n4. **Rate + units** (2 cm per hour)\n\n*\"At t = 3 hours, the water level is rising at 2 cm per hour.\"*"
             },
             {
               "type": "blank",
-              "skill": "First derivative test",
-              "prompt": "If f′ changes from positive to negative at x = c, f has a local ___ at c.",
+              "prompt": "C(x) is the cost in dollars to make x shirts. The units of C′(x) are dollars per ___.",
               "accept": [
-                "maximum",
-                "max",
-                "local maximum",
-                "relative maximum",
-                "local max",
-                "relative max"
+                "shirt",
+                "shirts",
+                "item"
               ],
-              "explain": "Increasing then decreasing makes a peak: a local maximum."
-            },
-            {
-              "type": "number",
-              "skill": "Concavity & 2nd derivative test",
-              "prompt": "Find the x-coordinate of the inflection point of f(x) = x³ + 3x² − 1.",
-              "value": -1,
-              "tolerance": 0.001,
-              "hint": "Set f″(x) = 0.",
-              "explain": "f″(x) = 6x + 6 = 0 → x = −1, and f″ changes sign there."
+              "explain": "Output ÷ input: dollars ÷ shirts = **dollars per shirt**.",
+              "image": "images/calc-u4/l1-cost.png",
+              "alt": "C(x) in dollars, x in shirts"
             },
             {
               "type": "choice",
-              "skill": "Concavity & 2nd derivative test",
-              "prompt": "f′(2) = 0 and f″(2) = 5. At x = 2, f has…",
+              "prompt": "T(h) is the temperature in °F at altitude h feet. T′(1000) = −0.004. Which sentence is best?",
               "choices": [
-                "A local minimum",
-                "A local maximum",
-                "An inflection point",
-                "Not enough information"
-              ],
-              "correct": 0,
-              "explain": "f″(2) > 0 means concave up at a flat point → local minimum."
-            },
-            {
-              "type": "number",
-              "skill": "Optimization",
-              "prompt": "Two positive numbers add up to 10. What is the largest possible product?",
-              "value": 25,
-              "tolerance": 0.001,
-              "hint": "Call them x and 10 − x, then maximize P(x) = x(10 − x).",
-              "explain": "P′(x) = 10 − 2x = 0 → x = 5. Product = 5 × 5 = 25."
-            }
-          ]
-        },
-        {
-          "id": "calc-u5-mvt",
-          "title": "Mean Value Theorem",
-          "symbol": "chart.xyaxis.line",
-          "steps": [
-            {
-              "type": "read",
-              "title": "Mean Value Theorem",
-              "text": "If f is **continuous on [a, b]** and **differentiable on (a, b)**, then there is at least one c in (a, b) where\n\nf′(c) = (f(b) − f(a)) / (b − a)\n\nIn words: somewhere, the instantaneous rate of change equals the average rate of change."
-            },
-            {
-              "type": "number",
-              "prompt": "f(x) = x² on [1, 3]. What is the average rate of change of f on this interval?",
-              "value": 4,
-              "tolerance": 0.001,
-              "explain": "(f(3) − f(1)) / (3 − 1) = (9 − 1) / 2 = 4."
-            },
-            {
-              "type": "number",
-              "prompt": "For the same f(x) = x² on [1, 3], find the value c that the MVT guarantees.",
-              "value": 2,
-              "tolerance": 0.001,
-              "explain": "f′(c) = 2c = 4, so c = 2, which is inside (1, 3).",
-              "hint": "Set f′(c) equal to the average rate of change you just found."
-            },
-            {
-              "type": "choice",
-              "prompt": "On [−1, 1], for which function is the MVT **not** guaranteed to apply?",
-              "choices": [
-                "f(x) = x³",
-                "f(x) = |x|",
-                "f(x) = sin x",
-                "f(x) = x² + 1"
+                "At 1000 ft the temperature is −0.004 °F",
+                "At 1000 ft the temperature is dropping 0.004 °F per foot of altitude",
+                "The temperature drops 0.004 °F every 1000 ft",
+                "At 1000 ft the temperature is rising 0.004 °F per foot"
               ],
               "correct": 1,
-              "explain": "|x| has a sharp corner at x = 0, so it isn't differentiable on (−1, 1).",
-              "hint": "Which graph has a sharp corner somewhere in (−1, 1)?"
+              "explain": "When (h = 1000 ft), what (temperature), direction (dropping, since negative), rate + units (0.004 °F per foot).",
+              "image": "images/calc-u4/l1-temp.png",
+              "alt": "Temperature decreasing as altitude increases"
+            },
+            {
+              "type": "number",
+              "prompt": "From the table, estimate W′(4) (the rate the weight is changing at t = 4 weeks).",
+              "value": 3,
+              "tolerance": 0.01,
+              "explain": "Use the values around t = 4: (W(6) − W(2)) / (6 − 2) = (70 − 58)/4 = **3 lb per week**.",
+              "unit": "lb/week",
+              "image": "images/calc-u4/l1-table.png",
+              "alt": "Table: t = 0, 2, 6, 9 with W = 50, 58, 70, 75",
+              "hint": "Use the two table points on either side of t = 4."
+            },
+            {
+              "type": "choice",
+              "prompt": "P(t) is a population, t in years. What are the units of P″(t)?",
+              "choices": [
+                "people",
+                "people per year",
+                "people per year²",
+                "years per person"
+              ],
+              "correct": 2,
+              "explain": "Each derivative divides by years again: P′ → people/year, P″ → **people per year²**.",
+              "image": "images/calc-u4/l1-pop.png",
+              "alt": "Population curve growing over years"
             },
             {
               "type": "truefalse",
-              "prompt": "A car drives 120 miles in 2 hours. By the MVT, at some moment its speed was exactly 60 mph.",
+              "prompt": "f′(t) > 0 means f is increasing at t.",
               "isTrue": true,
-              "explain": "Position is continuous and differentiable, so at some instant the velocity equals the average velocity, 120 / 2 = 60 mph."
-            },
-            {
-              "type": "free",
-              "prompt": "Find every value c that satisfies the MVT for f(x) = x³ − x on [0, 2].",
-              "solution": "Average rate: (f(2) − f(0)) / (2 − 0) = (6 − 0) / 2 = 3\n\nf′(x) = 3x² − 1, so set 3c² − 1 = 3 → c² = 4/3 → c = ±2/√3\n\nOnly the positive one is in (0, 2):\n\n**c = 2/√3 ≈ 1.155**",
-              "hint": "Find the average rate first, then solve f′(c) = that number. Keep only c values inside (0, 2)."
+              "explain": "A positive rate means the quantity is going **up** right then.",
+              "image": "images/calc-u4/l1-inc.png",
+              "alt": "Increasing curve with a positive-slope tangent"
             }
           ]
         },
         {
-          "id": "calc-u5-extrema",
-          "title": "Critical points & extrema",
-          "symbol": "mountain.2",
+          "id": "calc-u4-motion",
+          "title": "Straight-line motion",
+          "symbol": "arrow.right",
           "steps": [
             {
               "type": "read",
-              "title": "Critical points",
-              "text": "A **critical point** is an x in the domain of f where f′(x) = 0 or f′(x) doesn't exist.\n\nLocal maximums and minimums can only happen at critical points (or at endpoints)."
+              "title": "Position → velocity → acceleration",
+              "text": "**x(t)** = position\n**v(t) = x′(t)** = velocity\n**a(t) = v′(t) = x″(t)** = acceleration\n\n**Speed = |v(t)|** (no direction)."
             },
             {
               "type": "read",
-              "title": "Extreme Value Theorem",
-              "text": "If f is **continuous on a closed interval [a, b]**, it has an absolute maximum and an absolute minimum there.\n\n**Candidates test:** to find them, evaluate f at every critical point in the interval and at both endpoints. The biggest value is the absolute max, the smallest the absolute min."
+              "title": "Reading the signs",
+              "text": "• **v = 0** → at rest\n• **v > 0** → moving right (or up)\n• **v < 0** → moving left (or down)\n• **Changes direction** when v **changes sign**\n• **Speeding up** when v and a have the **same sign**; slowing down when opposite."
+            },
+            {
+              "type": "choice",
+              "prompt": "x(t) = t³ − 6t² + 9t. What is v(t)?",
+              "choices": [
+                "3t² − 12t + 9",
+                "3t² − 6t + 9",
+                "6t − 12",
+                "t² − 6t + 9"
+              ],
+              "correct": 0,
+              "explain": "Power rule on each term: 3t² − 12t + 9.",
+              "image": "images/calc-u4/l2-x.png",
+              "alt": "Position graph x(t) = t³ − 6t² + 9t"
             },
             {
               "type": "number",
-              "prompt": "Find the critical point of f(x) = x² − 6x + 5.",
+              "prompt": "Same particle. When (t > 1) is it at rest again?",
               "value": 3,
-              "tolerance": 0.001,
-              "explain": "f′(x) = 2x − 6 = 0 → x = 3."
+              "tolerance": 0.01,
+              "explain": "v = 3(t − 1)(t − 3) = 0 → t = 1 or **t = 3**.",
+              "image": "images/calc-u4/l2-v.png",
+              "alt": "Velocity 3t² − 12t + 9 crossing zero twice",
+              "hint": "Factor out 3 first."
+            },
+            {
+              "type": "choice",
+              "prompt": "Same particle. On which interval is it moving **left**?",
+              "choices": [
+                "0 < t < 1",
+                "1 < t < 3",
+                "t > 3",
+                "it never moves left"
+              ],
+              "correct": 1,
+              "explain": "Left means v < 0. v = 3(t − 1)(t − 3) is negative **between 1 and 3**.",
+              "image": "images/calc-u4/l2-v2.png",
+              "alt": "Velocity graph below the axis between t = 1 and t = 3"
+            },
+            {
+              "type": "choice",
+              "prompt": "Same particle at t = 1.5: v = −2.25, a = 6(1.5) − 12 = −3. It is…",
+              "choices": [
+                "speeding up",
+                "slowing down",
+                "at rest",
+                "moving right"
+              ],
+              "correct": 0,
+              "explain": "v < 0 and a < 0: **same sign → speeding up** (moving left faster).",
+              "image": "images/calc-u4/l2-signs.png",
+              "alt": "v(1.5) = −2.25 and a(1.5) = −3"
             },
             {
               "type": "multi",
-              "prompt": "Which are critical points of f(x) = x³ − 3x?",
+              "prompt": "v(t) = t² − 5t + 4 (graph). Select every interval where the particle is **speeding up**. (a(t) = 2t − 5)",
               "choices": [
-                "x = −3",
-                "x = −1",
-                "x = 0",
-                "x = 1",
-                "x = 3"
+                "0 < t < 1",
+                "1 < t < 2.5",
+                "2.5 < t < 4",
+                "4 < t < 5"
               ],
               "answers": [
                 1,
                 3
               ],
-              "explain": "f′(x) = 3x² − 3 = 3(x − 1)(x + 1) = 0 → x = ±1.",
-              "hint": "Factor f′(x) = 3x² − 3."
+              "explain": "Zeros of v: 1, 4. Zero of a: 2.5.\n(0,1): v+, a− slow\n(1,2.5): v−, a− **speed up**\n(2.5,4): v−, a+ slow\n(4,5): v+, a+ **speed up**",
+              "image": "images/calc-u4/l2-vgraph.png",
+              "alt": "Velocity parabola t² − 5t + 4 with marks at 1, 2.5 and 4",
+              "hint": "Find where v = 0 and where a = 0, then check signs on each piece."
             },
             {
               "type": "number",
-              "prompt": "What is the absolute **maximum value** of f(x) = x³ − 3x on [0, 2]?",
-              "value": 2,
-              "tolerance": 0.001,
-              "explain": "Candidates: f(0) = 0, f(1) = −2 (critical point), f(2) = 8 − 6 = 2. The largest is 2.",
-              "hint": "Plug in the endpoints 0 and 2 and the critical point x = 1, then compare."
+              "prompt": "**[Calculator active · NumWorks]**\nv(t) = 2 sin(t²) for 0 < t < 3. At what time does the particle **first** change direction?",
+              "value": 1.7725,
+              "tolerance": 0.005,
+              "explain": "v changes sign when sin(t²) = 0 → t² = π → t = √π ≈ **1.772**.\n\nNumWorks: Grapher → type v(t) → Graph → Calculate → Zeros.",
+              "image": "images/calc-u4/l2-sin.png",
+              "alt": "Graph of v(t) = 2 sin(t²) on 0 to 3",
+              "hint": "Graph v(t) and find the first zero where the graph crosses (not just touches)."
             },
             {
               "type": "number",
-              "prompt": "What is the absolute **minimum value** of f(x) = x³ − 3x on [0, 2]?",
-              "value": -2,
-              "tolerance": 0.001,
-              "explain": "From the same candidates, the smallest is f(1) = −2."
-            },
-            {
-              "type": "truefalse",
-              "prompt": "Every critical point is a local maximum or a local minimum.",
-              "isTrue": false,
-              "explain": "f(x) = x³ has f′(0) = 0, but it keeps increasing through x = 0, so there's no max or min there."
+              "prompt": "**[Calculator active · NumWorks]**\nUsing v(t) = 2 sin(t²) on 0 < t < 3, find the speed at t = 2.",
+              "value": 1.5136,
+              "tolerance": 0.01,
+              "explain": "v(2) = 2 sin 4 ≈ -1.514. Speed = |v| ≈ **1.514**.\n\nRadian mode!",
+              "image": "images/calc-u4/l2-sin2.png",
+              "alt": "Graph of 2 sin(t²) marked at t = 2",
+              "hint": "Speed is the absolute value of velocity. Calculator in radians."
             }
           ]
         },
         {
-          "id": "calc-u5-increasing",
-          "title": "First derivative test",
-          "symbol": "arrow.up.right",
+          "id": "calc-u4-applied-rates",
+          "title": "Rates of change in context",
+          "symbol": "drop",
           "steps": [
             {
               "type": "read",
-              "title": "Increasing and decreasing",
-              "text": "If f′(x) > 0 on an interval, f is **increasing** there.\nIf f′(x) < 0, f is **decreasing**.\n\nTo find the intervals: find the critical points, then test the sign of f′ between them."
+              "title": "Same idea, new costume",
+              "text": "Any quantity changing over time works like motion:\n\n• water in a tank (gal, gal/min)\n• population (people, people/yr)\n• cost (dollars, dollars per item)\n\n**Sign of the rate → increasing or decreasing.**"
             },
             {
               "type": "read",
-              "title": "First derivative test",
-              "text": "At a critical point c:\n\n• f′ changes from **+ to −** → local **max**\n• f′ changes from **− to +** → local **min**\n• f′ doesn't change sign → neither"
+              "title": "Rate in − rate out",
+              "text": "If water enters at E(t) and leaves at L(t):\n\n**net rate = E(t) − L(t)**\n\nPositive → amount increasing. Negative → decreasing."
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]**\nWater enters a pond at R(t) = 20 + 5 sin(t/2) gal/hr. Find R′(3) (how fast the inflow rate itself is changing).",
+              "value": 0.1768,
+              "tolerance": 0.005,
+              "explain": "R′(t) = 5·cos(t/2)·½ = 2.5 cos(t/2). R′(3) = 2.5 cos 1.5 ≈ **0.177 gal/hr²**.\n\nNumWorks: Calculation app → Toolbox → Analysis → Derivative: diff(f(x), x, a).",
+              "unit": "gal/hr²",
+              "image": "images/calc-u4/l3-R.png",
+              "alt": "Graph of R(t) = 20 + 5 sin(t/2)",
+              "hint": "Chain rule on sin(t/2), or use diff() on the calculator."
+            },
+            {
+              "type": "number",
+              "prompt": "C(x) = 0.02x² + 5x + 300 dollars for x items. Find C′(100).",
+              "value": 9,
+              "tolerance": 0.01,
+              "explain": "C′(x) = 0.04x + 5 → C′(100) = 4 + 5 = **9 dollars per item**.",
+              "unit": "$/item",
+              "image": "images/calc-u4/l3-C.png",
+              "alt": "Cost curve C(x)"
             },
             {
               "type": "choice",
-              "prompt": "f′(x) = (x − 2)(x + 1). On which interval is f decreasing?",
+              "prompt": "C′(100) = 9 means…",
               "choices": [
-                "(−∞, −1)",
-                "(−1, 2)",
-                "(2, ∞)",
-                "(−∞, 2)"
+                "100 items cost $9",
+                "making the 101st item costs about $9",
+                "the average cost is $9",
+                "cost goes down $9 per item"
               ],
               "correct": 1,
-              "explain": "Test x = 0: (0 − 2)(0 + 1) = −2 < 0. f′ is negative only between the roots, on (−1, 2).",
-              "hint": "Pick a test number between the roots, like x = 0, and check the sign of f′."
+              "explain": "The rate at x = 100 ≈ the extra cost of **one more** item.",
+              "image": "images/calc-u4/l3-card.png",
+              "alt": "C′(100) = 9 dollars per item"
             },
             {
               "type": "number",
-              "prompt": "With f′(x) = (x − 2)(x + 1), at what x does f have a local **maximum**?",
-              "value": -1,
-              "tolerance": 0.001,
-              "explain": "f′ goes from + (left of −1) to − (between −1 and 2), so there's a local max at x = −1.",
-              "hint": "Where does f′ switch from positive to negative?"
+              "prompt": "**[Calculator active · NumWorks]**\nP(t) = 500e^(0.03t) bacteria, t in hours. How fast is the population growing at t = 10?",
+              "value": 20.2479,
+              "tolerance": 0.05,
+              "explain": "P′(t) = 15e^(0.03t). P′(10) = 15e^0.3 ≈ **20.25 bacteria/hr**.\n\nNumWorks: Calculation app → Toolbox → Analysis → Derivative: diff(f(x), x, a).",
+              "unit": "per hr",
+              "image": "images/calc-u4/l3-P.png",
+              "alt": "Exponential growth P(t) = 500e^(0.03t)",
+              "hint": "d/dt e^(kt) = k·e^(kt)."
+            },
+            {
+              "type": "choice",
+              "prompt": "Water amount A(t). In: E(5) = 30 gal/hr. Out: L(5) = 22 gal/hr. At t = 5, A is…",
+              "choices": [
+                "increasing at 8 gal/hr",
+                "decreasing at 8 gal/hr",
+                "increasing at 52 gal/hr",
+                "not changing"
+              ],
+              "correct": 0,
+              "explain": "A′(5) = 30 − 22 = **+8 gal/hr → increasing**.",
+              "image": "images/calc-u4/l3-inout.png",
+              "alt": "Table: E(5) = 30, L(5) = 22"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-mini-quiz-1",
+          "title": "Mini quiz 1: context & motion",
+          "kind": "quiz",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "s(t) = distance in miles a car has driven, t in hours. s′(2) = 55 means…",
+              "choices": [
+                "at 2 hr the car has gone 55 mi",
+                "at 2 hr the car is going 55 mph",
+                "the car averages 55 mph for 2 hr",
+                "the car speeds up 55 mph"
+              ],
+              "correct": 1,
+              "explain": "s′ = rate of distance = speed in **miles per hour** at that instant.",
+              "image": "images/calc-u4/qa-s.png",
+              "alt": "Distance curve s(t) with tangent at t = 2",
+              "skill": "Derivatives in context"
             },
             {
               "type": "number",
-              "prompt": "With the same f′(x) = (x − 2)(x + 1), at what x does f have a local **minimum**?",
+              "prompt": "x(t) = 2t³ − 9t² + 12t. Find the acceleration at t = 2.",
+              "value": 6,
+              "tolerance": 0.01,
+              "explain": "v = 6t² − 18t + 12, a = 12t − 18. a(2) = **6**.",
+              "image": "images/calc-u4/qa-x.png",
+              "alt": "Position graph of 2t³ − 9t² + 12t",
+              "skill": "Straight-line motion",
+              "hint": "Differentiate twice."
+            },
+            {
+              "type": "multi",
+              "prompt": "x(t) = 2t³ − 9t² + 12t, so v(t) = 6(t − 1)(t − 2). Select all true statements.",
+              "choices": [
+                "At rest at t = 1 and t = 2",
+                "Moves left on 1 < t < 2",
+                "Moves left on t > 2",
+                "Changes direction twice"
+              ],
+              "answers": [
+                0,
+                1,
+                3
+              ],
+              "explain": "v = 0 at 1, 2. v < 0 between them (left), positive outside, so it changes direction at both.",
+              "image": "images/calc-u4/qa-v.png",
+              "alt": "Velocity 6(t−1)(t−2)",
+              "skill": "Straight-line motion"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "If v(4) = −3 and a(4) = 2, the particle is speeding up at t = 4.",
+              "isTrue": false,
+              "explain": "Opposite signs → **slowing down**.",
+              "image": "images/calc-u4/qa-sign.png",
+              "alt": "v(4) = −3 and a(4) = 2",
+              "skill": "Straight-line motion"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]**\nA tank drains at r(t) = 10·ln(t + 2) liters/min. How fast is the drain rate changing at t = 3?",
               "value": 2,
-              "tolerance": 0.001,
-              "explain": "f′ goes from − to + at x = 2."
+              "tolerance": 0.01,
+              "explain": "r′(t) = 10/(t + 2). r′(3) = 10/5 = **2 L/min²**.",
+              "image": "images/calc-u4/qa-r.png",
+              "alt": "Graph of 10 ln(t + 2)",
+              "skill": "Rates of change in context",
+              "hint": "d/dt ln(u) = u′/u."
             },
             {
               "type": "blank",
-              "prompt": "If f′ changes from negative to positive at x = c, then f has a local ___ at c.",
+              "prompt": "If f(t) is in kilometers and t in hours, f′(t) is in km per ___.",
               "accept": [
-                "minimum",
-                "min",
-                "local minimum",
-                "relative minimum",
-                "local min",
-                "relative min"
+                "hour",
+                "hr",
+                "h"
               ],
-              "explain": "Decreasing then increasing makes a valley: a local minimum."
-            }
-          ]
-        },
-        {
-          "id": "calc-u5-concavity",
-          "title": "Concavity & 2nd derivative test",
-          "symbol": "point.topleft.down.to.point.bottomright.curvepath",
-          "steps": [
-            {
-              "type": "read",
-              "title": "Concavity",
-              "text": "If f″(x) > 0, f is **concave up** (f′ is increasing, shaped like ∪).\nIf f″(x) < 0, f is **concave down** (shaped like ∩).\n\nAn **inflection point** is where f″ changes sign (and f is continuous)."
+              "explain": "Output ÷ input.",
+              "image": "images/calc-u4/qa-units.png",
+              "alt": "f in km, t in hours",
+              "skill": "Derivatives in context"
             },
             {
-              "type": "read",
-              "title": "Second derivative test",
-              "text": "If f′(c) = 0:\n\n• f″(c) > 0 → local **min**\n• f″(c) < 0 → local **max**\n• f″(c) = 0 → the test tells you nothing; use the first derivative test"
+              "type": "choice",
+              "prompt": "H(t) = water height in cm. H′(6) = −1.2. Best interpretation?",
+              "choices": [
+                "At 6 min height is −1.2 cm",
+                "At t = 6, the height is falling 1.2 cm per unit of time",
+                "Height falls 6 cm",
+                "Height rises 1.2 cm/min"
+              ],
+              "correct": 1,
+              "explain": "Negative rate → falling; units cm per time unit.",
+              "image": "images/calc-u4/qa-H.png",
+              "alt": "Decreasing water height curve",
+              "skill": "Derivatives in context"
             },
             {
               "type": "number",
-              "prompt": "Find the x-coordinate of the inflection point of f(x) = x³ − 6x² + 5.",
-              "value": 2,
-              "tolerance": 0.001,
-              "explain": "f′ = 3x² − 12x, f″ = 6x − 12 = 0 → x = 2, and f″ changes sign there.",
-              "hint": "Take the derivative twice and set f″(x) = 0."
-            },
-            {
-              "type": "choice",
-              "prompt": "For f(x) = x³ − 6x² + 5, on x < 2 the graph is…",
-              "choices": [
-                "Concave up",
-                "Concave down",
-                "Linear",
-                "Can't tell"
-              ],
-              "correct": 1,
-              "explain": "f″(x) = 6x − 12 < 0 when x < 2."
-            },
-            {
-              "type": "choice",
-              "prompt": "f′(3) = 0 and f″(3) = −4. At x = 3, f has…",
-              "choices": [
-                "A local minimum",
-                "A local maximum",
-                "An inflection point",
-                "Not enough information"
-              ],
-              "correct": 1,
-              "explain": "Second derivative test: f′(3) = 0 and f″(3) < 0 (concave down) → local max."
-            },
-            {
-              "type": "truefalse",
-              "prompt": "If f″(c) = 0, then f has an inflection point at c.",
-              "isTrue": false,
-              "explain": "f(x) = x⁴ has f″(0) = 0, but it's concave up on both sides, so no inflection point. f″ has to change sign."
-            },
-            {
-              "type": "free",
-              "prompt": "Find and classify the critical points of f(x) = 2x³ − 3x² − 12x using the second derivative test.",
-              "solution": "f′(x) = 6x² − 6x − 12 = 6(x − 2)(x + 1) → critical points x = 2 and x = −1\n\nf″(x) = 12x − 6\n\nf″(2) = 18 > 0 → **local min** at x = 2, f(2) = 16 − 12 − 24 = −20\n\nf″(−1) = −18 < 0 → **local max** at x = −1, f(−1) = −2 − 3 + 12 = 7",
-              "hint": "Solve f′(x) = 0 first, then plug each x into f″."
+              "prompt": "Gas enters at 40 L/min and leaks out at 0.5t L/min. At t = 20 min, how fast is the gas amount changing?",
+              "value": 30,
+              "tolerance": 0.01,
+              "explain": "Net = 40 − 0.5(20) = **30 L/min**.",
+              "unit": "L/min",
+              "image": "images/calc-u4/qa-gas.png",
+              "alt": "In 40 L/min, out 0.5t",
+              "skill": "Rates of change in context",
+              "hint": "In − out at t = 20."
             }
           ]
         },
         {
-          "id": "calc-u5-quiz",
-          "title": "Unit 5 quiz",
+          "id": "calc-u4-intro-related-rates",
+          "title": "Intro to related rates",
+          "symbol": "link",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Everything depends on t",
+              "text": "In related rates, **every changing quantity is a function of time t**.\n\nSo when you differentiate with respect to t, the chain rule tacks on a rate:\n\n**d/dt (x²) = 2x · dx/dt**"
+            },
+            {
+              "type": "read",
+              "title": "Quick rules",
+              "text": "• d/dt (r³) = 3r² · dr/dt\n• d/dt (xy) = x·dy/dt + y·dx/dt (product rule)\n• d/dt (constant) = 0\n\n**Plug in numbers only AFTER differentiating.**"
+            },
+            {
+              "type": "choice",
+              "prompt": "d/dt (r²) = ?",
+              "choices": [
+                "2r",
+                "2r · dr/dt",
+                "r² · dr/dt",
+                "2 · dr/dt"
+              ],
+              "correct": 1,
+              "explain": "Chain rule: 2r times the inside rate dr/dt.",
+              "image": "images/calc-u4/l4-r.png",
+              "alt": "Circle with radius r"
+            },
+            {
+              "type": "choice",
+              "prompt": "V = (4/3)πr³. Find dV/dt.",
+              "choices": [
+                "4πr²",
+                "4πr² · dr/dt",
+                "(4/3)πr² · dr/dt",
+                "4πr · dr/dt"
+              ],
+              "correct": 1,
+              "explain": "(4/3)π · 3r² · dr/dt = **4πr² · dr/dt**.",
+              "image": "images/calc-u4/l4-sphere.png",
+              "alt": "Sphere with radius r"
+            },
+            {
+              "type": "number",
+              "prompt": "x² + y² = 25. When x = 3, y = 4 and dx/dt = 2. Find dy/dt.",
+              "value": -1.5,
+              "tolerance": 0.01,
+              "explain": "2x·x′ + 2y·y′ = 0 → 2(3)(2) + 2(4)y′ = 0 → y′ = −12/8 = **−1.5**.",
+              "image": "images/calc-u4/l4-circ.png",
+              "alt": "Circle x² + y² = 25 with point (3, 4)",
+              "hint": "Differentiate both sides with respect to t."
+            },
+            {
+              "type": "number",
+              "prompt": "xy = 12. When x = 3, dx/dt = 2. Find dy/dt.",
+              "value": -2.6667,
+              "tolerance": 0.01,
+              "explain": "y = 4. Product rule: x·y′ + y·x′ = 0 → 3y′ + 8 = 0 → y′ = **−8/3 ≈ −2.667**.",
+              "image": "images/calc-u4/l4-hyp.png",
+              "alt": "Hyperbola xy = 12 with point (3, 4)",
+              "hint": "Find y first, then use the product rule."
+            },
+            {
+              "type": "truefalse",
+              "prompt": "A ladder's length stays 10 ft, so d/dt (10²) = 0.",
+              "isTrue": true,
+              "explain": "Constants don't change → derivative 0.",
+              "image": "images/calc-u4/l4-ladder.png",
+              "alt": "10 ft ladder against a wall"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-related-rates",
+          "title": "Solving related rates",
+          "symbol": "triangle",
+          "steps": [
+            {
+              "type": "read",
+              "title": "The 5-step recipe",
+              "text": "1. **Draw** and label.\n2. List what's **given** (rates) and what you **want**.\n3. Write an **equation** linking the variables.\n4. **Differentiate** with respect to t.\n5. **Plug in** the moment's numbers and solve."
+            },
+            {
+              "type": "read",
+              "title": "Common shapes",
+              "text": "• Ladder / distance: **x² + y² = z²**\n• Circle: **A = πr²**\n• Sphere: **V = (4/3)πr³**\n• Cone: **V = (1/3)πr²h** (use similar triangles to remove r)"
+            },
+            {
+              "type": "number",
+              "prompt": "A 13 ft ladder slides; the bottom moves away at 3 ft/s. How fast is the top falling when the bottom is 5 ft out? (positive speed)",
+              "value": 1.25,
+              "tolerance": 0.01,
+              "explain": "y = 12. 2(5)(3) + 2(12)y′ = 0 → y′ = −30/24 = −1.25. Falling at **1.25 ft/s**.",
+              "unit": "ft/s",
+              "image": "images/calc-u4/l5-ladder.png",
+              "alt": "13 ft ladder, bottom 5 ft from the wall",
+              "hint": "Find y with Pythagoras first."
+            },
+            {
+              "type": "number",
+              "prompt": "A ripple's radius grows at 3 cm/s. How fast is the area growing when r = 10 cm? (decimal)",
+              "value": 188.4956,
+              "tolerance": 0.5,
+              "explain": "dA/dt = 2πr · dr/dt = 2π(10)(3) = 60π ≈ **188.5 cm²/s**.",
+              "unit": "cm²/s",
+              "image": "images/calc-u4/l5-ripple.png",
+              "alt": "Ripples with radius r"
+            },
+            {
+              "type": "number",
+              "prompt": "Air fills a balloon at 100 cm³/s. How fast is the radius growing when r = 5 cm?",
+              "value": 0.3183,
+              "tolerance": 0.005,
+              "explain": "100 = 4π(5²) · dr/dt → dr/dt = 100/(100π) = 1/π ≈ **0.318 cm/s**.",
+              "unit": "cm/s",
+              "image": "images/calc-u4/l5-balloon.png",
+              "alt": "Balloon sphere",
+              "hint": "dV/dt = 4πr² · dr/dt."
+            },
+            {
+              "type": "number",
+              "prompt": "Water pours into an upside-down cone (radius 4 ft, height 12 ft) at 2 ft³/min. How fast is the depth rising when h = 6 ft?",
+              "value": 0.1592,
+              "tolerance": 0.003,
+              "explain": "Similar triangles: r = h/3. V = (1/3)π(h/3)²h = πh³/27.\ndV/dt = (πh²/9) dh/dt → 2 = (36π/9) dh/dt = 4π dh/dt → dh/dt = 1/(2π) ≈ **0.159 ft/min**.",
+              "unit": "ft/min",
+              "image": "images/calc-u4/l5-cone.png",
+              "alt": "Inverted cone, radius 4, height 12, water depth h",
+              "hint": "Use r/h = 4/12 to write V with only h."
+            },
+            {
+              "type": "number",
+              "prompt": "Car A drives north at 60 mph, car B east at 45 mph, from the same spot. After 2 hours, how fast is the distance between them growing?",
+              "value": 75,
+              "tolerance": 0.1,
+              "explain": "y = 120, x = 90, z = 150. z·z′ = x·x′ + y·y′ → 150z′ = 90(45) + 120(60) = 11250 → z′ = **75 mph**.",
+              "unit": "mph",
+              "image": "images/calc-u4/l5-cars.png",
+              "alt": "Right triangle: north 120 mi, east 90 mi, distance z",
+              "hint": "x² + y² = z², then divide by 2."
+            },
+            {
+              "type": "free",
+              "prompt": "A 6 ft person walks away from a 15 ft lamppost at 5 ft/s. How fast is the **tip** of the shadow moving?",
+              "solution": "Similar triangles: 15/(x + s) = 6/s → 15s = 6x + 6s → s = (2/3)x.\n\nTip position = x + s = (5/3)x.\n\nd/dt = (5/3)(5) = **25/3 ≈ 8.33 ft/s**.",
+              "image": "images/calc-u4/l5-shadow.png",
+              "alt": "Lamppost 15 ft, person 6 ft at distance x, shadow length s",
+              "hint": "Set up similar triangles between the lamp and the person."
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-mini-quiz-2",
+          "title": "Mini quiz 2: related rates",
+          "kind": "quiz",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "V = s³ (a cube). dV/dt = ?",
+              "choices": [
+                "3s²",
+                "3s² · ds/dt",
+                "s² · ds/dt",
+                "3s · ds/dt"
+              ],
+              "correct": 1,
+              "explain": "Chain rule.",
+              "image": "images/calc-u4/qb-cube.png",
+              "alt": "Cube V = s³",
+              "skill": "Intro to related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "x² + y² = 100. x = 6, y = 8, dy/dt = −3. Find dx/dt.",
+              "value": 4,
+              "tolerance": 0.01,
+              "explain": "2(6)x′ + 2(8)(−3) = 0 → 12x′ = 48 → x′ = **4**.",
+              "image": "images/calc-u4/qb-circ.png",
+              "alt": "Circle radius 10 with point (6, 8)",
+              "skill": "Intro to related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "A circle's area grows at 20 cm²/s. How fast is r growing when r = 2 cm?",
+              "value": 1.5915,
+              "tolerance": 0.005,
+              "explain": "20 = 2π(2) r′ → r′ = 5/π ≈ **1.592 cm/s**.",
+              "unit": "cm/s",
+              "image": "images/calc-u4/qb-circle.png",
+              "alt": "Circle radius 2",
+              "skill": "Solving related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "A 25 ft ladder: the top slides down at 1 ft/s. How fast is the bottom moving when the top is 7 ft high?",
+              "value": 0.2917,
+              "tolerance": 0.003,
+              "explain": "x = 24. 2(24)x′ + 2(7)(−1) = 0 → x′ = 7/24 ≈ **0.292 ft/s**.",
+              "unit": "ft/s",
+              "image": "images/calc-u4/qb-ladder.png",
+              "alt": "25 ft ladder, base 24 ft",
+              "skill": "Solving related rates",
+              "hint": "dy/dt is negative because the top is falling."
+            },
+            {
+              "type": "number",
+              "prompt": "A sphere's radius grows at 0.5 in/s. dV/dt when r = 3?",
+              "value": 56.5487,
+              "tolerance": 0.2,
+              "explain": "4π(9)(0.5) = 18π ≈ **56.55 in³/s**.",
+              "unit": "in³/s",
+              "image": "images/calc-u4/qb-sphere.png",
+              "alt": "Sphere radius 3",
+              "skill": "Solving related rates"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "In related rates, you should plug in the given numbers before you differentiate.",
+              "isTrue": false,
+              "explain": "Plugging in first turns variables into constants, so their rates vanish. **Differentiate first.**",
+              "image": "images/calc-u4/qb-order.png",
+              "alt": "Differentiate then plug in",
+              "skill": "Intro to related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "Two ships leave a port: one north at 20 km/h, the other east at 15 km/h. Rate of distance change after 1 hour?",
+              "value": 25,
+              "tolerance": 0.05,
+              "explain": "y = 20, x = 15, z = 25. 25z′ = 15(15) + 20(20) = 625 → z′ = **25 km/h**.",
+              "unit": "km/h",
+              "image": "images/calc-u4/qb-ships.png",
+              "alt": "Right triangle 20 north, 15 east",
+              "skill": "Solving related rates"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-linearization",
+          "title": "Local linearity & linearization",
+          "symbol": "chart.xyaxis.line",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Zoom in → it's a line",
+              "text": "Near x = a, a smooth curve looks like its tangent line. So use the tangent line to estimate:\n\n**L(x) = f(a) + f′(a)(x − a)**",
+              "image": "images/calc-u4/l6-zoom.png",
+              "alt": "Curve with tangent line touching at a point"
+            },
+            {
+              "type": "read",
+              "title": "Over or under?",
+              "text": "• **Concave up** (f″ > 0): tangent sits **below** the curve → **underestimate**\n• **Concave down** (f″ < 0): tangent sits **above** → **overestimate**"
+            },
+            {
+              "type": "choice",
+              "prompt": "Tangent line to f(x) = x³ at x = 2?",
+              "choices": [
+                "y = 8 + 12(x − 2)",
+                "y = 8 + 6(x − 2)",
+                "y = 12 + 8(x − 2)",
+                "y = 3x²"
+              ],
+              "correct": 0,
+              "explain": "f(2) = 8, f′(x) = 3x² → f′(2) = 12.",
+              "image": "images/calc-u4/l6-cube.png",
+              "alt": "x³ with tangent at x = 2"
+            },
+            {
+              "type": "number",
+              "prompt": "f(3) = 5 and f′(3) = −2. Estimate f(3.2).",
+              "value": 4.6,
+              "tolerance": 0.001,
+              "explain": "L = 5 − 2(0.2) = **4.6**.",
+              "image": "images/calc-u4/l6-est.png",
+              "alt": "Decreasing curve with tangent at x = 3",
+              "hint": "L(x) = f(a) + f′(a)(x − a)."
+            },
+            {
+              "type": "choice",
+              "prompt": "f″(x) > 0 near x = a. The tangent-line estimate is…",
+              "choices": [
+                "an overestimate",
+                "an underestimate",
+                "exact",
+                "can't tell"
+              ],
+              "correct": 1,
+              "explain": "Concave up → curve bends above the tangent → **underestimate**.",
+              "image": "images/calc-u4/l6-up.png",
+              "alt": "Concave up curve with tangent below it"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]**\nUse the tangent line to f(x) = ln(x² + 1) at x = 1 to estimate f(1.2).",
+              "value": 0.8931,
+              "tolerance": 0.005,
+              "explain": "f(1) = ln 2 ≈ 0.6931. f′(x) = 2x/(x² + 1) → f′(1) = 1.\nL(1.2) = 0.6931 + 1(0.2) ≈ **0.8931**.",
+              "image": "images/calc-u4/l6-ln.png",
+              "alt": "ln(x² + 1) with tangent at x = 1",
+              "hint": "You need ln 2 as a decimal."
+            },
+            {
+              "type": "number",
+              "prompt": "Estimate √26 using f(x) = √x at x = 25. (3 decimals)",
+              "value": 5.1,
+              "tolerance": 0.001,
+              "explain": "f(25) = 5, f′(25) = 1/10. L = 5 + 0.1(1) = **5.1**.",
+              "image": "images/calc-u4/l6-sqrt.png",
+              "alt": "√x with tangent at 25"
+            },
+            {
+              "type": "free",
+              "prompt": "The table gives f and f′. (a) Write the tangent line at x = 2. (b) Estimate f(2.1). (c) f″(x) < 0 for all x. Is (b) over or under?",
+              "solution": "(a) L(x) = 7 + 3(x − 2)\n\n(b) L(2.1) = 7 + 0.3 = **7.3**\n\n(c) f″ < 0 → concave down → tangent above curve → **overestimate**.",
+              "image": "images/calc-u4/l6-tab.png",
+              "alt": "Table: f(2) = 7, f′(2) = 3"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-lhopital",
+          "title": "L'Hôpital's rule",
+          "symbol": "function",
+          "steps": [
+            {
+              "type": "read",
+              "title": "When to use it",
+              "text": "If plugging in gives **0/0** or **∞/∞**, then\n\n**lim f(x)/g(x) = lim f′(x)/g′(x)**\n\nDerivative of the top over derivative of the bottom — **NOT** the quotient rule."
+            },
+            {
+              "type": "read",
+              "title": "On the FRQ",
+              "text": "You must **show** the form first:\n\n\"lim f(x) = 0 and lim g(x) = 0, so by L'Hôpital's rule…\"\n\nNo indeterminate form → **can't** use it."
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→0 (1 − cos x)/x² = ?",
+              "value": 0.5,
+              "tolerance": 0.001,
+              "explain": "0/0 → sin x / 2x → still 0/0 → cos x / 2 → **1/2**.",
+              "image": "images/calc-u4/l7-cos.png",
+              "alt": "Graph of (1 − cos x)/x² approaching 0.5",
+              "hint": "You may need L'Hôpital twice."
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→∞ x²/eˣ = ?",
+              "value": 0,
+              "tolerance": 0.001,
+              "explain": "∞/∞ → 2x/eˣ → ∞/∞ → 2/eˣ → **0**.",
+              "image": "images/calc-u4/l7-exp.png",
+              "alt": "x²/eˣ going to 0",
+              "hint": "Keep going until the top isn't ∞."
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→1 (ln x)/(x − 1) = ?",
+              "value": 1,
+              "tolerance": 0.001,
+              "explain": "0/0 → (1/x)/1 → **1**.",
+              "image": "images/calc-u4/l7-ln.png",
+              "alt": "ln(x)/(x − 1) near x = 1"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "You can use L'Hôpital on lim x→0 (x + 1)/x.",
+              "isTrue": false,
+              "explain": "Plugging in gives 1/0 — not 0/0 or ∞/∞. **Not allowed.**",
+              "image": "images/calc-u4/l7-no.png",
+              "alt": "(x + 1)/x blowing up at 0"
+            },
+            {
+              "type": "number",
+              "prompt": "f(2) = 0, g(2) = 0, f′(2) = 6, g′(2) = 4. lim x→2 f(x)/g(x) = ?",
+              "value": 1.5,
+              "tolerance": 0.001,
+              "explain": "0/0 → f′(2)/g′(2) = 6/4 = **1.5**.",
+              "image": "images/calc-u4/l7-tab.png",
+              "alt": "Table of f, g, f′, g′ at x = 2"
+            },
+            {
+              "type": "choice",
+              "prompt": "lim x→0 (eˣ − 1)/sin x = ?",
+              "choices": [
+                "0",
+                "1",
+                "e",
+                "does not exist"
+              ],
+              "correct": 1,
+              "explain": "0/0 → eˣ/cos x → 1/1 = **1**.",
+              "image": "images/calc-u4/l7-e.png",
+              "alt": "(eˣ − 1)/sin x near 0"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-mini-quiz-3",
+          "title": "Mini quiz 3: linearization & L'Hôpital",
           "kind": "quiz",
           "steps": [
             {
               "type": "number",
-              "prompt": "f(x) = √x on [0, 4]. Find the value c guaranteed by the Mean Value Theorem.",
-              "value": 1,
+              "prompt": "f(4) = 10, f′(4) = 0.5. Estimate f(4.4).",
+              "value": 10.2,
               "tolerance": 0.001,
-              "explain": "Average rate = (2 − 0)/4 = ½. f′(c) = 1/(2√c) = ½ → √c = 1 → c = 1.",
-              "skill": "Mean Value Theorem",
-              "hint": "Average rate on [0, 4] first. Then f′(x) = 1/(2√x)."
-            },
-            {
-              "type": "multi",
-              "prompt": "Which conditions guarantee that f has an absolute max and min on the interval (Extreme Value Theorem)?",
-              "choices": [
-                "f is continuous on [0, 5]",
-                "f is continuous on (0, 5)",
-                "f is differentiable on [0, 5]",
-                "f is defined on [0, 5]"
-              ],
-              "answers": [
-                0,
-                2
-              ],
-              "explain": "EVT needs continuity on a closed interval. Differentiable on [0, 5] implies continuous there, so it works too.",
-              "skill": "Critical points & extrema"
-            },
-            {
-              "type": "number",
-              "prompt": "f(x) = x⁴ − 8x². At what x does f have a local maximum?",
-              "value": 0,
-              "tolerance": 0.001,
-              "explain": "f′ = 4x³ − 16x = 4x(x − 2)(x + 2). The sign goes −, +, −, + across −2, 0, 2, so + to − at x = 0 → local max.",
-              "skill": "First derivative test",
-              "hint": "Factor f′(x) = 4x³ − 16x and make a sign chart."
+              "explain": "10 + 0.5(0.4) = **10.2**.",
+              "image": "images/calc-u4/qc-t.png",
+              "alt": "f(4) = 10, f′(4) = 0.5",
+              "skill": "Local linearity & linearization"
             },
             {
               "type": "choice",
-              "prompt": "If f′ is increasing on an interval, then f is…",
+              "prompt": "Tangent to f(x) = eˣ at x = 0?",
               "choices": [
-                "Concave up",
-                "Concave down",
-                "Increasing",
-                "Decreasing"
+                "y = x",
+                "y = 1 + x",
+                "y = e + x",
+                "y = 1"
               ],
-              "correct": 0,
-              "explain": "f′ increasing means f″ > 0, which means concave up. (f itself could be going up or down.)",
-              "skill": "Concavity & 2nd derivative test"
-            },
-            {
-              "type": "number",
-              "prompt": "What is the absolute minimum value of f(x) = x² − 4x + 1 on [0, 5]?",
-              "value": -3,
-              "tolerance": 0.001,
-              "explain": "Critical point: 2x − 4 = 0 → x = 2. Candidates: f(0) = 1, f(2) = −3, f(5) = 6. Minimum = −3.",
-              "skill": "Critical points & extrema"
+              "correct": 1,
+              "explain": "f(0) = 1, f′(0) = 1 → y = 1 + x.",
+              "image": "images/calc-u4/qc-e.png",
+              "alt": "eˣ with tangent at 0",
+              "skill": "Local linearity & linearization"
             },
             {
               "type": "truefalse",
-              "prompt": "If f′(c) = 0 and f″(c) = 0, then f cannot have a local extremum at c.",
-              "isTrue": false,
-              "explain": "f(x) = x⁴ has f′(0) = f″(0) = 0 and still has a local min at 0. The second derivative test just fails there.",
-              "skill": "Concavity & 2nd derivative test"
+              "prompt": "If f is concave down, the tangent-line approximation is an overestimate.",
+              "isTrue": true,
+              "explain": "Tangent sits above the curve.",
+              "image": "images/calc-u4/qc-down.png",
+              "alt": "Concave down curve with tangent above",
+              "skill": "Local linearity & linearization"
             },
             {
-              "type": "blank",
-              "prompt": "A point where a graph changes concavity is called a point of ___.",
-              "accept": [
-                "inflection",
-                "inflexion",
-                "inflection point"
+              "type": "number",
+              "prompt": "lim x→0 (tan x)/x = ?",
+              "value": 1,
+              "tolerance": 0.001,
+              "explain": "0/0 → sec²x / 1 → **1**.",
+              "image": "images/calc-u4/qc-tan.png",
+              "alt": "tan(x)/x near 0",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→∞ (3x² + 1)/(x² − 5) = ?",
+              "value": 3,
+              "tolerance": 0.001,
+              "explain": "∞/∞ → 6x/2x → **3**.",
+              "image": "images/calc-u4/qc-rat.png",
+              "alt": "Rational function approaching 3",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→3 (x² − 9)/(x − 3) = ?",
+              "value": 6,
+              "tolerance": 0.001,
+              "explain": "0/0 → 2x/1 → **6**.",
+              "image": "images/calc-u4/qc-hole.png",
+              "alt": "Line with a hole at x = 3",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "number",
+              "prompt": "Estimate f(0.1) for f(x) = cos(x) + 2x using the tangent at x = 0.",
+              "value": 1.2,
+              "tolerance": 0.001,
+              "explain": "f(0) = 1, f′(x) = −sin x + 2 → f′(0) = 2. L(0.1) = 1 + 0.2 = **1.2**.",
+              "image": "images/calc-u4/qc-cos.png",
+              "alt": "cos x + 2x with tangent at 0",
+              "skill": "Local linearity & linearization"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-exam-traps",
+          "title": "Exam traps",
+          "symbol": "exclamationmark.triangle",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Trap 1: speeding up",
+              "text": "Speeding up is **not** \"a > 0\". It's **v and a have the same sign**.\n\nv = −4, a = −2 → speeding up (going left faster)."
+            },
+            {
+              "type": "choice",
+              "prompt": "v(3) = −4 and a(3) = −2. At t = 3 the particle is…",
+              "choices": [
+                "slowing down, since a < 0",
+                "speeding up",
+                "at rest",
+                "moving right"
               ],
-              "explain": "Points of inflection are where f″ changes sign.",
-              "skill": "Concavity & 2nd derivative test"
+              "correct": 1,
+              "explain": "Same sign → speeding up.",
+              "image": "images/calc-u4/l8-va.png",
+              "alt": "v(3) = −4 and a(3) = −2",
+              "skill": "Straight-line motion"
+            },
+            {
+              "type": "read",
+              "title": "Trap 2: v = 0 isn't enough",
+              "text": "A particle only **changes direction** if v **changes sign**.\n\nv(t) = (t − 2)² is 0 at t = 2 but never negative → no direction change."
+            },
+            {
+              "type": "truefalse",
+              "prompt": "v(t) = (t − 2)². The particle changes direction at t = 2.",
+              "isTrue": false,
+              "explain": "v ≥ 0 on both sides — it pauses, then keeps going right.",
+              "image": "images/calc-u4/l8-touch.png",
+              "alt": "v(t) = (t − 2)² touching zero at t = 2",
+              "skill": "Straight-line motion"
+            },
+            {
+              "type": "read",
+              "title": "Trap 3: L'Hôpital ≠ quotient rule",
+              "text": "Take the derivative of the top and of the bottom **separately**. And check 0/0 or ∞/∞ **first**."
+            },
+            {
+              "type": "choice",
+              "prompt": "For lim x→0 (sin x)/x, the next L'Hôpital step is…",
+              "choices": [
+                "(x cos x − sin x)/x²",
+                "cos x / 1",
+                "sin x / 1",
+                "cos x / x"
+              ],
+              "correct": 1,
+              "explain": "Top′ over bottom′: cos x / 1.",
+              "image": "images/calc-u4/l8-sinc.png",
+              "alt": "sin(x)/x near 0",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "read",
+              "title": "Trap 4: missing units / words",
+              "text": "\"f′(3) = 2\" alone earns nothing. Say **when, what, direction, rate + units**."
+            },
+            {
+              "type": "choice",
+              "prompt": "Which interpretation earns full credit for W′(10) = −4 (W in liters, t in minutes)?",
+              "choices": [
+                "W′(10) = −4",
+                "Water is going down",
+                "At t = 10 min, the water is decreasing at 4 liters per minute",
+                "The tank lost 4 liters"
+              ],
+              "correct": 2,
+              "explain": "All four parts: when, what, direction, rate + units.",
+              "image": "images/calc-u4/l8-units.png",
+              "alt": "W in liters, t in minutes, W′(10) = −4",
+              "skill": "Derivatives in context"
+            },
+            {
+              "type": "read",
+              "title": "Trap 5: radians",
+              "text": "On calculator questions with sin/cos, make sure NumWorks is in **radians** (Settings → Angle measure → Radians)."
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-frq-practice",
+          "title": "Challenge: FRQ practice",
+          "symbol": "pencil",
+          "steps": [
+            {
+              "type": "free",
+              "prompt": "**[Calculator active · NumWorks]**\nA particle moves along the x-axis with v(t) = t·cos(t²/4) for 0 ≤ t ≤ 4.\n\n(a) Find a(2).\n(b) Is the particle speeding up or slowing down at t = 2? Why?\n(c) When does the particle change direction?",
+              "solution": "(a) a(2) = v′(2) ≈ **-1.143** (use diff(x·cos(x²/4), x, 2)).\n\n(b) v(2) = 2cos 1 ≈ 1.081 > 0, a(2) < 0. Opposite signs → **slowing down**.\n\n(c) v = 0 when cos(t²/4) = 0 → t²/4 = π/2 → t = √(2π) ≈ **2.507**. v changes from + to − there, so it changes direction.",
+              "image": "images/calc-u4/l9-v.png",
+              "alt": "Graph of v(t) = t cos(t²/4) on 0 to 4",
+              "skill": "Straight-line motion",
+              "hint": "Graph v(t) in radians; use diff() for a(2)."
             },
             {
               "type": "free",
-              "prompt": "A rectangle has a perimeter of 40 m. What dimensions give the largest area, and what is that area?",
-              "solution": "Let the sides be x and y: 2x + 2y = 40 → y = 20 − x\n\nA(x) = x(20 − x) = 20x − x², for 0 ≤ x ≤ 20\n\nA′(x) = 20 − 2x = 0 → x = 10\n\nA″(x) = −2 < 0 → maximum (and the endpoints give A = 0)\n\n**10 m × 10 m, area 100 m²**",
-              "skill": "Optimization",
-              "hint": "If one side is x, the other is 20 − x. Maximize A(x) = x(20 − x)."
+              "prompt": "Sand falls into a cone-shaped pile whose height always equals its radius, at 9π ft³/min.\n\n(a) Write V in terms of h only.\n(b) How fast is h rising when h = 3 ft?\n(c) How fast is the base area growing then?",
+              "solution": "(a) r = h → V = (1/3)πh³.\n\n(b) dV/dt = πh² dh/dt → 9π = 9π dh/dt → **dh/dt = 1 ft/min**.\n\n(c) A = πr² = πh² → dA/dt = 2πh dh/dt = 2π(3)(1) = **6π ft²/min**.",
+              "image": "images/calc-u4/l9-pile.png",
+              "alt": "Cone pile with height equal to radius",
+              "skill": "Solving related rates",
+              "hint": "Replace r with h before differentiating."
+            },
+            {
+              "type": "free",
+              "prompt": "The table gives values of g and g′.\n\n(a) Use the tangent line at x = 1 to estimate g(1.1).\n(b) g″(x) > 0. Is (a) an over- or underestimate?\n(c) Find lim x→1 (g(x) − 4)/(x² − 1).",
+              "solution": "(a) L(1.1) = 4 + 6(0.1) = **4.6**.\n\n(b) Concave up → tangent below → **underestimate**.\n\n(c) Top → 4 − 4 = 0, bottom → 0. 0/0, so L'Hôpital: g′(x)/(2x) → 6/2 = **3**.",
+              "image": "images/calc-u4/l9-tab.png",
+              "alt": "Table: g(1) = 4, g′(1) = 6",
+              "skill": "Local linearity & linearization",
+              "hint": "Check the form of the limit first."
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-test",
+          "title": "Unit 4 test",
+          "kind": "quiz",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "A(t) = area in m² of an oil spill, t in hours. A′(5) = 30 means…",
+              "choices": [
+                "at 5 hr the spill is 30 m²",
+                "at t = 5 hr the spill is growing at 30 m² per hour",
+                "the spill grows 30 m² every 5 hr",
+                "the spill grows 5 m² per hour"
+              ],
+              "correct": 1,
+              "explain": "Rate at t = 5 with units m²/hr.",
+              "image": "images/calc-u4/t-oil.png",
+              "alt": "Increasing area curve",
+              "skill": "Derivatives in context"
+            },
+            {
+              "type": "blank",
+              "prompt": "f(x) is pressure in psi, x is depth in feet. f′(x) has units psi per ___.",
+              "accept": [
+                "foot",
+                "ft",
+                "feet"
+              ],
+              "explain": "Output per input.",
+              "image": "images/calc-u4/t-psi.png",
+              "alt": "f in psi, x in feet",
+              "skill": "Derivatives in context"
+            },
+            {
+              "type": "number",
+              "prompt": "x(t) = t³ − 3t² − 9t + 5. When (t > 0) is the particle at rest?",
+              "value": 3,
+              "tolerance": 0.01,
+              "explain": "v = 3t² − 6t − 9 = 3(t − 3)(t + 1) → **t = 3**.",
+              "image": "images/calc-u4/t-x.png",
+              "alt": "Position graph t³ − 3t² − 9t + 5",
+              "skill": "Straight-line motion",
+              "hint": "Factor v(t)."
+            },
+            {
+              "type": "choice",
+              "prompt": "Same particle at t = 2: v(2) = −9, a(2) = 6. It is…",
+              "choices": [
+                "speeding up",
+                "slowing down",
+                "at rest",
+                "moving right"
+              ],
+              "correct": 1,
+              "explain": "Opposite signs → slowing down.",
+              "image": "images/calc-u4/t-va.png",
+              "alt": "v(2) = −9 and a(2) = 6",
+              "skill": "Straight-line motion"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]**\nv(t) = eᵗ·sin t − 1 for 0 ≤ t ≤ 3. Find the first time the particle is at rest.",
+              "value": 0.5885,
+              "tolerance": 0.005,
+              "explain": "Solve eᵗ sin t = 1 on the calculator: **t ≈ 0.589**.\n\nNumWorks: Grapher → type v(t) → Graph → Calculate → Zeros.",
+              "image": "images/calc-u4/t-v.png",
+              "alt": "Graph of eᵗ sin t − 1",
+              "skill": "Straight-line motion",
+              "hint": "Graph and find the first zero."
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]**\nSame v(t) = eᵗ·sin t − 1. Find a(1).",
+              "value": 3.756,
+              "tolerance": 0.01,
+              "explain": "a(t) = eᵗ(sin t + cos t). a(1) ≈ **3.756**.\n\nNumWorks: Calculation app → Toolbox → Analysis → Derivative: diff(f(x), x, a).",
+              "image": "images/calc-u4/t-v2.png",
+              "alt": "Velocity graph marked at t = 1",
+              "skill": "Straight-line motion"
+            },
+            {
+              "type": "number",
+              "prompt": "Oil leaks in at 8 L/hr and out at 0.2t² L/hr. At t = 5, rate of change of the oil amount?",
+              "value": 3,
+              "tolerance": 0.01,
+              "explain": "8 − 0.2(25) = **3 L/hr**.",
+              "unit": "L/hr",
+              "image": "images/calc-u4/t-oil2.png",
+              "alt": "In 8 L/hr, out 0.2t²",
+              "skill": "Rates of change in context"
+            },
+            {
+              "type": "number",
+              "prompt": "V = (1/3)πr²h, with h fixed at 6. r grows at 2 cm/s. dV/dt when r = 3?",
+              "value": 75.3982,
+              "tolerance": 0.2,
+              "explain": "V = 2πr² → dV/dt = 4πr · dr/dt = 4π(3)(2) = 24π ≈ **75.40 cm³/s**.",
+              "unit": "cm³/s",
+              "image": "images/calc-u4/t-cone.png",
+              "alt": "Cone radius 3 and height 6",
+              "skill": "Intro to related rates",
+              "hint": "Plug in h = 6 first since it's constant."
+            },
+            {
+              "type": "number",
+              "prompt": "A 17 ft ladder's bottom slides away at 4 ft/s. How fast is the top sliding down when the bottom is 8 ft out? (positive)",
+              "value": 2.1333,
+              "tolerance": 0.01,
+              "explain": "y = 15. 2(8)(4) + 2(15)y′ = 0 → y′ = −32/15 ≈ −2.133. **2.133 ft/s**.",
+              "unit": "ft/s",
+              "image": "images/calc-u4/t-ladder.png",
+              "alt": "17 ft ladder, bottom 8 ft out",
+              "skill": "Solving related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "A balloon's volume grows at 36π in³/s. dr/dt when r = 3?",
+              "value": 1,
+              "tolerance": 0.01,
+              "explain": "36π = 4π(9) r′ → r′ = **1 in/s**.",
+              "unit": "in/s",
+              "image": "images/calc-u4/t-balloon.png",
+              "alt": "Sphere radius 3",
+              "skill": "Solving related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "Car A: north at 30 mph. Car B: west at 40 mph. Same start. How fast is the distance between them changing after 3 hours?",
+              "value": 50,
+              "tolerance": 0.05,
+              "explain": "y = 90, x = 120, z = 150. 150z′ = 120(40) + 90(30) = 7500 → **50 mph**.",
+              "unit": "mph",
+              "image": "images/calc-u4/t-cars.png",
+              "alt": "Right triangle north 90, west 120",
+              "skill": "Solving related rates"
+            },
+            {
+              "type": "number",
+              "prompt": "Estimate ∛8.3 using f(x) = ∛x at x = 8.",
+              "value": 2.025,
+              "tolerance": 0.001,
+              "explain": "f(8) = 2, f′(x) = 1/(3x^(2/3)) → f′(8) = 1/12. L = 2 + 0.3/12 = **2.025**.",
+              "image": "images/calc-u4/t-cbrt.png",
+              "alt": "Cube root with tangent at 8",
+              "skill": "Local linearity & linearization"
+            },
+            {
+              "type": "choice",
+              "prompt": "f(1) = 3, f′(1) = −2, and f″(x) > 0. The tangent estimate for f(1.1) is…",
+              "choices": [
+                "2.8, an underestimate",
+                "2.8, an overestimate",
+                "3.2, an underestimate",
+                "3.2, an overestimate"
+              ],
+              "correct": 0,
+              "explain": "3 − 2(0.1) = 2.8. Concave up → **underestimate**.",
+              "image": "images/calc-u4/t-under.png",
+              "alt": "Concave up decreasing curve with tangent",
+              "skill": "Local linearity & linearization"
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→0 (e^(2x) − 1)/x = ?",
+              "value": 2,
+              "tolerance": 0.001,
+              "explain": "0/0 → 2e^(2x)/1 → **2**.",
+              "image": "images/calc-u4/t-e2x.png",
+              "alt": "(e^(2x) − 1)/x near 0",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "number",
+              "prompt": "lim x→∞ (ln x)/√x = ?",
+              "value": 0,
+              "tolerance": 0.001,
+              "explain": "∞/∞ → (1/x)/(1/(2√x)) = 2/√x → **0**.",
+              "image": "images/calc-u4/t-lnsqrt.png",
+              "alt": "ln(x)/√x slowly going to 0",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "lim x→0 (cos x)/x can be found with L'Hôpital's rule.",
+              "isTrue": false,
+              "explain": "Form is 1/0, not indeterminate.",
+              "image": "images/calc-u4/t-cosx.png",
+              "alt": "cos(x)/x blowing up",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "number",
+              "prompt": "h(3) = 0, k(3) = 0, h′(3) = −5, k′(3) = 2. lim x→3 h(x)/k(x) = ?",
+              "value": -2.5,
+              "tolerance": 0.001,
+              "explain": "0/0 → −5/2 = **−2.5**.",
+              "image": "images/calc-u4/t-hk.png",
+              "alt": "h, k, h′, k′ at x = 3",
+              "skill": "L'Hôpital's rule"
+            },
+            {
+              "type": "free",
+              "prompt": "**[Calculator active · NumWorks]**\nWater enters a tank at E(t) = 30 sin(t/3) + 30 gal/hr and leaves at L(t) = 4t gal/hr, 0 ≤ t ≤ 12.\n\n(a) Is the water amount increasing or decreasing at t = 6? Why?\n(b) Find E′(6) and interpret it with units.",
+              "solution": "(a) E(6) = 30 sin 2 + 30 ≈ 57.28, L(6) = 24. Net ≈ 33.28 > 0 → **increasing**.\n\n(b) E′(t) = 10cos(t/3). E′(6) = 10 cos 2 ≈ **-4.161 gal/hr²**. At t = 6 hr, the rate water enters is decreasing by about 4.16 gallons per hour per hour.",
+              "image": "images/calc-u4/t-EL2.png",
+              "alt": "E(t) and L(t) graphs crossing",
+              "skill": "Rates of change in context",
+              "hint": "Compare E(6) and L(6) in radians."
             }
           ]
         }
