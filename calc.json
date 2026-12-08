@@ -2,7 +2,7 @@
   "format": 1,
   "id": "calc",
   "title": "Calculus",
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "resources": [
     {
       "title": "Khan Academy · AP Calculus AB",
@@ -307,6 +307,65 @@
       ],
       "correct": 1,
       "explain": "V = (1/3)πr²h."
+    },
+    {
+      "id": "calc-f-toward-origin",
+      "type": "choice",
+      "skill": "Motion: tables & toward/away",
+      "prompt": "x(t) < 0 and v(t) > 0. The particle moves…",
+      "choices": [
+        "away from the origin",
+        "toward the origin"
+      ],
+      "correct": 1,
+      "explain": "Opposite signs of x and v → toward the origin."
+    },
+    {
+      "id": "calc-f-avg-rate",
+      "type": "choice",
+      "skill": "Values vs rates in context",
+      "prompt": "Average rate of change of f on [a, b] = ?",
+      "choices": [
+        "f′(b) − f′(a)",
+        "(f(b) − f(a))/(b − a)",
+        "(f(b) + f(a))/2"
+      ],
+      "correct": 1,
+      "explain": "Slope of the secant line."
+    },
+    {
+      "id": "calc-f-decreasing-rate",
+      "type": "truefalse",
+      "skill": "Related rates: more setups",
+      "prompt": "\"Water drains at 3 L/min\" means dV/dt = −3.",
+      "isTrue": true,
+      "explain": "Draining/melting/shrinking → negative rate."
+    },
+    {
+      "id": "calc-f-fpp-table",
+      "type": "choice",
+      "skill": "Linearization from tables",
+      "prompt": "From a table of f′, f″(c) ≈ ?",
+      "choices": [
+        "(f′(b) − f′(a))/(b − a) with a < c < b",
+        "f′(c)/c",
+        "f(b) − f(a)"
+      ],
+      "correct": 0,
+      "explain": "f″ is the slope of f′."
+    },
+    {
+      "id": "calc-f-ivt-derivative",
+      "type": "choice",
+      "skill": "Linearization from tables",
+      "prompt": "f is twice differentiable, f′(1) = 4, f′(5) = 2. Which theorem guarantees f′(c) = 3 for some c?",
+      "choices": [
+        "Mean Value Theorem",
+        "Extreme Value Theorem",
+        "Intermediate Value Theorem"
+      ],
+      "correct": 2,
+      "explain": "f′ is continuous (because it is differentiable), and 3 is between 4 and 2 → IVT."
     }
   ],
   "units": [
@@ -1625,6 +1684,727 @@
               "alt": "E(t) and L(t) graphs crossing",
               "skill": "Rates of change in context",
               "hint": "Compare E(6) and L(6) in radians."
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-tp-context",
+          "title": "Values vs rates in context",
+          "symbol": "function",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Value or rate?",
+              "text": "**f(a)** is an *amount* (units of f).\n**f′(a)** is a *rate* (units of f **per** unit of t).\n**Average rate** on [a, b] = **(f(b) − f(a)) / (b − a)**.\n\nFull-credit sentence: *At t = a, [quantity] is [increasing/decreasing] at [|f′(a)|] [units] per [unit].*"
+            },
+            {
+              "type": "choice",
+              "prompt": "D = f(W): dose D in mg, weight W in lb. What does f′(140) = 3 mean?",
+              "choices": [
+                "A 140 lb patient gets a 3 mg dose.",
+                "At 140 lb, the dose increases by about 3 mg for each extra pound of weight.",
+                "The dose increases 140 mg per 3 lb.",
+                "At a 3 mg dose, the weight is 140 lb."
+              ],
+              "correct": 1,
+              "explain": "f′ = rate: mg **per pound**, at W = 140. (Choice A is what f(140) = 3 would mean.)",
+              "skill": "Values vs rates in context",
+              "image": "images/calc-u4/tp/p-dose.png",
+              "alt": "Card: D = f(W), mg and lb, f′(140) = 3"
+            },
+            {
+              "type": "number",
+              "prompt": "A(t) = 6.687(0.931)ᵗ pounds of clippings, t in days. Find the **average rate of change** of A on 0 ≤ t ≤ 30.",
+              "value": -0.1968,
+              "tolerance": 0.002,
+              "explain": "(A(30) − A(0))/30 = (0.7829 − 6.687)/30 ≈ **−0.197 pounds per day**.",
+              "skill": "Values vs rates in context",
+              "unit": "lb/day",
+              "hint": "Slope between the two endpoints.",
+              "image": "images/calc-u4/tp/p-grass.png",
+              "alt": "Decreasing exponential A(t) from t = 0 to 30"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]** Same A(t). Find A′(15).",
+              "value": -0.1636,
+              "tolerance": 0.002,
+              "explain": "A′(t) = 6.687(0.931)ᵗ·ln(0.931). A′(15) ≈ **−0.164**.\n\nMeaning: at t = 15 days, the clippings are **decreasing at 0.164 pounds per day**.",
+              "skill": "Values vs rates in context",
+              "unit": "lb/day",
+              "hint": "Derivative of bᵗ is bᵗ·ln b.",
+              "image": "images/calc-u4/tp/p-grass.png",
+              "alt": "Decreasing exponential A(t)"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]** Water drains at r(t) = 600t/(t + 3) L/hr for 0 ≤ t ≤ 5. Find r′(3).",
+              "value": 50,
+              "tolerance": 0.5,
+              "explain": "Quotient rule: r′ = 600·3/(t + 3)² = 1800/36 = **50**.\n\nMeaning: at t = 3 hours, the **drain rate** is increasing at 50 liters per hour **per hour**.",
+              "skill": "Values vs rates in context",
+              "unit": "L/hr²",
+              "hint": "Units of a rate of a rate: (L/hr) per hr.",
+              "image": "images/calc-u4/tp/p-drain.png",
+              "alt": "Graph of piecewise drain rate r(t)"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]** P(t) = 20 + 10t·e^(−t/3) °C, t in days. Find P′(12).",
+              "value": -0.5495,
+              "tolerance": 0.005,
+              "explain": "P′ = 10e^(−t/3)(1 − t/3). P′(12) = 10e⁻⁴(−3) ≈ **−0.549 °C per day**: the water is cooling at 0.549 °C/day on day 12.",
+              "skill": "Values vs rates in context",
+              "unit": "°C/day",
+              "hint": "Product rule on 10t·e^(−t/3).",
+              "image": "images/calc-u4/tp/p-pond.png",
+              "alt": "Graph of pond temperature P(t)"
+            },
+            {
+              "type": "choice",
+              "prompt": "**[Calculator active · NumWorks]** Shoppers enter at S′(t) = 2t³ − 48t² + 288t and leave at L′(t) = −4400(2t − 14)/(t² − 14t + 55)². At t = 3, the number in the store is…",
+              "choices": [
+                "increasing, because S′(3) > L′(3)",
+                "decreasing, because S′(3) < L′(3)",
+                "increasing, because S′(3) > 0",
+                "constant"
+              ],
+              "correct": 0,
+              "explain": "S′(3) = 486, L′(3) = 35200/484 ≈ 72.7. Rate = 486 − 72.7 ≈ 413 > 0 → **increasing**. Always compare **in − out**.",
+              "skill": "Values vs rates in context",
+              "hint": "Compute in − out at t = 3.",
+              "image": "images/calc-u4/tp/p-store.png",
+              "alt": "Graphs of entering and leaving rates, t = 3 marked"
+            },
+            {
+              "type": "number",
+              "prompt": "**[Calculator active · NumWorks]** Sand is added at S(t) = 15t/(1 + 3t) and removed at R(t) = −2 + 5sin(4πt/25) yd³/hr. Rate of change of the total sand at t = 4?",
+              "value": 2.091,
+              "tolerance": 0.01,
+              "explain": "S(4) − R(4) = 4.615 − 2.524 ≈ **2.091 yd³/hr** (radian mode!).",
+              "skill": "Values vs rates in context",
+              "unit": "yd³/hr",
+              "hint": "Net rate = in − out.",
+              "image": "images/calc-u4/tp/p-sand.png",
+              "alt": "Graphs of S(t) and R(t), t = 4 marked"
+            },
+            {
+              "type": "choice",
+              "prompt": "**[Calculator active · NumWorks]** Rain flows in at R(t) = 20sin(t²/35) and drains at D(t) = −0.04t³ + 0.4t² + 0.96t ft³/hr. At t = 3 the water in the pipe is…",
+              "choices": [
+                "increasing",
+                "decreasing",
+                "not changing"
+              ],
+              "correct": 1,
+              "explain": "R(3) ≈ 5.086, D(3) = 5.4. R − D ≈ −0.314 < 0 → **decreasing**.",
+              "skill": "Values vs rates in context",
+              "image": "images/calc-u4/tp/p-rain.png",
+              "alt": "Graphs of R(t) and D(t), t = 3 marked"
+            },
+            {
+              "type": "choice",
+              "prompt": "dW/dt = ¼(100 − W). Find d²W/dt² in terms of W.",
+              "choices": [
+                "−¼",
+                "−¼(100 − W)",
+                "−(1/16)(100 − W)",
+                "(1/16)(100 − W)"
+              ],
+              "correct": 2,
+              "explain": "Differentiate: d²W/dt² = −¼·dW/dt = −¼·¼(100 − W) = **−(1/16)(100 − W)**. Substitute dW/dt back in!",
+              "skill": "Values vs rates in context",
+              "hint": "Chain rule: d/dt(W) = dW/dt.",
+              "image": "images/calc-u4/tp/p-dWdt.png",
+              "alt": "Card: dW/dt = ¼(100 − W)"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-tp-motion",
+          "title": "Motion: tables & toward/away",
+          "symbol": "arrow.right",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Toward or away from the origin?",
+              "text": "Look at **position x** and **velocity v**:\n\n• **opposite signs → toward** the origin\n• **same sign → away** from the origin\n\nSpeeding up: **v and a same sign**. Direction change: **v changes sign** (not just v = 0).",
+              "image": "images/calc-u4/tp/p-orig.png",
+              "alt": "Rule card: toward = opposite signs, away = same sign"
+            },
+            {
+              "type": "number",
+              "prompt": "Using the table, estimate v(2).",
+              "value": -4.75,
+              "tolerance": 0.01,
+              "explain": "v(2) ≈ (x(4) − x(0))/(4 − 0) = (−4 − 15)/4 = **−4.75 m/s**.",
+              "skill": "Motion: tables & toward/away",
+              "unit": "m/s",
+              "hint": "Use the two x values around t = 2.",
+              "image": "images/calc-u4/tp/p-mtable.png",
+              "alt": "Sign table for x, v, a on 0 ≤ t ≤ 15"
+            },
+            {
+              "type": "choice",
+              "prompt": "Table: at t = 11, is the particle speeding up or slowing down?",
+              "choices": [
+                "Speeding up",
+                "Slowing down",
+                "Neither"
+              ],
+              "correct": 1,
+              "explain": "v(11) > 0, a(11) < 0 → opposite signs → **slowing down**.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/p-mtable.png",
+              "alt": "Sign table"
+            },
+            {
+              "type": "choice",
+              "prompt": "Table: when does the particle change direction?",
+              "choices": [
+                "t = 4 only",
+                "t = 9 only",
+                "t = 4 and t = 9",
+                "Never"
+              ],
+              "correct": 0,
+              "explain": "v goes − → + at **t = 4**. At t = 9, v = 0 but stays positive on both sides → no change.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/p-mtable.png",
+              "alt": "Sign table"
+            },
+            {
+              "type": "choice",
+              "prompt": "Table: at t = 6, is it moving toward or away from the origin?",
+              "choices": [
+                "Toward",
+                "Away"
+              ],
+              "correct": 0,
+              "explain": "x(6) < 0 and v(6) > 0 → opposite signs → **toward**.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/p-mtable.png",
+              "alt": "Sign table"
+            },
+            {
+              "type": "choice",
+              "prompt": "Bug: B(t) = t² − 3t − 28. At t = 1 it is…",
+              "choices": [
+                "speeding up",
+                "slowing down"
+              ],
+              "correct": 1,
+              "explain": "v = 2t − 3 → v(1) = −1; a = 2. Opposite signs → **slowing down**.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/p-bug.png",
+              "alt": "Graph of bug position B(t)"
+            },
+            {
+              "type": "number",
+              "prompt": "Same bug. Find its position when v(t) = 5.",
+              "value": -24,
+              "tolerance": 0.01,
+              "explain": "2t − 3 = 5 → t = 4. B(4) = 16 − 12 − 28 = **−24**.",
+              "skill": "Motion: tables & toward/away",
+              "hint": "Solve v(t) = 5 first.",
+              "image": "images/calc-u4/tp/p-bug.png",
+              "alt": "Graph of B(t)"
+            },
+            {
+              "type": "choice",
+              "prompt": "v(t) = t² − 8t + 12, x(0) = −5. At t = 0 the particle moves…",
+              "choices": [
+                "toward the origin",
+                "away from the origin"
+              ],
+              "correct": 0,
+              "explain": "x(0) = −5 < 0, v(0) = 12 > 0 → opposite → **toward**.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/p-v2.png",
+              "alt": "Graph of v(t) = t² − 8t + 12"
+            },
+            {
+              "type": "number",
+              "prompt": "Same v(t). Velocity when the acceleration is 0?",
+              "value": -4,
+              "tolerance": 0.01,
+              "explain": "a = 2t − 8 = 0 → t = 4. v(4) = 16 − 32 + 12 = **−4**.",
+              "skill": "Motion: tables & toward/away",
+              "hint": "Set a(t) = 0.",
+              "image": "images/calc-u4/tp/p-v2.png",
+              "alt": "Graph of v(t)"
+            },
+            {
+              "type": "free",
+              "prompt": "**[Calculator active · NumWorks]** v(t) = 1.3t² − 2.5t^1.3 + sin(t²), 0 ≤ t ≤ 3, x(2) = −4.\n(a) a(1)  (b) speeding up or slowing down at t = 2?  (c) toward/away from origin at t = 2?  (d) direction change(s)?  (e) when moving right?  (f) when v(t) = −1?",
+              "solution": "(a) nDeriv: **a(1) ≈ 0.431**\n\n(b) v(2) ≈ −1.713, a(2) ≈ −1.416. Same sign → **speeding up**.\n\n(c) x(2) = −4, v(2) < 0. Same sign → **away**.\n\n(d) v changes − → + at **t ≈ 2.519**.\n\n(e) v > 0 on **(2.519, 3)** → moving right.\n\n(f) Solve v(t) = −1: **t ≈ 1.708 and t ≈ 2.369**.",
+              "skill": "Motion: tables & toward/away",
+              "hint": "Graph v on the calculator; use zeros and intersections.",
+              "image": "images/calc-u4/tp/p-v3.png",
+              "alt": "Graph of v(t) with line v = −1"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-tp-related",
+          "title": "Related rates: more setups",
+          "symbol": "chart.xyaxis.line",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Translate words → math",
+              "text": "**Decreasing, melting, draining, shrinking → negative rate.**\n\"Side melting at 5 cm/hr\" → **ds/dt = −5**.\n\nIf **two** variables change in a product (A = ½bh), use the **product rule**.\nIf a shape has a fixed ratio (cone r = h/2), **substitute before differentiating**.",
+              "image": "images/calc-u4/tp/p-words.png",
+              "alt": "Card: ice cube melting at 5 cm per hour"
+            },
+            {
+              "type": "number",
+              "prompt": "y = 3x⁴ + 6x. Find dy/dt when x = 1 and dx/dt = −3.",
+              "value": -54,
+              "tolerance": 0.01,
+              "explain": "dy/dt = (12x³ + 6)·dx/dt = 18·(−3) = **−54**.",
+              "skill": "Related rates: more setups",
+              "hint": "Differentiate, then multiply by dx/dt.",
+              "image": "images/calc-u4/tp/p-chain1.png",
+              "alt": "Card with y = 3x⁴ + 6x"
+            },
+            {
+              "type": "number",
+              "prompt": "g = 5h − h⁵. Find dg/dt when h = 2 and dh/dt = 3.",
+              "value": -225,
+              "tolerance": 0.01,
+              "explain": "(5 − 5h⁴)·dh/dt = (5 − 80)·3 = **−225**.",
+              "skill": "Related rates: more setups",
+              "image": "images/calc-u4/tp/p-chain2.png",
+              "alt": "Card with g = 5h − h⁵"
+            },
+            {
+              "type": "number",
+              "prompt": "x² + y² = z². x = 3, y = 4, dx/dt = −1, dz/dt = 5. Find dy/dt.",
+              "value": 7,
+              "tolerance": 0.01,
+              "explain": "z = 5. 2x·x′ + 2y·y′ = 2z·z′ → 3(−1) + 4y′ = 25 → **y′ = 7**.",
+              "skill": "Related rates: more setups",
+              "hint": "Find z first.",
+              "image": "images/calc-u4/tp/p-xyz.png",
+              "alt": "Right triangle with legs x = 3, y = 4, hypotenuse z"
+            },
+            {
+              "type": "number",
+              "prompt": "A = ½bh. b = 7, h = 6, db/dt = 2, dh/dt = −3. Find dA/dt.",
+              "value": -4.5,
+              "tolerance": 0.01,
+              "explain": "Product rule: ½(b′h + b·h′) = ½(12 − 21) = **−4.5**.",
+              "skill": "Related rates: more setups",
+              "hint": "Both b and h change: product rule.",
+              "image": "images/calc-u4/tp/p-area.png",
+              "alt": "Triangle with b = 7 and h = 6"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"The side of an ice cube is melting at a rate of 5 cm per hour.\" Mathematically:",
+              "choices": [
+                "ds/dt = 5",
+                "ds/dt = −5",
+                "dV/dt = −5",
+                "s = −5t"
+              ],
+              "correct": 1,
+              "explain": "It is the **side** s, and melting means **decreasing** → ds/dt = −5 cm/hr.",
+              "skill": "Related rates: more setups",
+              "image": "images/calc-u4/tp/p-words.png",
+              "alt": "Card: ice cube melting"
+            },
+            {
+              "type": "choice",
+              "prompt": "a + 3b is constant. Which is true?",
+              "choices": [
+                "da/dt = 3·db/dt",
+                "da/dt = −3·db/dt",
+                "3·da/dt + db/dt = 0",
+                "da/dt + 3·db/dt = F(t)"
+              ],
+              "correct": 1,
+              "explain": "d/dt(constant) = 0 → a′ + 3b′ = 0 → **a′ = −3b′**.",
+              "skill": "Related rates: more setups",
+              "image": "images/calc-u4/tp/p-ab.png",
+              "alt": "Card: a + 3b = constant"
+            },
+            {
+              "type": "number",
+              "prompt": "Coffee fills a cylinder (r = 3 cm) at 300 mL per 8 s. How fast is the level rising when h = 2 cm? (1 mL = 1 cm³)",
+              "value": 1.3263,
+              "tolerance": 0.01,
+              "explain": "V = 9πh → dV/dt = 9π·dh/dt. 37.5 = 9π·h′ → **h′ ≈ 1.326 cm/s** (same at any height).",
+              "skill": "Related rates: more setups",
+              "unit": "cm/s",
+              "hint": "dV/dt = 300/8.",
+              "image": "images/calc-u4/tp/p-keurig.png",
+              "alt": "Cylinder cup radius 3, height 12, coffee 2 cm deep"
+            },
+            {
+              "type": "number",
+              "prompt": "Sand forms a cone whose height is ¼ of its base diameter, at 20 cm³/s. How fast is h rising when h = 3 cm?",
+              "value": 0.17684,
+              "tolerance": 0.002,
+              "explain": "h = d/4 = r/2 → r = 2h. V = ⅓π(2h)²h = (4/3)πh³. V′ = 4πh²h′ → 20 = 36π·h′ → **h′ ≈ 0.177 cm/s**.",
+              "skill": "Related rates: more setups",
+              "unit": "cm/s",
+              "hint": "Write r in terms of h first.",
+              "image": "images/calc-u4/tp/p-sandcone.png",
+              "alt": "Cone pile with r = 2h"
+            },
+            {
+              "type": "number",
+              "prompt": "A 12 ft ladder: the bottom slides away at 2 ft/s. How fast is the angle θ (with the ground) changing when the top is 6 ft high?",
+              "value": -0.3333,
+              "tolerance": 0.005,
+              "explain": "cos θ = x/12 → −sin θ·θ′ = x′/12. sin θ = 6/12 = ½ → −½θ′ = 2/12 → **θ′ = −⅓ rad/s**.",
+              "skill": "Related rates: more setups",
+              "unit": "rad/s",
+              "hint": "Use cos θ = x/12.",
+              "image": "images/calc-u4/tp/p-angle.png",
+              "alt": "Ladder at angle θ, top 6 ft high"
+            },
+            {
+              "type": "number",
+              "prompt": "A circle's radius shrinks at 6 m/s. How fast is the area changing when the circumference is 4π? (decimal)",
+              "value": -75.398,
+              "tolerance": 0.1,
+              "explain": "C = 2πr = 4π → r = 2. A′ = 2πr·r′ = 2π(2)(−6) = **−24π ≈ −75.40 m²/s**.",
+              "skill": "Related rates: more setups",
+              "unit": "m²/s",
+              "hint": "Get r from the circumference.",
+              "image": "images/calc-u4/tp/p-shrink.png",
+              "alt": "Circle with dr/dt = −6"
+            },
+            {
+              "type": "number",
+              "prompt": "A balloon's volume grows at 60π in³/s. How fast is the **surface area** growing when r = 4? (decimal)",
+              "value": 94.248,
+              "tolerance": 0.1,
+              "explain": "V′ = 4πr²r′ → 60π = 64π·r′ → r′ = 15/16. A′ = 8πr·r′ = 8π(4)(15/16) = **30π ≈ 94.25 in²/s**.",
+              "skill": "Related rates: more setups",
+              "unit": "in²/s",
+              "hint": "Find dr/dt from the volume first.",
+              "image": "images/calc-u4/tp/p-sa.png",
+              "alt": "Sphere, dV/dt = 60π"
+            },
+            {
+              "type": "number",
+              "prompt": "Water enters an inverted cone tank (height 10 ft, radius 5 ft) at 9 ft³/min. How fast does the level rise at h = 6 ft?",
+              "value": 0.31831,
+              "tolerance": 0.003,
+              "explain": "r = h/2 → V = (1/12)πh³. V′ = ¼πh²h′ → 9 = 9π·h′ → **h′ = 1/π ≈ 0.318 ft/min**.",
+              "skill": "Related rates: more setups",
+              "unit": "ft/min",
+              "hint": "Similar triangles: r/h = 5/10.",
+              "image": "images/calc-u4/tp/p-tank.png",
+              "alt": "Inverted cone tank r = 5, h = 10"
+            },
+            {
+              "type": "number",
+              "prompt": "A boat is pulled to a dock; the pulley is 7 ft above the bow. Rope is pulled in at 4 ft/s. How fast is the boat approaching when 25 ft of rope is out? (speed, positive)",
+              "value": 4.1667,
+              "tolerance": 0.01,
+              "explain": "x² + 7² = s² → x = 24. x·x′ = s·s′ → 24x′ = 25(−4) → x′ ≈ −4.167. **Approaching at 4.167 ft/s**.",
+              "skill": "Related rates: more setups",
+              "unit": "ft/s",
+              "hint": "Rope is the hypotenuse; ds/dt = −4.",
+              "image": "images/calc-u4/tp/p-boat.png",
+              "alt": "Boat pulled by rope to pulley 7 ft high"
+            },
+            {
+              "type": "number",
+              "prompt": "17 ft ladder, bottom pulled away at 3 ft/s. Find dy/dt for the top when it is 8 ft high.",
+              "value": -5.625,
+              "tolerance": 0.01,
+              "explain": "x = 15. x·x′ + y·y′ = 0 → 45 + 8y′ = 0 → **y′ = −5.625 ft/s** (moving down).",
+              "skill": "Related rates: more setups",
+              "unit": "ft/s",
+              "image": "images/calc-u4/tp/p-brust.png",
+              "alt": "17 ft ladder, top 8 ft high"
+            },
+            {
+              "type": "number",
+              "prompt": "Car A: 3 mi south of an intersection going north at 40 mph. Car B: 2 mi east going east at 50 mph. Rate of change of the distance between them?",
+              "value": -5.547,
+              "tolerance": 0.01,
+              "explain": "y = 3, y′ = −40 (getting closer); x = 2, x′ = 50. D = √13. D′ = (x·x′ + y·y′)/D = (100 − 120)/√13 ≈ **−5.547 mph**.",
+              "skill": "Related rates: more setups",
+              "unit": "mph",
+              "hint": "A moving toward the intersection: dy/dt is negative.",
+              "image": "images/calc-u4/tp/p-cars.png",
+              "alt": "Cars A south going north and B east going east"
+            },
+            {
+              "type": "number",
+              "prompt": "Air is pumped into a balloon at 4.5 in³/min. dr/dt when r = 2 in?",
+              "value": 0.08952,
+              "tolerance": 0.001,
+              "explain": "4.5 = 4π(4)·r′ → r′ = 4.5/(16π) ≈ **0.0895 in/min**.",
+              "skill": "Related rates: more setups",
+              "unit": "in/min",
+              "image": "images/calc-u4/tp/p-bal.png",
+              "alt": "Sphere, dV/dt = 4.5"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-tp-linear",
+          "title": "Linearization from tables",
+          "symbol": "chart.xyaxis.line",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Tangent line estimate + over/under",
+              "text": "**L(x) = f(a) + f′(a)(x − a)**\n\n**Concave up** → tangent below the curve → **underestimate**.\n**Concave down** → tangent above → **overestimate**.\n\nFrom a table: f″(c) ≈ **slope of f′** between the two nearest points.",
+              "image": "images/calc-u4/tp/p-lin4.png",
+              "alt": "Concave down curve with tangent line at x = 1"
+            },
+            {
+              "type": "number",
+              "prompt": "f concave up, f(−5) = 2, f′(−5) = −1. Estimate f(−5.1).",
+              "value": 2.1,
+              "tolerance": 0.001,
+              "explain": "2 + (−1)(−0.1) = **2.1**. Concave up → **underestimate**.",
+              "skill": "Linearization from tables",
+              "hint": "Δx = −0.1.",
+              "image": "images/calc-u4/tp/p-lin1.png",
+              "alt": "Card: f(−5) = 2, f′(−5) = −1"
+            },
+            {
+              "type": "number",
+              "prompt": "f concave down, f(2) = 1, f′(2) = −3. Estimate f(1.9).",
+              "value": 1.3,
+              "tolerance": 0.001,
+              "explain": "1 + (−3)(−0.1) = **1.3**. Concave down → **overestimate**.",
+              "skill": "Linearization from tables",
+              "image": "images/calc-u4/tp/p-lin2.png",
+              "alt": "Card: f(2) = 1, f′(2) = −3"
+            },
+            {
+              "type": "choice",
+              "prompt": "f concave down, f(3) = −1, f′(3) = 2. The estimate of f(3.2) is…",
+              "choices": [
+                "−0.6, an overestimate",
+                "−0.6, an underestimate",
+                "−1.4, an overestimate",
+                "−0.8, an underestimate"
+              ],
+              "correct": 0,
+              "explain": "−1 + 2(0.2) = **−0.6**. Concave down → **over**.",
+              "skill": "Linearization from tables",
+              "image": "images/calc-u4/tp/p-lin3.png",
+              "alt": "Card: f(3) = −1, f′(3) = 2"
+            },
+            {
+              "type": "number",
+              "prompt": "f(x) = 5x − 2x³ − 2. Use the tangent at x = 1 to estimate f(1.1).",
+              "value": 0.9,
+              "tolerance": 0.001,
+              "explain": "f(1) = 1, f′(x) = 5 − 6x² → f′(1) = −1. 1 + (−1)(0.1) = **0.9** (over, since f″(1) = −12 < 0).",
+              "skill": "Linearization from tables",
+              "hint": "Find f(1) and f′(1) first.",
+              "image": "images/calc-u4/tp/p-lin4.png",
+              "alt": "Graph of f with point (1, 1)"
+            },
+            {
+              "type": "number",
+              "prompt": "Snow depth S(t). Use the table to approximate S″(10).",
+              "value": -0.1,
+              "tolerance": 0.001,
+              "explain": "S″(10) ≈ (S′(12) − S′(9))/(12 − 9) = (1.3 − 1.6)/3 = **−0.1 cm/hr²**: at t = 10 the **rate** the snow deepens is decreasing by 0.1 cm/hr per hour.",
+              "skill": "Linearization from tables",
+              "unit": "cm/hr²",
+              "hint": "Use the two table points around t = 10.",
+              "image": "images/calc-u4/tp/p-snow.png",
+              "alt": "Table of S′(t) at t = 0, 1, 4, 9, 12"
+            },
+            {
+              "type": "free",
+              "prompt": "Snow table, S concave down.\n(b) Is there a t in [0, 12] where S′(t) = 1.5? Justify.\n(c) S(4) = 28 cm. Use the tangent at t = 4 to estimate S(6). Over or under?",
+              "solution": "(b) S is twice differentiable → S′ is differentiable → **continuous**. S′(4) = 2.0 > 1.5 > 1.3 = S′(12). By the **IVT**, yes: some t in (4, 12) has S′(t) = 1.5.\n\n(c) S(6) ≈ 28 + 2.0(6 − 4) = **32 cm**. S is concave down → tangent lies above → **overestimate**.",
+              "skill": "Linearization from tables",
+              "hint": "For (b): name the theorem and why it applies.",
+              "image": "images/calc-u4/tp/p-snow.png",
+              "alt": "Table of S′(t)"
+            }
+          ]
+        },
+        {
+          "id": "calc-u4-tp-quiz",
+          "title": "Teacher practice quiz",
+          "kind": "quiz",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "C(t) is coffee temperature in °F, t in minutes. C′(5) = −4.2 means…",
+              "choices": [
+                "At 5 minutes the coffee is −4.2 °F.",
+                "At t = 5 min, the temperature is decreasing at 4.2 °F per minute.",
+                "The coffee cools 4.2 °F in 5 minutes.",
+                "The temperature drops 5 °F per 4.2 minutes."
+              ],
+              "correct": 1,
+              "explain": "Rate at an instant, with units \"°F per minute\".",
+              "skill": "Values vs rates in context",
+              "image": "images/calc-u4/tp/q-ctx.png",
+              "alt": "Card: C′(5) = −4.2"
+            },
+            {
+              "type": "number",
+              "prompt": "Table: estimate W″(7.5).",
+              "value": -0.16,
+              "tolerance": 0.001,
+              "explain": "(1.4 − 2.2)/(10 − 5) = **−0.16 L/min²**.",
+              "skill": "Linearization from tables",
+              "unit": "L/min²",
+              "image": "images/calc-u4/tp/q-tab2.png",
+              "alt": "Table of W′(t)"
+            },
+            {
+              "type": "choice",
+              "prompt": "Table: at t = 0 the particle moves…",
+              "choices": [
+                "toward the origin",
+                "away from the origin"
+              ],
+              "correct": 1,
+              "explain": "x(0) = −6, v(0) = −2: same sign → **away**.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/q-table.png",
+              "alt": "Sign table, 0 ≤ t ≤ 7"
+            },
+            {
+              "type": "choice",
+              "prompt": "Same table: at t = 5 it is moving…",
+              "choices": [
+                "toward the origin, speeding up",
+                "toward the origin, slowing down",
+                "away from the origin, speeding up",
+                "away, slowing down"
+              ],
+              "correct": 0,
+              "explain": "x < 0, v > 0 → toward. v > 0, a > 0 → speeding up.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/q-table.png",
+              "alt": "Sign table"
+            },
+            {
+              "type": "number",
+              "prompt": "Same table: estimate v(1.5).",
+              "value": -1.3333,
+              "tolerance": 0.01,
+              "explain": "(x(3) − x(0))/3 = (−10 + 6)/3 ≈ **−1.333 m/s**.",
+              "skill": "Motion: tables & toward/away",
+              "unit": "m/s",
+              "image": "images/calc-u4/tp/q-table.png",
+              "alt": "Sign table"
+            },
+            {
+              "type": "choice",
+              "prompt": "v(t) = t² − 6t + 8, x(0) = 2. At t = 1 the particle is…",
+              "choices": [
+                "speeding up",
+                "slowing down"
+              ],
+              "correct": 1,
+              "explain": "v(1) = 3 > 0, a(1) = 2 − 6 = −4 < 0 → **slowing down**.",
+              "skill": "Motion: tables & toward/away",
+              "image": "images/calc-u4/tp/q-v.png",
+              "alt": "Graph of v(t)"
+            },
+            {
+              "type": "number",
+              "prompt": "A 10 ft ladder: bottom slides away at 1.5 ft/s. How fast is the top falling when the bottom is 6 ft out? (positive)",
+              "value": 1.125,
+              "tolerance": 0.01,
+              "explain": "y = 8. 6(1.5) + 8y′ = 0 → y′ = −1.125 → **1.125 ft/s** down.",
+              "skill": "Related rates: more setups",
+              "unit": "ft/s",
+              "image": "images/calc-u4/tp/q-ladder.png",
+              "alt": "10 ft ladder, bottom 6 ft out"
+            },
+            {
+              "type": "number",
+              "prompt": "Water enters an inverted cone (radius 3 m, height 9 m) at 4 m³/min. dh/dt when h = 3?",
+              "value": 1.2732,
+              "tolerance": 0.01,
+              "explain": "r = h/3 → V = (π/27)h³. V′ = (π/9)h²h′ → 4 = π·h′ → **h′ = 4/π ≈ 1.273 m/min**.",
+              "skill": "Related rates: more setups",
+              "unit": "m/min",
+              "hint": "Substitute r = h/3 first.",
+              "image": "images/calc-u4/tp/q-cone.png",
+              "alt": "Inverted cone r = 3, h = 9"
+            },
+            {
+              "type": "number",
+              "prompt": "A = ½bh. b = 4, h = 10, db/dt = 3, dh/dt = −1. dA/dt?",
+              "value": 13,
+              "tolerance": 0.01,
+              "explain": "½(3·10 + 4·(−1)) = **13**.",
+              "skill": "Related rates: more setups",
+              "hint": "Product rule.",
+              "image": "images/calc-u4/tp/q-tri.png",
+              "alt": "Triangle b = 4, h = 10"
+            },
+            {
+              "type": "number",
+              "prompt": "An oil slick's area grows at 50π cm²/s. dr/dt when r = 5?",
+              "value": 5,
+              "tolerance": 0.01,
+              "explain": "50π = 2π(5)·r′ → **r′ = 5 cm/s**.",
+              "skill": "Related rates: more setups",
+              "unit": "cm/s",
+              "image": "images/calc-u4/tp/q-oil.png",
+              "alt": "Circle oil slick"
+            },
+            {
+              "type": "number",
+              "prompt": "Car A: 4 mi south going north at 30 mph. Car B: 3 mi east going east at 20 mph. dD/dt?",
+              "value": -12,
+              "tolerance": 0.01,
+              "explain": "D = 5. (3·20 + 4·(−30))/5 = **−12 mph** (getting closer).",
+              "skill": "Related rates: more setups",
+              "unit": "mph",
+              "hint": "A approaches the intersection → negative rate.",
+              "image": "images/calc-u4/tp/q-cars.png",
+              "alt": "Car A south going north, car B east going east"
+            },
+            {
+              "type": "number",
+              "prompt": "f concave up, f(4) = 7, f′(4) = 0.5. Estimate f(4.2).",
+              "value": 7.1,
+              "tolerance": 0.001,
+              "explain": "7 + 0.5(0.2) = **7.1** (an underestimate).",
+              "skill": "Linearization from tables",
+              "image": "images/calc-u4/tp/q-lin.png",
+              "alt": "Card: f(4) = 7, f′(4) = 0.5"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "f concave up, f(4) = 7, f′(4) = 0.5: the estimate 7.1 for f(4.2) is an overestimate.",
+              "isTrue": false,
+              "explain": "Concave up → tangent lies **below** → **underestimate**.",
+              "skill": "Linearization from tables",
+              "image": "images/calc-u4/tp/q-lin.png",
+              "alt": "Card: concave up f"
+            },
+            {
+              "type": "choice",
+              "prompt": "dW/dt = ¼(100 − W). Which is d²W/dt²?",
+              "choices": [
+                "−(1/16)(100 − W)",
+                "¼",
+                "−¼W",
+                "(1/16)(100 − W)"
+              ],
+              "correct": 0,
+              "explain": "−¼·W′ = −¼·¼(100 − W).",
+              "skill": "Values vs rates in context",
+              "image": "images/calc-u4/tp/p-dWdt.png",
+              "alt": "Card: dW/dt = ¼(100 − W)"
             }
           ]
         }
