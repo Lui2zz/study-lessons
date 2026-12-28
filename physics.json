@@ -2,7 +2,7 @@
   "format": 1,
   "id": "physics",
   "title": "Physics",
-  "updated": "2026-11-23",
+  "updated": "2026-12-28",
   "fundamentals": [
     {
       "id": "phys-f-speed",
@@ -509,6 +509,196 @@
       "skill": "Upthrust",
       "image": "images/ch5-dynamics-statics/d-boat.png",
       "alt": "A boat floating on water with weight down and upthrust up"
+    },
+    {
+      "id": "phys-f-couple-distance",
+      "type": "choice",
+      "prompt": "For a couple, which distance goes in torque = F × distance?",
+      "choices": [
+        "Slanted distance d",
+        "Perpendicular distance s",
+        "Half of s"
+      ],
+      "correct": 1,
+      "explain": "**Perpendicular** distance between the forces.",
+      "skill": "Spot the couple",
+      "image": "images/ch5-review/c-blob.png",
+      "alt": "A body with force F to the right at the top and force F to the left at the bottom. d is the slanted distance between the points; s is the vertical distance between the two force lines"
+    },
+    {
+      "id": "phys-f-couple-wheel",
+      "type": "choice",
+      "prompt": "Two forces F at opposite edges of a wheel, radius r. Torque =",
+      "choices": [
+        "Fr",
+        "F ÷ r",
+        "2Fr"
+      ],
+      "correct": 2,
+      "explain": "They’re 2r apart: **2Fr**.",
+      "skill": "Spot the couple",
+      "image": "images/ch5-review/c-wheel60.png",
+      "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm"
+    },
+    {
+      "id": "phys-f-tipping",
+      "type": "choice",
+      "prompt": "A beam is about to tip about C. The force at the other support B is:",
+      "choices": [
+        "zero",
+        "equal to the weight",
+        "doubled"
+      ],
+      "correct": 0,
+      "explain": "It’s just lifting off: **F_B = 0**.",
+      "skill": "Beams on two supports",
+      "image": "images/ch5-review/b-man.png",
+      "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D"
+    },
+    {
+      "id": "phys-f-moment-base-units",
+      "type": "choice",
+      "prompt": "SI base units of moment:",
+      "choices": [
+        "kg m s⁻²",
+        "kg m² s⁻²",
+        "kg m² s⁻³"
+      ],
+      "correct": 1,
+      "explain": "(kg m s⁻²) × m = **kg m² s⁻²**",
+      "skill": "Words that score marks",
+      "image": "images/ch5-review/b-man.png",
+      "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D"
+    },
+    {
+      "id": "phys-f-mixture",
+      "type": "choice",
+      "prompt": "Density of a mixture =",
+      "choices": [
+        "average of the densities",
+        "sum of the densities",
+        "total mass ÷ total volume"
+      ],
+      "correct": 2,
+      "explain": "Always **total mass ÷ total volume**.",
+      "skill": "Density puzzles",
+      "image": "images/ch5-review/d-mix.png",
+      "alt": "Two liquids, density ρ and density 2ρ, of equal mass are mixed into one container"
+    },
+    {
+      "id": "phys-f-cm2-to-m2",
+      "type": "choice",
+      "prompt": "1 cm² =",
+      "choices": [
+        "10⁻⁴ m²",
+        "10⁻² m²",
+        "10⁻⁶ m²"
+      ],
+      "correct": 0,
+      "explain": "(10⁻²)² = **10⁻⁴**",
+      "skill": "Density puzzles",
+      "image": "images/ch5-review/d-units.png",
+      "alt": "One cubic centimetre equals one thousand cubic millimetres"
+    },
+    {
+      "id": "phys-f-cm3-to-m3",
+      "type": "choice",
+      "prompt": "1 cm³ =",
+      "choices": [
+        "10⁻³ m³",
+        "10⁻⁴ m³",
+        "10⁻⁶ m³"
+      ],
+      "correct": 2,
+      "explain": "(10⁻²)³ = **10⁻⁶**",
+      "skill": "Density puzzles",
+      "image": "images/ch5-review/d-units.png",
+      "alt": "One cubic centimetre equals one thousand cubic millimetres"
+    },
+    {
+      "id": "phys-f-meter-upthrust",
+      "type": "choice",
+      "prompt": "Upthrust on a hanging submerged object =",
+      "choices": [
+        "weight + reading",
+        "weight − reading",
+        "reading − weight"
+      ],
+      "correct": 1,
+      "explain": "**U = weight − reading**",
+      "skill": "Weighing things in a liquid",
+      "image": "images/ch5-review/u-meter.png",
+      "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. "
+    },
+    {
+      "id": "phys-f-fraction-under",
+      "type": "choice",
+      "prompt": "Fraction of a floating object under the liquid =",
+      "choices": [
+        "ρ_object ÷ ρ_liquid",
+        "ρ_liquid ÷ ρ_object",
+        "1 − ρ_object ÷ ρ_liquid"
+      ],
+      "correct": 0,
+      "explain": "**ρ_object ÷ ρ_liquid**. (1 − that is the part showing.)",
+      "skill": "Floating and sinking",
+      "image": "images/ch5-review/f-iceberg.png",
+      "alt": "An iceberg of density 917 kg per cubic metre floating in sea water of density 1030, mostly under water"
+    },
+    {
+      "id": "phys-f-pressure-gradient",
+      "type": "choice",
+      "prompt": "Gradient of a P against h graph =",
+      "choices": [
+        "ρ",
+        "ρg",
+        "P₀"
+      ],
+      "correct": 1,
+      "explain": "P = P₀ + ρgh, so gradient = **ρg**.",
+      "skill": "Pressure proofs and graphs",
+      "image": "images/ch5-review/p-graph.png",
+      "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa"
+    },
+    {
+      "id": "phys-f-pressure-intercept",
+      "type": "choice",
+      "prompt": "Intercept of a P against h graph =",
+      "choices": [
+        "density",
+        "zero",
+        "atmospheric pressure"
+      ],
+      "correct": 2,
+      "explain": "At h = 0 only the **atmosphere** pushes.",
+      "skill": "Pressure proofs and graphs",
+      "image": "images/ch5-review/p-graph.png",
+      "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa"
+    },
+    {
+      "id": "phys-f-same-level",
+      "type": "truefalse",
+      "prompt": "In a connected liquid at rest, points at the same level in the same liquid have the same pressure.",
+      "isTrue": true,
+      "explain": "That’s the rule that solves every manometer.",
+      "skill": "Manometers and U-tubes",
+      "image": "images/ch5-review/m-oil.png",
+      "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil"
+    },
+    {
+      "id": "phys-f-manometer-gas",
+      "type": "choice",
+      "prompt": "Open side higher than the gas side. P_gas =",
+      "choices": [
+        "P_atm + ρgh",
+        "P_atm − ρgh",
+        "ρgh only"
+      ],
+      "correct": 0,
+      "explain": "The gas is pushing harder: **P_atm + ρgh**.",
+      "skill": "Manometers and U-tubes",
+      "image": "images/ch5-review/m-gas.png",
+      "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 10.2 cm above the base and the open side level is 31.4 cm"
     }
   ],
   "units": [
@@ -5996,6 +6186,2234 @@
               "skill": "Kinetic model of matter",
               "image": "images/ch5-dynamics-statics/d-brownian.png",
               "alt": "Zig-zag random path of a smoke particle seen in a microscope"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5-review",
+      "title": "Test Review: Moments & Fluids",
+      "subtitle": "Couples, beams, cranes, floating, pressure, manometers",
+      "color": "green",
+      "number": 5,
+      "resources": [
+        {
+          "title": "Khan Academy · Torque and equilibrium",
+          "subtitle": "Videos and practice",
+          "url": "https://www.khanacademy.org/search?page_search_query=torque%20equilibrium"
+        },
+        {
+          "title": "Khan Academy · Buoyancy and pressure",
+          "subtitle": "Videos and practice",
+          "url": "https://www.khanacademy.org/search?page_search_query=buoyant%20force%20pressure"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ch5-review-diagnostic",
+          "title": "Test check-in",
+          "kind": "diagnostic",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Which disc has a couple acting on it?",
+              "choices": [
+                "D",
+                "C",
+                "B",
+                "A"
+              ],
+              "correct": 3,
+              "explain": "Only **A** has two forces that are equal, opposite **and** parallel.",
+              "skill": "Spot the couple",
+              "image": "images/ch5-review/c-four.png",
+              "alt": "Four discs. A: F up at the right edge and F down from the centre. B: F up at the left, 2F up at the right. C: F right at the top, 2F left at the bottom. D: F right at the top, F down at the right edge"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the size of the resultant torque on the rings.",
+              "value": 0.4,
+              "tolerance": 0.01,
+              "unit": "N m",
+              "explain": "20 × 0.10 = 2.0 anticlockwise\n12 × 0.20 = 2.4 clockwise\nResultant = **0.40 N m** clockwise.",
+              "skill": "Resultant torque and levers",
+              "hint": "Each pair: force × full distance apart. Then compare directions.",
+              "image": "images/ch5-review/r-machine2.png",
+              "alt": "Two rings with a pair of forces on each. 20 N at radius 5.0 cm anticlockwise, 12 N at radius 10 cm clockwise"
+            },
+            {
+              "type": "number",
+              "prompt": "Take moments about C to find the force at B.",
+              "value": 216.0,
+              "tolerance": 3.2,
+              "unit": "N",
+              "explain": "F_B × 5.0 = 240 × 2.0 + 600 × 1.0 = 1080\nF_B = **216 N**",
+              "skill": "Beams on two supports",
+              "hint": "Measure every distance from C.",
+              "image": "images/ch5-review/b-man3.png",
+              "alt": "A 8.0 m uniform beam AD of weight 240 N. Support B is 1.0 m from A, support C is 2.0 m from D. A 600 N person stands 3.0 m from D"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the tension in the cable.",
+              "value": 500.0,
+              "tolerance": 7.5,
+              "unit": "N",
+              "explain": "T sin 30° × 4 = 100 × 2 + 400 × 2 = 1000\nT = 250 ÷ 0.5 = **500 N**",
+              "skill": "Cables, pins and cranes",
+              "hint": "Moments about the pin. Only the vertical part of T turns the beam.",
+              "image": "images/ch5-review/w-beam3.png",
+              "alt": "A uniform 4 m beam of weight 100 N pinned to a wall, held by a cable at the far end at 30 degrees to the beam. A 400 N load is 2 m from the wall"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the smallest force F that starts to roll the wheel over the curb at P?",
+              "value": 166.7,
+              "tolerance": 2.5,
+              "unit": "N",
+              "explain": "d = √(25² − 20²) = 15 cm\nF is 50 − 5 = 45 cm above P.\nF × 45 = 500 × 15, so F = **167 N**",
+              "skill": "Angled forces and curbs",
+              "hint": "Moments about P. Find d with Pythagoras.",
+              "image": "images/ch5-review/a-curb2.png",
+              "alt": "A wheel of radius 25 cm and weight 500 N touching a curb of height 5 cm at P. Force F acts horizontally at the top of the wheel"
+            },
+            {
+              "type": "choice",
+              "prompt": "Equal masses of liquids with densities ρ and 3ρ are mixed. No volume is lost. What is the density of the mixture?",
+              "choices": [
+                "2ρ",
+                "1.5ρ",
+                "4ρ",
+                "1.33ρ"
+              ],
+              "correct": 1,
+              "explain": "Volume = m/ρ + m/3ρ = 4m/3ρ\nDensity = 2m ÷ (4m/3ρ) = **1.5ρ**",
+              "skill": "Density puzzles",
+              "hint": "Total mass ÷ total volume.",
+              "image": "images/ch5-review/d-mix3.png",
+              "alt": "Two liquids, density ρ and density 3ρ, of equal mass are mixed into one container"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which cuboid has the largest upthrust?",
+              "choices": [
+                "W",
+                "Z",
+                "They are all the same",
+                "Y"
+              ],
+              "correct": 2,
+              "explain": "Same volume, same liquid: **same upthrust**. The cuboid’s own density doesn’t matter.",
+              "skill": "What upthrust depends on",
+              "image": "images/ch5-review/u-cuboids.png",
+              "alt": "Four identical-size cuboids W, X, Y and Z with densities 4 rho, 2 rho, rho and 0.5 rho, all held at the same depth in water by rods"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the volume of the submerged object, in cm³. (water 1000 kg m⁻³, g = 9.81 m s⁻²)",
+              "value": 305.8,
+              "tolerance": 4.6,
+              "unit": "cm³",
+              "explain": "U = 8.0 − 5.0 = 3.0 N\nV = 3.0 ÷ (1000 × 9.81) = 3.06 × 10⁻⁴ m³ = **306 cm³**",
+              "skill": "Weighing things in a liquid",
+              "hint": "Upthrust = weight − reading.",
+              "image": "images/ch5-review/u-stone.png",
+              "alt": "A cylinder of weight 8.0 N hangs from a newton meter, fully submerged in water. The meter reads 5.0 N. "
+            },
+            {
+              "type": "number",
+              "prompt": "What percentage of the ball is **above** the water? (water 1000 kg m⁻³)",
+              "value": 40.0,
+              "tolerance": 1,
+              "unit": "%",
+              "explain": "Water displaced = 0.12 ÷ 1000 = 1.2 × 10⁻⁴ m³\nThat is 60% of the ball, so **40%** is above.",
+              "skill": "Floating and sinking",
+              "hint": "Floating: mass of water displaced = mass of ball.",
+              "image": "images/ch5-review/f-ball3.png",
+              "alt": "A ball of mass 0.12 kg and volume 2.0 × 10⁻⁴ m³ floats partly submerged in water"
+            },
+            {
+              "type": "number",
+              "prompt": "Use the graph to find the density of the liquid. (g = 9.81 m s⁻²)",
+              "value": 1359.0,
+              "tolerance": 90,
+              "unit": "kg m⁻³",
+              "explain": "Gradient = 0.20 × 10⁵ ÷ 1.5 = 1.33 × 10⁴ Pa m⁻¹\nρ = gradient ÷ g = **1360 kg m⁻³**",
+              "skill": "Pressure proofs and graphs",
+              "hint": "Gradient = ρg.",
+              "image": "images/ch5-review/p-graph2.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 1.2 x 10^5 Pa"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the height difference x.",
+              "value": 2.5,
+              "tolerance": 0.05,
+              "unit": "cm",
+              "explain": "Water height = 25.0 × 900 ÷ 1000 = 22.5 cm\nx = 25.0 − 22.5 = **2.5 cm**",
+              "skill": "Manometers and U-tubes",
+              "hint": "Pressures match at the dashed level. Find the water height first.",
+              "image": "images/ch5-review/m-oil3.png",
+              "alt": "A U-tube. The left arm has a 25.0 cm column of oil (density 900) on top of water. The right arm holds water whose surface is x below the top of the oil"
+            },
+            {
+              "type": "choice",
+              "prompt": "“Torque of a couple” means:",
+              "choices": [
+                "one force × perpendicular distance between the forces",
+                "one force ÷ distance between the forces",
+                "both forces added × radius ÷ 2",
+                "force × time"
+              ],
+              "correct": 0,
+              "explain": "**One** of the forces × the **perpendicular distance between** them.",
+              "skill": "Words that score marks",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-couples",
+          "title": "Spot the couple",
+          "symbol": "arrow.triangle.2.circlepath",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Couple checklist",
+              "text": "A **couple** needs all three:\n\n1. **Equal** size\n2. **Opposite** directions\n3. **Parallel**, not on the same line\n\nMiss one and it’s not a couple.",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: which pair of forces acts as a couple on the circular object?",
+              "choices": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "correct": 0,
+              "explain": "**A**: F up and F down. Equal, opposite, parallel.\nThey don’t need to be on opposite edges.",
+              "image": "images/ch5-review/c-four.png",
+              "alt": "Four discs. A: F up at the right edge and F down from the centre. B: F up at the left, 2F up at the right. C: F right at the top, 2F left at the bottom. D: F right at the top, F down at the right edge",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why is **D** not a couple?",
+              "choices": [
+                "The forces are not equal",
+                "The forces are not parallel",
+                "The forces are too close together",
+                "The disc has no pivot"
+              ],
+              "correct": 1,
+              "explain": "One points right, one points down. They’re at 90°, **not parallel**.",
+              "image": "images/ch5-review/c-four.png",
+              "alt": "Four discs. A: F up at the right edge and F down from the centre. B: F up at the left, 2F up at the right. C: F right at the top, 2F left at the bottom. D: F right at the top, F down at the right edge",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why is **C** not a couple?",
+              "choices": [
+                "The forces are on the edge",
+                "The forces point the same way",
+                "The forces are not equal",
+                "The forces are not parallel"
+              ],
+              "correct": 2,
+              "explain": "F and 2F are **not equal**, so there is also a resultant force of F to the left.",
+              "image": "images/ch5-review/c-four.png",
+              "alt": "Four discs. A: F up at the right edge and F down from the centre. B: F up at the left, 2F up at the right. C: F right at the top, 2F left at the bottom. D: F right at the top, F down at the right edge",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "read",
+              "title": "Which distance?",
+              "text": "**Torque = F × perpendicular distance between the two force lines**\n\nNot the slanted distance.\nNot 2F. Use **one** force.",
+              "image": "images/ch5-review/c-blob.png",
+              "alt": "A body with force F to the right at the top and force F to the left at the bottom. d is the slanted distance between the points; s is the vertical distance between the two force lines"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: what is the magnitude of the torque on the body?",
+              "choices": [
+                "Fd",
+                "2Fd",
+                "2Fs",
+                "Fs"
+              ],
+              "correct": 3,
+              "explain": "s is the **perpendicular** distance between the lines. d is slanted, so it’s a trap.\nTorque = **Fs**",
+              "hint": "Which distance is at 90° to the forces?",
+              "image": "images/ch5-review/c-blob.png",
+              "alt": "A body with force F to the right at the top and force F to the left at the bottom. d is the slanted distance between the points; s is the vertical distance between the two force lines",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the torque on the rod.",
+              "value": 4.8,
+              "tolerance": 0.072,
+              "unit": "N m",
+              "explain": "Use the perpendicular distance, 0.40 m:\n12 × 0.40 = **4.8 N m**\n(0.50 m is the trap.)",
+              "hint": "Which length is at 90° to the forces?",
+              "image": "images/ch5-review/c-rod.png",
+              "alt": "A sloping rod 0.50 m long. 12 N acts up at the right end and 12 N down at the left end. The horizontal distance between the force lines is 0.40 m",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: calculate the torque of the couple on the wheel.",
+              "value": 17.5,
+              "tolerance": 0.26,
+              "unit": "N m",
+              "explain": "Distance between forces = 2 × 0.25 = 0.50 m\n35 × 0.50 = **17.5 N m**",
+              "hint": "You’re given the radius. How far apart are the forces?",
+              "image": "images/ch5-review/c-wheel35.png",
+              "alt": "A wheel with two vertical 35 N forces at its left and right edges in opposite directions. The radius is 25 cm",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find the torque.",
+              "value": 6.0,
+              "tolerance": 0.09,
+              "unit": "N m",
+              "explain": "20 × 0.30 = **6.0 N m**",
+              "hint": "Diameter, in metres.",
+              "image": "images/ch5-review/c-wheel20.png",
+              "alt": "A wheel with two vertical 20 N forces at its left and right edges in opposite directions. The radius is 15 cm",
+              "skill": "Spot the couple"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "A couple gives the wheel a resultant force.",
+              "isTrue": false,
+              "explain": "Equal and opposite forces cancel. Resultant force = 0, but resultant torque ≠ 0.",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm",
+              "skill": "Spot the couple"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-resultant-torque",
+          "title": "Resultant torque and levers",
+          "symbol": "gearshape",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Many couples",
+              "text": "1. Work out **F × 2r** for each pair.\n2. Label each one **clockwise** or **anticlockwise**.\n3. **Subtract** the smaller total from the bigger.\n\nDon’t just add them all.",
+              "image": "images/ch5-review/r-machine2.png",
+              "alt": "Two rings with a pair of forces on each. 20 N at radius 5.0 cm anticlockwise, 12 N at radius 10 cm clockwise"
+            },
+            {
+              "type": "number",
+              "prompt": "Torque of the 20 N pair?",
+              "value": 2.0,
+              "tolerance": 0.03,
+              "unit": "N m",
+              "explain": "20 × (2 × 0.050) = **2.0 N m** anticlockwise",
+              "hint": "2r in metres.",
+              "image": "images/ch5-review/r-machine2.png",
+              "alt": "Two rings with a pair of forces on each. 20 N at radius 5.0 cm anticlockwise, 12 N at radius 10 cm clockwise",
+              "skill": "Resultant torque and levers"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: which pair turns the **opposite** way to the others?",
+              "choices": [
+                "50 N",
+                "30 N",
+                "16 N",
+                "25 N"
+              ],
+              "correct": 1,
+              "explain": "The **30 N** pair is up on the left and down on the right: clockwise. The rest are anticlockwise.",
+              "hint": "Follow each arrow around the centre.",
+              "image": "images/ch5-review/r-machine.png",
+              "alt": "Four rings with a pair of forces on each. 50 N at radius 4.0 cm anticlockwise, 30 N at 6.5 cm clockwise, 16 N at 10 cm anticlockwise, 25 N at 12 cm anticlockwise",
+              "skill": "Resultant torque and levers"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: what is the resultant torque?",
+              "choices": [
+                "4.7 N m",
+                "8.6 N m",
+                "9.3 N m",
+                "17.1 N m"
+              ],
+              "correct": 2,
+              "explain": "50 × 0.080 = 4.0 ↺\n16 × 0.20 = 3.2 ↺\n25 × 0.24 = 6.0 ↺\n30 × 0.13 = 3.9 ↻\n\n13.2 − 3.9 = **9.3 N m**\n\n17.1 is what you get if you add them all.",
+              "hint": "Three pairs turn one way, one turns the other.",
+              "image": "images/ch5-review/r-machine.png",
+              "alt": "Four rings with a pair of forces on each. 50 N at radius 4.0 cm anticlockwise, 30 N at 6.5 cm clockwise, 16 N at 10 cm anticlockwise, 25 N at 12 cm anticlockwise",
+              "skill": "Resultant torque and levers"
+            },
+            {
+              "type": "read",
+              "title": "Force and torque are separate",
+              "text": "Check them one at a time.\n\n**Resultant force:** add the arrows as vectors.\n**Resultant torque:** does each pair turn it?\n\nTwo equal forces in the **same** direction, either side of the centre: force yes, torque no.",
+              "image": "images/ch5-review/r-four.png",
+              "alt": "A disc with 45 N up at the left edge, 45 N down at the right edge, 30 N right at the top and 30 N right at the bottom"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: which row is correct?",
+              "choices": [
+                "Force non-zero, torque non-zero",
+                "Force non-zero, torque zero",
+                "Force zero, torque non-zero",
+                "Force zero, torque zero"
+              ],
+              "correct": 0,
+              "explain": "30 N + 30 N both go right: resultant force = 60 N.\nThe 45 N pair is a couple: resultant torque ≠ 0.",
+              "hint": "Do the 30 N forces cancel? Do the 45 N forces turn it?",
+              "image": "images/ch5-review/r-four.png",
+              "alt": "A disc with 45 N up at the left edge, 45 N down at the right edge, 30 N right at the top and 30 N right at the bottom",
+              "skill": "Resultant torque and levers"
+            },
+            {
+              "type": "choice",
+              "prompt": "Now one 15 N force is flipped. Which is correct?",
+              "choices": [
+                "Force non-zero, torque zero",
+                "Force zero, torque zero",
+                "Force non-zero, torque non-zero",
+                "Force zero, torque non-zero"
+              ],
+              "correct": 3,
+              "explain": "Now both pairs are couples. Forces cancel; both turn it clockwise.",
+              "image": "images/ch5-review/r-four2.png",
+              "alt": "A disc with 20 N up at the left edge, 20 N down at the right edge, 15 N right at the top and 15 N left at the bottom",
+              "skill": "Resultant torque and levers"
+            },
+            {
+              "type": "read",
+              "title": "Lever and disc",
+              "text": "The lever and disc turn together, so the torques match:\n\n**F × lever length = weight × disc radius**\n\nLeft side is a couple (full length). Right side is one force (radius).",
+              "image": "images/ch5-review/r-lever.png",
+              "alt": "A lever of length 1.20 m with force F at each end turns a spindle and a disc of radius 0.20 m. A string from the disc goes over a pulley to a 900 N weight"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: minimum force F at each end to lift the weight?",
+              "choices": [
+                "75 N",
+                "150 N",
+                "300 N",
+                "950 N"
+              ],
+              "correct": 1,
+              "explain": "F × 1.20 = 900 × 0.20 = 180\nF = **150 N**",
+              "hint": "Couple on the lever = moment of the string on the disc.",
+              "image": "images/ch5-review/r-lever.png",
+              "alt": "A lever of length 1.20 m with force F at each end turns a spindle and a disc of radius 0.20 m. A string from the disc goes over a pulley to a 900 N weight",
+              "skill": "Resultant torque and levers"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find the minimum F.",
+              "value": 75.0,
+              "tolerance": 1.1,
+              "unit": "N",
+              "explain": "F × 0.80 = 600 × 0.10 = 60\nF = **75 N**",
+              "hint": "F × full length = W × r.",
+              "image": "images/ch5-review/r-lever2.png",
+              "alt": "A lever of length 0.80 m with force F at each end turns a spindle and a disc of radius 0.10 m. A string from the disc goes over a pulley to a 600 N weight",
+              "skill": "Resultant torque and levers"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-beams",
+          "title": "Beams on two supports",
+          "symbol": "ruler",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Beam recipe",
+              "text": "1. Pick the pivot where an **unknown** force acts. That force drops out.\n2. Measure every distance **from that pivot**.\n3. Clockwise = anticlockwise.\n4. Up = down gives the last force.\n\nUniform beam: its weight acts at the **middle**.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D"
+            },
+            {
+              "type": "number",
+              "prompt": "How far is the beam’s 380 N weight from **C**?",
+              "value": 2.5,
+              "tolerance": 0.037,
+              "unit": "m",
+              "explain": "The middle is 4.5 m from D. C is 2.0 m from D.\n4.5 − 2.0 = **2.5 m**",
+              "hint": "Find the middle of the 9.0 m beam first.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: by taking moments about C, find the force at B.",
+              "value": 430.0,
+              "tolerance": 6.5,
+              "unit": "N",
+              "explain": "F_B × 5.0 = 380 × 2.5 + 750 × 1.6\n= 950 + 1200 = 2150\nF_B = **430 N**",
+              "hint": "The man is 3.6 − 2.0 m from C.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "number",
+              "prompt": "Now find the force at C.",
+              "value": 700.0,
+              "tolerance": 10.0,
+              "unit": "N",
+              "explain": "Up = down: F_C = 380 + 750 − 430 = **700 N**",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why does F_C cause no moment about C?",
+              "choices": [
+                "It is balanced by F_B",
+                "It acts upwards",
+                "Its perpendicular distance from C is zero",
+                "The beam is uniform"
+              ],
+              "correct": 2,
+              "explain": "Moment = F × distance. The force acts **through** C, so the distance is 0.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "read",
+              "title": "About to tip",
+              "text": "Tipping about C means the beam is just lifting off B.\n\nSo **F_B = 0**.\n\nOnly two moments are left: beam weight = man’s weight.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: the man walks towards D. Find his smallest distance x from **D** without tipping the beam.",
+              "value": 0.7333,
+              "tolerance": 0.011,
+              "unit": "m",
+              "explain": "380 × 2.5 = 750 × y\ny = 1.27 m past C\nx = 2.0 − 1.27 = **0.73 m** from D",
+              "hint": "Set F_B = 0. Find his distance from C, then convert to D.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find the force at B.",
+              "value": 466.7,
+              "tolerance": 7.0,
+              "unit": "N",
+              "explain": "F_B × 6.0 = 400 × 3.0 + 800 × 2.0 = 2800\nF_B = **467 N**",
+              "hint": "Distances from C.",
+              "image": "images/ch5-review/b-man2.png",
+              "alt": "A 10.0 m uniform beam AD of weight 400 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 800 N person stands 4.0 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "number",
+              "prompt": "He walks towards D. How far from D is he when it’s about to tip?",
+              "value": 0.5,
+              "tolerance": 0.02,
+              "unit": "m",
+              "explain": "400 × 3.0 = 800 × y, y = 1.5 m past C\nx = 2.0 − 1.5 = **0.50 m**",
+              "hint": "F_B = 0.",
+              "image": "images/ch5-review/b-man2.png",
+              "alt": "A 10.0 m uniform beam AD of weight 400 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 800 N person stands 4.0 m from D",
+              "skill": "Beams on two supports"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question: show that n = g(m_f + m_d + M), and that d = (m_d/m_f) × 0.5l balances the seesaw.",
+              "solution": "**Forces:** up = down\nn = m_f g + m_d g + M g = **g(m_f + m_d + M)**\n\n**Moments about the pivot:** n and Mg act through it, so they have no moment.\nm_f g × d = m_d g × 0.5l\n\ng cancels:\n**d = (m_d/m_f) × 0.5l**",
+              "hint": "Two separate steps: vertical forces, then moments about the pivot.",
+              "image": "images/ch5-review/b-seesaw.png",
+              "alt": "A seesaw pivoted at its centre. The father sits a distance d left of the pivot, the daughter sits at the right end, half the length l from the pivot. The normal force n acts up at the pivot",
+              "skill": "Beams on two supports"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-cables-cranes",
+          "title": "Cables, pins and cranes",
+          "symbol": "triangle",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Cable recipe",
+              "text": "**1. Moments about the pin** → tension.\nOnly T sin θ turns the beam.\n\n**2. Horizontal:** pin H = T cos θ\n\n**3. Vertical:** pin V = weights − T sin θ\n\n**4. Combine:** R = √(H² + V²), tan φ = V/H",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the tension in the cable.",
+              "value": 313.0,
+              "tolerance": 4.7,
+              "unit": "N",
+              "explain": "T sin 53° × 8 = 200 × 4 + 600 × 2 = 2000\nT sin 53° = 250\nT = **313 N**",
+              "hint": "Moments about the pin. The beam’s weight acts at 4 m.",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "Horizontal force of the pin on the beam?",
+              "value": 188.4,
+              "tolerance": 2.8,
+              "unit": "N",
+              "explain": "H = T cos 53° = 313 × 0.602 = **188 N**",
+              "hint": "It balances the horizontal part of T.",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "Vertical force of the pin on the beam?",
+              "value": 550.0,
+              "tolerance": 8.2,
+              "unit": "N",
+              "explain": "V = 200 + 600 − 250 = **550 N**",
+              "hint": "Up = down.",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "Magnitude of the pin’s force?",
+              "value": 581.4,
+              "tolerance": 8.7,
+              "unit": "N",
+              "explain": "R = √(188² **+** 550²) = **581 N**\n(Add the squares, never multiply.)",
+              "hint": "Pythagoras.",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "Its angle above the horizontal?",
+              "value": 71.09,
+              "tolerance": 1.1,
+              "unit": "°",
+              "explain": "tan φ = 550 ÷ 188, φ = **71.1°**",
+              "hint": "tan φ = vertical ÷ horizontal.",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find the tension.",
+              "value": 966.7,
+              "tolerance": 14.0,
+              "unit": "N",
+              "explain": "T sin 30° × 6 = 300 × 3 + 500 × 4 = 2900\nT = 483 ÷ 0.5 = **967 N**",
+              "hint": "The beam’s weight acts at 3 m.",
+              "image": "images/ch5-review/w-beam2.png",
+              "alt": "A uniform 6 m beam of weight 300 N pinned to a wall, held by a cable at the far end at 30 degrees to the beam. A 500 N load is 4 m from the wall",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "read",
+              "title": "Crane recipe",
+              "text": "A smooth support at B can only push **horizontally**.\n\nThe pin at A does the rest:\n• A horizontal = B\n• A vertical = total weight\n\nTake moments about **A** to get B first.",
+              "image": "images/ch5-review/w-crane.png",
+              "alt": "A crane pinned to a wall at A and resting on a smooth support B, 1.0 m below A. Its 3000 kg mass acts 2 m from the wall line and the 10 000 kg load hangs 6 m away"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the reaction force at B, in units of 10⁵ N. (g = 9.81 m s⁻²)",
+              "value": 6.475,
+              "tolerance": 0.097,
+              "unit": "× 10⁵ N",
+              "explain": "B × 1.0 = (3000 × 2 + 10 000 × 6) × 9.81\nB = 647 000 N = **6.47 × 10⁵ N**",
+              "hint": "Moments about A. Turn masses into weights.",
+              "image": "images/ch5-review/w-crane.png",
+              "alt": "A crane pinned to a wall at A and resting on a smooth support B, 1.0 m below A. Its 3000 kg mass acts 2 m from the wall line and the 10 000 kg load hangs 6 m away",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "Now find the magnitude of the force at A, in units of 10⁵ N.",
+              "value": 6.599,
+              "tolerance": 0.099,
+              "unit": "× 10⁵ N",
+              "explain": "A horizontal = 647 000 N\nA vertical = 13 000 × 9.81 = 128 000 N\nA = √(647² + 128²) kN = **6.60 × 10⁵ N**\n(The packet’s key says 6.59: just rounding.)",
+              "hint": "Horizontal = B. Vertical = both weights.",
+              "image": "images/ch5-review/w-crane.png",
+              "alt": "A crane pinned to a wall at A and resting on a smooth support B, 1.0 m below A. Its 3000 kg mass acts 2 m from the wall line and the 10 000 kg load hangs 6 m away",
+              "skill": "Cables, pins and cranes"
+            },
+            {
+              "type": "number",
+              "prompt": "New crane: find the force at B, in kN. (g = 9.81 m s⁻²)",
+              "value": 112.8,
+              "tolerance": 1.7,
+              "unit": "kN",
+              "explain": "B × 2.0 = (2000 × 1.5 + 5000 × 4) × 9.81 = 225 600\nB = **113 kN**",
+              "hint": "A to B is 2.0 m here.",
+              "image": "images/ch5-review/w-crane2.png",
+              "alt": "A crane pinned to a wall at A and resting on a smooth support B, 2.0 m below A. Its 2000 kg mass acts 1.5 m from the wall line and the 5000 kg load hangs 4 m away",
+              "skill": "Cables, pins and cranes"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-angles",
+          "title": "Angled forces and curbs",
+          "symbol": "angle",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Wheel and curb",
+              "text": "The wheel pivots about **P**, the corner of the curb.\n\n• F is at the top: its distance from P is **2r − h**\n• Weight’s distance is **d = √(r² − (r − h)²)**\n\nThen F(2r − h) = W d",
+              "image": "images/ch5-review/a-curb.png",
+              "alt": "A wheel of radius 30 cm and weight 700 N touching a curb of height 10 cm at P. Force F acts horizontally at the top of the wheel"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question, step 1: find d in metres.",
+              "value": 0.2236,
+              "tolerance": 0.005,
+              "unit": "m",
+              "explain": "d = √(0.30² − 0.20²) = **0.224 m**",
+              "hint": "r = 0.30 m, r − h = 0.20 m.",
+              "image": "images/ch5-review/a-curb.png",
+              "alt": "A wheel of radius 30 cm and weight 700 N touching a curb of height 10 cm at P. Force F acts horizontally at the top of the wheel",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "number",
+              "prompt": "Step 2: find the force F.",
+              "value": 313.0,
+              "tolerance": 8,
+              "unit": "N",
+              "explain": "F × 0.50 = 700 × 0.224\nF = **313 N** (the packet’s “300 N” is this as an estimate)",
+              "hint": "F is 0.60 − 0.10 m above P.",
+              "image": "images/ch5-review/a-curb.png",
+              "alt": "A wheel of radius 30 cm and weight 700 N touching a curb of height 10 cm at P. Force F acts horizontally at the top of the wheel",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "read",
+              "title": "Force at an angle",
+              "text": "Only the part at **90° to the radius** turns the disc.\n\nIf the angle is measured from the radius line, that part is **F sin θ**.",
+              "image": "images/ch5-review/a-disc.png",
+              "alt": "A pinned disc. F1 acts up at the right edge and F1 down at the left edge. F2 acts at half the radius from the pin, at 30 degrees to the radius line"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: the disc is in equilibrium. Express F₂ in terms of F₁.",
+              "choices": [
+                "F₂ = 2F₁",
+                "F₂ = 4F₁",
+                "F₂ = 8F₁",
+                "F₂ = F₁"
+              ],
+              "correct": 2,
+              "explain": "Couple: F₁ × 2r\nF₂ moment: F₂ sin 30° × ½r = F₂ r/4\n2F₁r = F₂r/4, so **F₂ = 8F₁**",
+              "hint": "Couple of the F₁ pair = moment of F₂.",
+              "image": "images/ch5-review/a-disc.png",
+              "alt": "A pinned disc. F1 acts up at the right edge and F1 down at the left edge. F2 acts at half the radius from the pin, at 30 degrees to the radius line",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "number",
+              "prompt": "The couple from the F₁ pair is 0.26 N m and r = 42 mm. Find F₂.",
+              "value": 24.76,
+              "tolerance": 0.37,
+              "unit": "N",
+              "explain": "F₁ = 0.26 ÷ 0.084 = 3.10 N\nF₂ = 8 × 3.10 = **24.8 N**\n\nThe packet’s key says 1.04 N, but that leaves out the radius. Ask your teacher about it.",
+              "hint": "Find F₁ first. The F₁ forces are 2r apart, in metres.",
+              "image": "images/ch5-review/a-disc.png",
+              "alt": "A pinned disc. F1 acts up at the right edge and F1 down at the left edge. F2 acts at half the radius from the pin, at 30 degrees to the radius line",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the force of the pin on the disc?",
+              "choices": [
+                "Zero",
+                "Equal to F₁, down",
+                "Equal to 2F₁, up",
+                "Equal to F₂, up"
+              ],
+              "correct": 3,
+              "explain": "The two F₁ forces cancel. The pin must balance F₂, so it’s **F₂ upwards**.",
+              "hint": "Which forces already cancel?",
+              "image": "images/ch5-review/a-disc.png",
+              "alt": "A pinned disc. F1 acts up at the right edge and F1 down at the left edge. F2 acts at half the radius from the pin, at 30 degrees to the radius line",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "read",
+              "title": "Sloping rod",
+              "text": "Take moments about the end on the ground, **A**. The ground’s force drops out.\n\nWeight’s turning part = **W sin θ**, where θ is between the weight and the rod.",
+              "image": "images/ch5-review/a-rod.png",
+              "alt": "A rod AB resting on the ground at A. Going from B: 0.60 m to the stick at C which pushes with 4.6 N at right angles, then 0.60 m to the weight 5.2 N at D, then 1.20 m to A. The weight is at 56 degrees to the rod. The string tension T acts at B at right angles to the rod"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the component of the weight perpendicular to the rod.",
+              "value": 4.311,
+              "tolerance": 0.065,
+              "unit": "N",
+              "explain": "5.2 × sin 56° = **4.3 N**",
+              "hint": "56° is between the weight and the rod.",
+              "image": "images/ch5-review/a-rod.png",
+              "alt": "A rod AB resting on the ground at A. Going from B: 0.60 m to the stick at C which pushes with 4.6 N at right angles, then 0.60 m to the weight 5.2 N at D, then 1.20 m to A. The weight is at 56 degrees to the rod. The string tension T acts at B at right angles to the rod",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: take moments about A to find T.",
+              "value": 1.295,
+              "tolerance": 0.03,
+              "unit": "N",
+              "explain": "Stick turns one way: 4.6 × 1.8 = 8.28\nOther way: 4.3 × 1.2 + T × 2.4\nT = (8.28 − 5.17) ÷ 2.4 = **1.3 N**",
+              "hint": "Distances from A: 1.2, 1.8 and 2.4 m.",
+              "image": "images/ch5-review/a-rod.png",
+              "alt": "A rod AB resting on the ground at A. Going from B: 0.60 m to the stick at C which pushes with 4.6 N at right angles, then 0.60 m to the weight 5.2 N at D, then 1.20 m to A. The weight is at 56 degrees to the rod. The string tension T acts at B at right angles to the rod",
+              "skill": "Angled forces and curbs"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find T.",
+              "value": 1.036,
+              "tolerance": 0.03,
+              "unit": "N",
+              "explain": "6.0 × 1.5 = 8.0 sin 60° × 1.0 + T × 2.0\n9.0 = 6.93 + 2T\nT = **1.04 N**",
+              "hint": "Distances from A: 1.0, 1.5 and 2.0 m.",
+              "image": "images/ch5-review/a-rod2.png",
+              "alt": "A rod AB resting on the ground at A. Going from B: 0.50 m to the stick at C which pushes with 6.0 N at right angles, then 0.50 m to the weight 8.0 N at D, then 1.00 m to A. The weight is at 60 degrees to the rod. The string tension T acts at B at right angles to the rod",
+              "skill": "Angled forces and curbs"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-density",
+          "title": "Density puzzles",
+          "symbol": "scalemass",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Density triangle",
+              "text": "**ρ = m ÷ V** (never m × V)\n\nm = ρV\nV = m ÷ ρ\n\nRod or cylinder: **V = area × length**",
+              "image": "images/ch5-review/d-rod.png",
+              "alt": "A uniform rod of length 2.4 m, weight 5.2 N, density 790 kg per cubic metre and cross-sectional area A"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the cross-sectional area A, in mm². (g = 9.81 m s⁻²)",
+              "value": 279.6,
+              "tolerance": 4.2,
+              "unit": "mm²",
+              "explain": "m = 5.2 ÷ 9.81 = 0.530 kg\nV = 0.530 ÷ 790 = 6.71 × 10⁻⁴ m³\nA = V ÷ 2.4 = 2.8 × 10⁻⁴ m² = **280 mm²**",
+              "hint": "Weight → mass → volume → area. 1 m² = 10⁶ mm².",
+              "image": "images/ch5-review/d-rod.png",
+              "alt": "A uniform rod of length 2.4 m, weight 5.2 N, density 790 kg per cubic metre and cross-sectional area A",
+              "skill": "Density puzzles"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find A in mm². (g = 9.81 m s⁻²)",
+              "value": 1019.0,
+              "tolerance": 15.0,
+              "unit": "mm²",
+              "explain": "m = 0.917 kg\nV = 0.917 ÷ 600 = 1.53 × 10⁻³ m³\nA = 1.02 × 10⁻³ m² = **1020 mm²**",
+              "hint": "Same four steps.",
+              "image": "images/ch5-review/d-rod2.png",
+              "alt": "A uniform rod of length 1.5 m, weight 9.0 N, density 600 kg per cubic metre and cross-sectional area A",
+              "skill": "Density puzzles"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: which is a unit for density?",
+              "choices": [
+                "N m⁻³",
+                "g mm⁻¹",
+                "kg cm⁻²",
+                "μg mm⁻³"
+              ],
+              "correct": 3,
+              "explain": "Density = **mass ÷ volume**, so mass unit × length⁻³.\nN m⁻³ has a force, not a mass.",
+              "image": "images/ch5-review/d-units.png",
+              "alt": "One cubic centimetre equals one thousand cubic millimetres",
+              "skill": "Density puzzles"
+            },
+            {
+              "type": "read",
+              "title": "Mixtures",
+              "text": "**Mixture density = total mass ÷ total volume**\n\nNever just average the densities.\n\nEqual masses: call each mass m, so the volumes are m/ρ₁ and m/ρ₂.",
+              "image": "images/ch5-review/d-mix.png",
+              "alt": "Two liquids, density ρ and density 2ρ, of equal mass are mixed into one container"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: equal masses of liquids with densities ρ and 2ρ are mixed. Density of the mixture?",
+              "choices": [
+                "(3/2)ρ",
+                "(4/3)ρ",
+                "3ρ",
+                "(2/3)ρ"
+              ],
+              "correct": 1,
+              "explain": "V = m/ρ + m/2ρ = 3m/2ρ\nDensity = 2m ÷ (3m/2ρ) = **(4/3)ρ**",
+              "hint": "Write both volumes using m and ρ, then add.",
+              "image": "images/ch5-review/d-mix.png",
+              "alt": "Two liquids, density ρ and density 2ρ, of equal mass are mixed into one container",
+              "skill": "Density puzzles"
+            },
+            {
+              "type": "choice",
+              "prompt": "Now **equal volumes** are mixed. Density of the mixture?",
+              "choices": [
+                "(3/2)ρ",
+                "(4/3)ρ",
+                "3ρ",
+                "2ρ"
+              ],
+              "correct": 0,
+              "explain": "Mass = ρV + 2ρV = 3ρV, volume = 2V\nDensity = **(3/2)ρ**\nEqual volumes: a simple average works.",
+              "hint": "This time call each volume V.",
+              "image": "images/ch5-review/d-mixv.png",
+              "alt": "Two liquids, density ρ and density 2ρ, of equal volumes are mixed into one container",
+              "skill": "Density puzzles"
+            },
+            {
+              "type": "read",
+              "title": "Planet trick",
+              "text": "g ∝ M/R², and M = ρ × (4/3)πR³\n\nPut them together:\n**g ∝ ρR**\n\nSo just multiply the density ratio by the radius ratio.",
+              "image": "images/ch5-review/d-planet.png",
+              "alt": "Earth with density rho and radius R beside a planet with density ⅔ρ and radius 2R"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: a planet has ⅔ of Earth’s density and 2 × its radius. Find g on its surface.",
+              "value": 13.08,
+              "tolerance": 0.2,
+              "unit": "m s⁻²",
+              "explain": "g ∝ ρR: ⅔ × 2 = 4/3\n4/3 × 9.81 = **13.1 m s⁻²**",
+              "hint": "Multiply the two ratios.",
+              "image": "images/ch5-review/d-planet.png",
+              "alt": "Earth with density rho and radius R beside a planet with density ⅔ρ and radius 2R",
+              "skill": "Density puzzles"
+            },
+            {
+              "type": "number",
+              "prompt": "New planet: ½ the density, 3 × the radius. Find g.",
+              "value": 14.71,
+              "tolerance": 0.22,
+              "unit": "m s⁻²",
+              "explain": "½ × 3 = 1.5\n1.5 × 9.81 = **14.7 m s⁻²**",
+              "hint": "g ∝ ρR",
+              "image": "images/ch5-review/d-planet2.png",
+              "alt": "Earth with density rho and radius R beside a planet with density ½ρ and radius 3R",
+              "skill": "Density puzzles"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-upthrust-ideas",
+          "title": "What upthrust depends on",
+          "symbol": "drop",
+          "steps": [
+            {
+              "type": "read",
+              "title": "U = ρgV",
+              "text": "**Upthrust = ρ g V**\n\nρ = density of the **liquid**\nV = volume **under the liquid**\n\nIt does **not** depend on the object’s weight, density or depth (once it’s fully under).",
+              "image": "images/ch5-review/u-cuboids.png",
+              "alt": "Four identical-size cuboids W, X, Y and Z with densities 4 rho, 2 rho, rho and 0.5 rho, all held at the same depth in water by rods"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: which statement is correct?",
+              "choices": [
+                "The upthrust on W is twice that on X",
+                "The upthrust on X is twice that on W",
+                "The upthrust on each cuboid is the same",
+                "The upthrust on Y is zero"
+              ],
+              "correct": 2,
+              "explain": "Same liquid, same volume: **same upthrust**.",
+              "hint": "What does U = ρgV use?",
+              "image": "images/ch5-review/u-cuboids.png",
+              "alt": "Four identical-size cuboids W, X, Y and Z with densities 4 rho, 2 rho, rho and 0.5 rho, all held at the same depth in water by rods",
+              "skill": "What upthrust depends on"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: the upthrust on a submerged object is proportional to:",
+              "choices": [
+                "the density of the liquid",
+                "the density of the object",
+                "the total depth of the liquid",
+                "the weight of the object"
+              ],
+              "correct": 0,
+              "explain": "U = ρ_liquid × g × V, so U ∝ **density of the liquid**.",
+              "image": "images/ch5-review/u-meter.png",
+              "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. ",
+              "skill": "What upthrust depends on"
+            },
+            {
+              "type": "choice",
+              "prompt": "All the rods are cut. Which cuboid stays exactly where it is?",
+              "choices": [
+                "W",
+                "X",
+                "Y",
+                "Z"
+              ],
+              "correct": 2,
+              "explain": "Y has the **same density as water**, so its weight equals its upthrust.\nW and X sink, Z rises.",
+              "hint": "Compare each weight with the upthrust.",
+              "image": "images/ch5-review/u-cuboids.png",
+              "alt": "Four identical-size cuboids W, X, Y and Z with densities 4 rho, 2 rho, rho and 0.5 rho, all held at the same depth in water by rods",
+              "skill": "What upthrust depends on"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "Lowering the fully submerged cylinder deeper makes the upthrust bigger.",
+              "isTrue": false,
+              "explain": "Pressure rises on the top **and** the bottom by the same amount. The difference stays the same.",
+              "image": "images/ch5-review/u-meter.png",
+              "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. ",
+              "skill": "What upthrust depends on"
+            },
+            {
+              "type": "read",
+              "title": "Pressure arrows",
+              "text": "Pressure increases with depth:\n\n• Bottom arrows longest\n• Top arrows shortest\n• Side arrows **grow** steadily from top size to bottom size\n\nForces act on **all** sides, at 90° to the surface.",
+              "image": "images/ch5-review/u-arrows.png",
+              "alt": "Four blocks in a liquid, all with short arrows on top and longer arrows underneath. A: side arrows grow steadily from the top size to the bottom size. B: no side arrows. C: side arrows near the top are much shorter than the arrows on top. D: side arrows are all equal"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: which diagram shows the liquid’s forces to scale?",
+              "choices": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "correct": 0,
+              "explain": "**A**: side arrows start about the size of the top arrows and grow to the bottom size.\nIn C they start far too small. In D they never change.",
+              "hint": "At the top corner, side and top are at the same depth.",
+              "image": "images/ch5-review/u-arrows.png",
+              "alt": "Four blocks in a liquid, all with short arrows on top and longer arrows underneath. A: side arrows grow steadily from the top size to the bottom size. B: no side arrows. C: side arrows near the top are much shorter than the arrows on top. D: side arrows are all equal",
+              "skill": "What upthrust depends on"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why does the block feel an upthrust?",
+              "choices": [
+                "The sides push it up",
+                "Water is lighter than the block",
+                "Gravity is weaker in water",
+                "The pressure on the bottom is greater than on the top"
+              ],
+              "correct": 3,
+              "explain": "The bottom is **deeper**, so the push up is bigger than the push down.",
+              "image": "images/ch5-review/u-arrows.png",
+              "alt": "Four blocks in a liquid, all with short arrows on top and longer arrows underneath. A: side arrows grow steadily from the top size to the bottom size. B: no side arrows. C: side arrows near the top are much shorter than the arrows on top. D: side arrows are all equal",
+              "skill": "What upthrust depends on"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-weighing",
+          "title": "Weighing things in a liquid",
+          "symbol": "gauge",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Meter recipe",
+              "text": "Hanging and at rest:\n\n**reading + upthrust = weight**\n\nSo **U = weight − reading**\n\nThen U = ρgV finds a volume or a density.",
+              "image": "images/ch5-review/u-meter.png",
+              "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. "
+            },
+            {
+              "type": "number",
+              "prompt": "Find the upthrust on the cylinder.",
+              "value": 15.0,
+              "tolerance": 0.22,
+              "unit": "N",
+              "explain": "25.0 − 10.0 = **15.0 N**",
+              "image": "images/ch5-review/u-meter.png",
+              "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. ",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: the water is replaced by a liquid 10% denser. New reading?",
+              "choices": [
+                "9.0 N",
+                "8.5 N",
+                "11.0 N",
+                "11.5 N"
+              ],
+              "correct": 1,
+              "explain": "New U = 15.0 × 1.10 = 16.5 N\nReading = 25.0 − 16.5 = **8.5 N**",
+              "hint": "It’s the **upthrust** that goes up 10%, not the reading.",
+              "image": "images/ch5-review/u-meter.png",
+              "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. ",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: the water is replaced by a liquid 20% denser. New reading?",
+              "value": 8.4,
+              "tolerance": 0.05,
+              "unit": "N",
+              "explain": "U = 3.0 N → 3.0 × 1.20 = 3.6 N\n12.0 − 3.6 = **8.4 N**",
+              "hint": "Upthrust first.",
+              "image": "images/ch5-review/u-meter2.png",
+              "alt": "A cylinder of weight 12.0 N hangs from a newton meter, fully submerged in water. The meter reads 9.0 N. ",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "read",
+              "title": "The crown trick",
+              "text": "1. U = weight − reading\n2. V = U ÷ (ρ_water g)\n3. m = weight ÷ g\n4. ρ = m ÷ V\n\n**Shortcut:** ρ = ρ_water × weight ÷ upthrust",
+              "image": "images/ch5-review/u-crown.png",
+              "alt": "A crown hangs from a scale reading 7.84 N in air and 6.84 N when submerged in water"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the density of the crown.",
+              "value": 7840.0,
+              "tolerance": 120.0,
+              "unit": "kg m⁻³",
+              "explain": "U = 7.84 − 6.84 = 1.00 N\nρ = 1000 × 7.84 ÷ 1.00 = **7840 kg m⁻³**\nGold is 19 300, so it’s not gold.",
+              "hint": "Upthrust first, then volume.",
+              "image": "images/ch5-review/u-crown.png",
+              "alt": "A crown hangs from a scale reading 7.84 N in air and 6.84 N when submerged in water",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: what would the scale read in water if the crown were pure gold (19 300 kg m⁻³)?",
+              "value": 7.434,
+              "tolerance": 0.03,
+              "unit": "N",
+              "explain": "V = (7.84 ÷ 9.81) ÷ 19 300 = 4.14 × 10⁻⁵ m³\nU = 1000 × 9.81 × V = 0.41 N\nReading = 7.84 − 0.41 = **7.43 N**",
+              "hint": "Same weight, but a smaller volume.",
+              "image": "images/ch5-review/u-crown.png",
+              "alt": "A crown hangs from a scale reading 7.84 N in air and 6.84 N when submerged in water",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the density of the oil. (g = 9.81 m s⁻²)",
+              "value": 784.1,
+              "tolerance": 12.0,
+              "unit": "kg m⁻³",
+              "explain": "U = 5.3 − 4.8 = 0.5 N\nV = 13 × 5.0 = 65 cm³ = 6.5 × 10⁻⁵ m³\nρ = 0.5 ÷ (9.81 × 6.5 × 10⁻⁵) = **784 kg m⁻³**",
+              "hint": "1 cm³ = 10⁻⁶ m³.",
+              "image": "images/ch5-review/u-oil.png",
+              "alt": "A cylinder of weight 5.3 N hangs from a newton meter, fully submerged in oil. The meter reads 4.8 N. area, 13 cm², length, 5.0 cm",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the pressure difference between the top and bottom of the cylinder.",
+              "value": 384.6,
+              "tolerance": 5.8,
+              "unit": "Pa",
+              "explain": "Δp = ρgh = 784 × 9.81 × 0.050 = **385 Pa**\nCheck: U ÷ A = 0.5 ÷ 0.0013 = 385",
+              "hint": "Use the cylinder’s length as h.",
+              "image": "images/ch5-review/u-oil.png",
+              "alt": "A cylinder of weight 5.3 N hangs from a newton meter, fully submerged in oil. The meter reads 4.8 N. area, 13 cm², length, 5.0 cm",
+              "skill": "Weighing things in a liquid"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find the density of the liquid. (g = 9.81 m s⁻²)",
+              "value": 917.4,
+              "tolerance": 14.0,
+              "unit": "kg m⁻³",
+              "explain": "U = 0.9 N\nV = 10 × 10 = 100 cm³ = 1.0 × 10⁻⁴ m³\nρ = 0.9 ÷ (9.81 × 10⁻⁴) = **917 kg m⁻³**",
+              "hint": "U, then V, then ρ.",
+              "image": "images/ch5-review/u-oil2.png",
+              "alt": "A cylinder of weight 6.0 N hangs from a newton meter, fully submerged in liquid. The meter reads 5.1 N. area, 10 cm², length, 10 cm",
+              "skill": "Weighing things in a liquid"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-floating",
+          "title": "Floating and sinking",
+          "symbol": "water.waves",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Floating rule",
+              "text": "Floating: **upthrust = weight**\n\nThat gives a shortcut:\n\n**fraction under water = ρ_object ÷ ρ_liquid**\n\nFraction showing = 1 − that.",
+              "image": "images/ch5-review/f-iceberg.png",
+              "alt": "An iceberg of density 917 kg per cubic metre floating in sea water of density 1030, mostly under water"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: what percentage of the iceberg is under water?",
+              "value": 89.03,
+              "tolerance": 0.6,
+              "unit": "%",
+              "explain": "ρ_ice V g = ρ_sea V_under g\nV_under ÷ V = 917 ÷ 1030 = **89%**",
+              "hint": "Fraction under = ratio of densities.",
+              "image": "images/ch5-review/f-iceberg.png",
+              "alt": "An iceberg of density 917 kg per cubic metre floating in sea water of density 1030, mostly under water",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: what percentage of the ball’s volume is **above** the surface? (water 1.0 × 10³ kg m⁻³)",
+              "choices": [
+                "3.9%",
+                "38%",
+                "62%",
+                "96%"
+              ],
+              "correct": 2,
+              "explain": "V under = 0.50 ÷ 1000 = 5.0 × 10⁻⁴ m³\nFraction under = 5.0 ÷ 13 = 38%\nAbove = **62%**\n(38% is the trap.)",
+              "hint": "Find the volume of water displaced. Then read the question again.",
+              "image": "images/ch5-review/f-ball.png",
+              "alt": "A ball of mass 0.50 kg and volume 1.3 × 10⁻³ m³ floats partly submerged in water",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "number",
+              "prompt": "New ball: what percentage is above the surface? (water 1000 kg m⁻³)",
+              "value": 25.0,
+              "tolerance": 0.5,
+              "unit": "%",
+              "explain": "V under = 3.0 × 10⁻⁴ m³\n3.0 ÷ 4.0 = 75% under, **25%** above",
+              "hint": "Mass of water displaced = 0.30 kg.",
+              "image": "images/ch5-review/f-ball2.png",
+              "alt": "A ball of mass 0.30 kg and volume 4.0 × 10⁻⁴ m³ floats partly submerged in water",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question: show that h = (1 − ρi/ρw)H.",
+              "solution": "Floating: weight = upthrust\n\nVolume of ice = A H\nVolume under water = A(H − h)\n\nρi A H g = ρw A (H − h) g\n\nA and g cancel:\nρi H = ρw (H − h)\nH − h = (ρi/ρw) H\n\n**h = (1 − ρi/ρw) H**",
+              "hint": "How tall is the part under water?",
+              "image": "images/ch5-review/f-icecyl.png",
+              "alt": "A cylindrical iceberg of total height H floating in water with height h showing above the surface",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "read",
+              "title": "Extra forces",
+              "text": "If something else pulls or pushes, add it in:\n\n**Spring pulling down:** U = weight + tension\n\n**Sinking at constant speed:** weight = U + drag (drag acts **up**)\n\nConstant speed = balanced forces.",
+              "image": "images/ch5-review/f-spring.png",
+              "alt": "A cylinder of weight 24 N floats low in a liquid with its base 0.17 m below the surface, held down by a spring attached to the bottom with tension 8.0 N"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the upthrust on the cylinder.",
+              "value": 32.0,
+              "tolerance": 0.48,
+              "unit": "N",
+              "explain": "Up = down: U = 24 + 8.0 = **32 N**",
+              "hint": "Which way does the stretched spring pull?",
+              "image": "images/ch5-review/f-spring.png",
+              "alt": "A cylinder of weight 24 N floats low in a liquid with its base 0.17 m below the surface, held down by a spring attached to the bottom with tension 8.0 N",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: the cylinder’s cross-sectional area is 0.016 m². Find the density of the liquid. (g = 9.81 m s⁻²)",
+              "value": 1199.0,
+              "tolerance": 18.0,
+              "unit": "kg m⁻³",
+              "explain": "V under = 0.016 × 0.17 = 2.72 × 10⁻³ m³\nρ = 32 ÷ (9.81 × 2.72 × 10⁻³) = **1200 kg m⁻³**",
+              "hint": "Use the depth under the liquid, 0.17 m.",
+              "image": "images/ch5-review/f-spring.png",
+              "alt": "A cylinder of weight 24 N floats low in a liquid with its base 0.17 m below the surface, held down by a spring attached to the bottom with tension 8.0 N",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: how much mass must the bathysphere take on to sink at constant speed? (sea water 1030 kg m⁻³, g = 9.81 m s⁻²)",
+              "value": 2673.0,
+              "tolerance": 60,
+              "unit": "kg",
+              "explain": "V = (4/3)π(1.5)³ = 14.1 m³\nU = 1030 × 9.81 × 14.14 = 142 800 N\nTotal up = 142 800 + 1100 = 143 900 N\nMass needed = 143 900 ÷ 9.81 = 14 670 kg\nExtra = 14 670 − 12 000 = **2670 kg**",
+              "hint": "Constant speed: weight = upthrust + drag.",
+              "image": "images/ch5-review/f-bathy.png",
+              "alt": "A sphere of radius 1.50 m and mass 1.20 × 10⁴ kg sinks at constant speed. Upthrust and a drag of 1100 N act up, weight acts down",
+              "skill": "Floating and sinking"
+            },
+            {
+              "type": "number",
+              "prompt": "New sphere: how much extra mass is needed to sink at constant speed? (sea water 1030 kg m⁻³, g = 9.81 m s⁻²)",
+              "value": 365.4,
+              "tolerance": 12,
+              "unit": "kg",
+              "explain": "V = 4.19 m³, U = 42 330 N\nTotal up = 42 830 N\nMass needed = 4365 kg\nExtra = **365 kg**",
+              "hint": "Same steps.",
+              "image": "images/ch5-review/f-bathy2.png",
+              "alt": "A sphere of radius 1.00 m and mass 4000 kg sinks at constant speed. Upthrust and a drag of 500 N act up, weight acts down",
+              "skill": "Floating and sinking"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-pressure",
+          "title": "Pressure proofs and graphs",
+          "symbol": "chart.xyaxis.line",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Prove p = ρgh",
+              "text": "Memorise this chain:\n\n**V = Ah**\n**m = ρV = ρAh**\n**F = mg = ρAhg**\n**p = F ÷ A = ρgh**\n\nThe A cancels, so the shape doesn’t matter.",
+              "image": "images/ch5-review/p-column.png",
+              "alt": "A cylindrical container holding liquid of density rho to a height h. The base has area A"
+            },
+            {
+              "type": "choice",
+              "prompt": "In the proof, the weight of the liquid column is:",
+              "choices": [
+                "ρgh",
+                "ρAh",
+                "Ahg",
+                "ρAhg"
+              ],
+              "correct": 3,
+              "explain": "mass = ρAh, so weight = **ρAhg**.",
+              "hint": "Volume → mass → weight.",
+              "image": "images/ch5-review/p-column.png",
+              "alt": "A cylindrical container holding liquid of density rho to a height h. The base has area A",
+              "skill": "Pressure proofs and graphs"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question: show that the pressure on the base due to the liquid is p = ρgh.",
+              "solution": "Volume of liquid: V = Ah\n\nMass: m = ρV = ρAh\n\nWeight = force on base: F = mg = ρAhg\n\nPressure: p = F ÷ A = ρAhg ÷ A\n\n**p = ρgh**",
+              "hint": "Start with the volume of the cylinder.",
+              "image": "images/ch5-review/p-column.png",
+              "alt": "A cylindrical container holding liquid of density rho to a height h. The base has area A",
+              "skill": "Pressure proofs and graphs"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: why doesn’t the line pass through the origin?",
+              "choices": [
+                "The liquid is very dense",
+                "Atmospheric pressure acts on the base even when h = 0",
+                "The gradient is not constant",
+                "The container has weight"
+              ],
+              "correct": 1,
+              "explain": "With no liquid, the **atmosphere** still pushes. The intercept is 1.0 × 10⁵ Pa.",
+              "hint": "What’s the pressure when h = 0?",
+              "image": "images/ch5-review/p-graph.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa",
+              "skill": "Pressure proofs and graphs"
+            },
+            {
+              "type": "read",
+              "title": "Read the graph",
+              "text": "P = P₀ + ρgh is like y = c + mx\n\n**intercept = atmospheric pressure**\n**gradient = ρg**\n\nSo ρ = gradient ÷ 9.81\n\nDon’t forget the **× 10⁵** on the axis.",
+              "image": "images/ch5-review/p-graph.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the density of the liquid from this graph. (g = 9.81 m s⁻²)",
+              "value": 13590.0,
+              "tolerance": 500,
+              "unit": "kg m⁻³",
+              "explain": "Gradient = (3.0 − 1.0) × 10⁵ ÷ 1.5 = 1.33 × 10⁵\nρ = 1.33 × 10⁵ ÷ 9.81 = **13 600 kg m⁻³** (mercury)",
+              "hint": "Use (0, 1.0) and (1.5, 3.0).",
+              "image": "images/ch5-review/p-graph.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa",
+              "skill": "Pressure proofs and graphs"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find the pressure difference due to the liquid between P and Q. (g = 9.81 m s⁻²)",
+              "value": 784.8,
+              "tolerance": 12.0,
+              "unit": "Pa",
+              "explain": "Depth = 10.0 − 6.0 = 4.0 cm = 0.040 m\n2000 × 9.81 × 0.040 = **785 Pa** (option A, 780 Pa)",
+              "hint": "Only the height **between** the levels counts.",
+              "image": "images/ch5-review/m-pq.png",
+              "alt": "A U-tube of liquid of density 2000 kg per cubic metre. Level P is 10.0 cm above the base and level Q is 6.0 cm above the base",
+              "skill": "Pressure proofs and graphs"
+            },
+            {
+              "type": "read",
+              "title": "Average density",
+              "text": "If density falls **steadily to zero**, use the average:\n\n**average = half the sea-level value**\n\nThen P = ρ_avg × g × H",
+              "image": "images/ch5-review/p-atmos.png",
+              "alt": "A column of atmosphere of height H. The density falls steadily from 1.3 kg per cubic metre at sea level to zero at the top"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: estimate the height of the atmosphere.",
+              "choices": [
+                "7.8 km",
+                "16 km",
+                "77 km",
+                "150 km"
+              ],
+              "correct": 1,
+              "explain": "Average density = 0.65 kg m⁻³\nH = 100 000 ÷ (0.65 × 9.81) = 15 700 m ≈ **16 km**\n(7.8 km is what you get with 1.3.)",
+              "hint": "Use the average density.",
+              "image": "images/ch5-review/p-atmos.png",
+              "alt": "A column of atmosphere of height H. The density falls steadily from 1.3 kg per cubic metre at sea level to zero at the top",
+              "skill": "Pressure proofs and graphs"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-manometers",
+          "title": "Manometers and U-tubes",
+          "symbol": "thermometer.medium",
+          "steps": [
+            {
+              "type": "read",
+              "title": "The one rule",
+              "text": "**Same liquid, same level → same pressure.**\n\nDraw a level line at the **lowest** boundary between the two liquids.\n\nThen: pressure above the line on the left = pressure above it on the right.",
+              "image": "images/ch5-review/m-oil.png",
+              "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil"
+            },
+            {
+              "type": "read",
+              "title": "Oil and water",
+              "text": "Above the dashed line:\n\nρ_oil × h_oil = ρ_water × h_water\n(g cancels)\n\nThen **x = h_oil − h_water**\n\nThe tube’s width doesn’t matter.",
+              "image": "images/ch5-review/m-oil.png",
+              "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil"
+            },
+            {
+              "type": "number",
+              "prompt": "Step 1: how tall is the **water** column above the dashed line, in cm?",
+              "value": 25.5,
+              "tolerance": 0.1,
+              "unit": "cm",
+              "explain": "850 × 30.0 = 1000 × h\nh = **25.5 cm**\n(It’s one of the wrong options on the test question!)",
+              "hint": "ρ_oil h_oil = ρ_water h_water",
+              "image": "images/ch5-review/m-oil.png",
+              "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question (marked “will be on test”): the left arm has area A and the right arm 4A. Find x.",
+              "choices": [
+                "4.5 cm",
+                "6.2 cm",
+                "23.8 cm",
+                "25.5 cm"
+              ],
+              "correct": 0,
+              "explain": "Water height = 25.5 cm\nx = 30.0 − 25.5 = **4.5 cm**\nThe areas are a distraction.",
+              "hint": "x is the gap between the two tops.",
+              "image": "images/ch5-review/m-oil.png",
+              "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: find x.",
+              "value": 4.0,
+              "tolerance": 0.05,
+              "unit": "cm",
+              "explain": "Water height = 800 × 20.0 ÷ 1000 = 16.0 cm\nx = 20.0 − 16.0 = **4.0 cm**",
+              "hint": "Water height first.",
+              "image": "images/ch5-review/m-oil2.png",
+              "alt": "A U-tube. The left arm has a 20.0 cm column of oil (density 800) on top of water. The right arm holds water whose surface is x below the top of the oil",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "read",
+              "title": "Gas on one side",
+              "text": "**P_gas = P_atm ± ρgh**\n\nh = **difference** in levels\n\n• Open side higher → gas pressure is **bigger** (+)\n• Gas side higher → gas pressure is **smaller** (−)",
+              "image": "images/ch5-review/m-gas.png",
+              "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 10.2 cm above the base and the open side level is 31.4 cm"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: atmospheric pressure is 101 kPa. What’s the gas pressure?",
+              "choices": [
+                "99 kPa",
+                "100 kPa",
+                "102 kPa",
+                "103 kPa"
+              ],
+              "correct": 3,
+              "explain": "h = 31.4 − 10.2 = 21.2 cm = 0.212 m\nρgh = 1000 × 9.81 × 0.212 = 2080 Pa = 2.1 kPa\n101 + 2.1 = **103 kPa**",
+              "hint": "Subtract the heights. Is the gas winning or losing?",
+              "image": "images/ch5-review/m-gas.png",
+              "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 10.2 cm above the base and the open side level is 31.4 cm",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "number",
+              "prompt": "New picture: atmospheric pressure is 101 kPa. Find the gas pressure in kPa. (g = 9.81 m s⁻²)",
+              "value": 99.53,
+              "tolerance": 0.15,
+              "unit": "kPa",
+              "explain": "h = 0.15 m, ρgh = 1.47 kPa\nThe gas side is **higher**, so the gas is weaker:\n101 − 1.5 = **99.5 kPa**",
+              "hint": "Which side is pushed down?",
+              "image": "images/ch5-review/m-gas2.png",
+              "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 30 cm above the base and the open side level is 15 cm",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "number",
+              "prompt": "Now it’s mercury. Atmospheric pressure is 101 kPa. Find the gas pressure in kPa. (g = 9.81 m s⁻²)",
+              "value": 117.0,
+              "tolerance": 0.6,
+              "unit": "kPa",
+              "explain": "h = 0.12 m\n13 600 × 9.81 × 0.12 = 16.0 kPa\n101 + 16 = **117 kPa**",
+              "hint": "Use mercury’s density.",
+              "image": "images/ch5-review/m-gas3.png",
+              "alt": "A U-tube manometer containing mercury, 13600 kg m⁻³. The gas side level is 8 cm above the base and the open side level is 20 cm",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "read",
+              "title": "Mercury with water on top",
+              "text": "1. Water height = volume ÷ area\n2. Volumes match: **A₁h = A₂h₂**\n3. Level line under the water:\nρ_Hg (h + h₂) = ρ_water h_w",
+              "image": "images/ch5-review/m-merc.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 10.0 square cm and a narrow right arm of area 5.00 square cm. After 100 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: A₂ = 5.00 cm². 100 g of water is added. Find the height of the water column in cm.",
+              "value": 20.0,
+              "tolerance": 0.1,
+              "unit": "cm",
+              "explain": "100 g of water = 100 cm³\n100 ÷ 5.00 = **20 cm** (0.20 m)",
+              "hint": "1 g of water is 1 cm³.",
+              "image": "images/ch5-review/m-merc.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 10.0 square cm and a narrow right arm of area 5.00 square cm. After 100 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "choice",
+              "prompt": "A₁ = 10.0 cm² and A₂ = 5.00 cm². Mercury rises h on the left. How far does it fall on the right?",
+              "choices": [
+                "h",
+                "½h",
+                "2h",
+                "4h"
+              ],
+              "correct": 2,
+              "explain": "Same volume moves: 10h = 5h₂, so h₂ = **2h**.",
+              "hint": "Same volume, half the area.",
+              "image": "images/ch5-review/m-merc.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 10.0 square cm and a narrow right arm of area 5.00 square cm. After 100 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question: find h in cm. (mercury 13 600 kg m⁻³)",
+              "value": 0.4902,
+              "tolerance": 0.008,
+              "unit": "cm",
+              "explain": "13 600 × (h + 2h) = 1000 × 20\n3h = 1.47 cm\nh = **0.490 cm**",
+              "hint": "Total mercury height difference = h + 2h.",
+              "image": "images/ch5-review/m-merc.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 10.0 square cm and a narrow right arm of area 5.00 square cm. After 100 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left",
+              "skill": "Manometers and U-tubes"
+            },
+            {
+              "type": "number",
+              "prompt": "New numbers: A₁ = 12.0 cm², A₂ = 4.00 cm², 120 g of water. Find h in cm.",
+              "value": 0.5515,
+              "tolerance": 0.01,
+              "unit": "cm",
+              "explain": "Water height = 120 ÷ 4.00 = 30 cm\nh₂ = 3h, so the difference is 4h\n13.6 × 4h = 30\nh = **0.551 cm**",
+              "hint": "Water height, then h₂ in terms of h.",
+              "image": "images/ch5-review/m-merc2.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 12.0 square cm and a narrow right arm of area 4.00 square cm. After 120 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left",
+              "skill": "Manometers and U-tubes"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-words",
+          "title": "Words that score marks",
+          "symbol": "text.quote",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Definitions to memorise",
+              "text": "**Moment of a force:** force × **perpendicular distance** of the line of action of the force **from the point**.\n\n**Torque of a couple:** **one** of the forces × **perpendicular distance between** the forces."
+            },
+            {
+              "type": "read",
+              "title": "More to memorise",
+              "text": "**Principle of moments:** for a body in **equilibrium**, the sum of clockwise moments about a point = the sum of anticlockwise moments about the **same point**.\n\n**Equilibrium:** resultant force = 0 **and** resultant torque = 0."
+            },
+            {
+              "type": "blank",
+              "prompt": "Torque of a couple = one of the forces × ___ distance between the forces.",
+              "accept": [
+                "perpendicular"
+              ],
+              "explain": "Leave out **perpendicular** and you lose the mark.",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "choice",
+              "prompt": "What’s wrong with “force **per** distance between the forces”?",
+              "choices": [
+                "It should say mass",
+                "“Per” means divide, but torque is force **times** distance",
+                "It should say time",
+                "Nothing"
+              ],
+              "correct": 1,
+              "explain": "“Per” = ÷. Write “**one of the forces × the perpendicular distance between them**”.",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which is the best statement of the principle of moments?",
+              "choices": [
+                "Clockwise forces = anticlockwise forces",
+                "Total moment is always zero",
+                "In equilibrium, sum of clockwise moments = sum of anticlockwise moments about the same point",
+                "Force × distance is constant"
+              ],
+              "correct": 2,
+              "explain": "You need **equilibrium**, **sum**, and **same point**.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "multi",
+              "prompt": "Packet question: which two **other** forces act on the pinned wheel?",
+              "choices": [
+                "Its weight, down, at the centre P",
+                "Friction, at the edge",
+                "Force of the pin on the wheel, up, at P",
+                "Upthrust, at P"
+              ],
+              "answers": [
+                0,
+                2
+              ],
+              "explain": "**Weight** down at P (its centre of gravity) and the **pin’s force** up at P.",
+              "image": "images/ch5-review/c-wheel35.png",
+              "alt": "A wheel with two vertical 35 N forces at its left and right edges in opposite directions. The radius is 25 cm",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question: the resultant force is zero. Explain this using the four forces.",
+              "solution": "The two 35 N forces are equal and opposite, so they cancel.\n\nThe weight (down) and the force from the pin (up) are equal and opposite, so they cancel too.\n\n**Mark: name both pairs.**",
+              "hint": "Split the four forces into two pairs.",
+              "image": "images/ch5-review/c-wheel35.png",
+              "alt": "A wheel with two vertical 35 N forces at its left and right edges in opposite directions. The radius is 25 cm",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: is the wheel in equilibrium?",
+              "choices": [
+                "Yes, the resultant force is zero",
+                "No, there is a resultant torque",
+                "No, there is a resultant force",
+                "Yes, the forces are equal"
+              ],
+              "correct": 1,
+              "explain": "Force = 0 is not enough. The couple gives a **resultant torque** (17.5 N m), so it’s **not** in equilibrium.",
+              "hint": "Equilibrium needs two things.",
+              "image": "images/ch5-review/c-wheel35.png",
+              "alt": "A wheel with two vertical 35 N forces at its left and right edges in opposite directions. The radius is 25 cm",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question: the SI base units of moment are:",
+              "choices": [
+                "kg m s⁻²",
+                "kg m² s⁻²",
+                "N m",
+                "kg m² s⁻¹"
+              ],
+              "correct": 1,
+              "explain": "N = kg m s⁻². Times m = **kg m² s⁻²**.\nN m is right but not in base units.",
+              "hint": "Start with F = ma.",
+              "image": "images/ch5-review/b-man.png",
+              "alt": "A 9.0 m uniform beam AD of weight 380 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 750 N person stands 3.6 m from D",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question: the cylinder is in equilibrium in the oil. Explain this in terms of the forces.",
+              "solution": "**Down:** weight (5.3 N)\n**Up:** tension in the wire (4.8 N) and upthrust from the oil (0.5 N)\n\nWeight = tension + upthrust, so the **resultant force is zero**.",
+              "hint": "Name three forces and their directions.",
+              "image": "images/ch5-review/u-oil.png",
+              "alt": "A cylinder of weight 5.3 N hangs from a newton meter, fully submerged in oil. The meter reads 4.8 N. area, 13 cm², length, 5.0 cm",
+              "skill": "Words that score marks"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question: explain why mercury rises in A₁ when water is added to A₂.",
+              "solution": "The water’s weight adds **extra pressure** on the mercury in A₂.\n\nThe pressures at the same level are no longer equal, so mercury is pushed from A₂ round to A₁.\n\nIt rises until the **pressures at the same level are equal again**.",
+              "hint": "What does the water do to the pressure on the right?",
+              "image": "images/ch5-review/m-merc.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 10.0 square cm and a narrow right arm of area 5.00 square cm. After 100 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left",
+              "skill": "Words that score marks"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-exam-traps",
+          "title": "Exam traps",
+          "symbol": "exclamationmark.triangle",
+          "steps": [
+            {
+              "type": "read",
+              "title": "6 traps",
+              "text": "1. Slanted distance instead of **perpendicular**\n2. **Radius** instead of diameter for a couple\n3. Adding torques that turn **opposite** ways\n4. cm² and cm³ not converted\n5. Percentage **above** vs under\n6. Object’s density instead of the **liquid’s**"
+            },
+            {
+              "type": "number",
+              "prompt": "Convert 13 cm² to m². Type the number that goes before × 10⁻⁴.",
+              "value": 13.0,
+              "tolerance": 0.01,
+              "unit": "× 10⁻⁴ m²",
+              "explain": "1 cm² = 10⁻⁴ m², so 13 cm² = **13 × 10⁻⁴ m²**.",
+              "skill": "Density puzzles",
+              "hint": "1 cm = 10⁻² m. Square it.",
+              "image": "images/ch5-review/d-units.png",
+              "alt": "One cubic centimetre equals one thousand cubic millimetres"
+            },
+            {
+              "type": "number",
+              "prompt": "Convert 65 cm³ to m³. Type the number that goes before × 10⁻⁶.",
+              "value": 65.0,
+              "tolerance": 0.01,
+              "unit": "× 10⁻⁶ m³",
+              "explain": "1 cm³ = 10⁻⁶ m³, so **65 × 10⁻⁶ m³**.",
+              "skill": "Density puzzles",
+              "hint": "Cube 10⁻².",
+              "image": "images/ch5-review/d-units.png",
+              "alt": "One cubic centimetre equals one thousand cubic millimetres"
+            },
+            {
+              "type": "choice",
+              "prompt": "A student says the resultant torque is 2.0 + 2.4 = 4.4 N m. The mistake is:",
+              "choices": [
+                "They used the diameter",
+                "They added torques in opposite directions",
+                "They forgot g",
+                "They used cm"
+              ],
+              "correct": 1,
+              "explain": "One pair is anticlockwise, one clockwise. **Subtract**: 0.4 N m.",
+              "skill": "Resultant torque and levers",
+              "image": "images/ch5-review/r-machine2.png",
+              "alt": "Two rings with a pair of forces on each. 20 N at radius 5.0 cm anticlockwise, 12 N at radius 10 cm clockwise"
+            },
+            {
+              "type": "choice",
+              "prompt": "A student writes torque = 35 × 0.25. The mistake is:",
+              "choices": [
+                "Using one force",
+                "Not multiplying by g",
+                "Using the radius, not the distance between the forces",
+                "Nothing is wrong"
+              ],
+              "correct": 2,
+              "explain": "The forces are **0.50 m** apart. Torque = 17.5 N m.",
+              "skill": "Spot the couple",
+              "image": "images/ch5-review/c-wheel35.png",
+              "alt": "A wheel with two vertical 35 N forces at its left and right edges in opposite directions. The radius is 25 cm"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "If the right arm were twice as wide, x would change.",
+              "isTrue": false,
+              "explain": "Pressure depends on **height**, not width.",
+              "skill": "Manometers and U-tubes",
+              "image": "images/ch5-review/m-oil.png",
+              "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil"
+            },
+            {
+              "type": "choice",
+              "prompt": "The liquid gets denser. The meter reading:",
+              "choices": [
+                "goes up",
+                "goes down",
+                "stays the same",
+                "becomes zero"
+              ],
+              "correct": 1,
+              "explain": "More upthrust holds it up, so the meter reads **less**.",
+              "skill": "Weighing things in a liquid",
+              "image": "images/ch5-review/u-meter.png",
+              "alt": "A cylinder of weight 25.0 N hangs from a newton meter, fully submerged in water. The meter reads 10.0 N. "
+            },
+            {
+              "type": "choice",
+              "prompt": "The sphere sinks at a **constant** speed. The resultant force is:",
+              "choices": [
+                "down",
+                "up",
+                "zero",
+                "equal to the drag"
+              ],
+              "correct": 2,
+              "explain": "Constant velocity: balanced forces. weight = upthrust + drag.",
+              "skill": "Floating and sinking",
+              "image": "images/ch5-review/f-bathy.png",
+              "alt": "A sphere of radius 1.50 m and mass 1.20 × 10⁴ kg sinks at constant speed. Upthrust and a drag of 1100 N act up, weight acts down"
+            },
+            {
+              "type": "choice",
+              "prompt": "The beam is about to tip about C. Which force is zero?",
+              "choices": [
+                "F_C",
+                "The beam’s weight",
+                "The man’s weight",
+                "F_B"
+              ],
+              "correct": 3,
+              "explain": "The beam is just leaving **B**, so F_B = 0.",
+              "skill": "Beams on two supports",
+              "image": "images/ch5-review/b-man2.png",
+              "alt": "A 10.0 m uniform beam AD of weight 400 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 800 N person stands 4.0 m from D"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which part of the tension turns the beam about the pin?",
+              "choices": [
+                "T sin 53°",
+                "T cos 53°",
+                "T tan 53°",
+                "All of T"
+              ],
+              "correct": 0,
+              "explain": "The part at 90° to the beam: **T sin 53°**.",
+              "skill": "Cables, pins and cranes",
+              "image": "images/ch5-review/w-beam.png",
+              "alt": "A uniform 8 m beam of weight 200 N pinned to a wall, held by a cable at the far end at 53 degrees to the beam. A 600 N load is 2 m from the wall"
+            },
+            {
+              "type": "choice",
+              "prompt": "A student gets ρ = 0.136 kg m⁻³ from this graph. What did they forget?",
+              "choices": [
+                "g",
+                "The × 10⁵ on the axis",
+                "The intercept",
+                "The area"
+              ],
+              "correct": 1,
+              "explain": "The axis is P / **10⁵** Pa. Real density: 13 600 kg m⁻³.\nAlways ask: is this a sensible density?",
+              "skill": "Pressure proofs and graphs",
+              "image": "images/ch5-review/p-graph.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa"
+            },
+            {
+              "type": "choice",
+              "prompt": "The gas side is **higher** than the open side. The gas pressure is:",
+              "choices": [
+                "less than atmospheric",
+                "equal to atmospheric",
+                "more than atmospheric",
+                "zero"
+              ],
+              "correct": 0,
+              "explain": "The atmosphere is winning and pushing its side down.",
+              "skill": "Manometers and U-tubes",
+              "image": "images/ch5-review/m-gas2.png",
+              "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 30 cm above the base and the open side level is 15 cm"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-challenge-paper2",
+          "title": "Challenge: Paper 2 practice",
+          "symbol": "pencil",
+          "steps": [
+            {
+              "type": "read",
+              "title": "How to use this",
+              "text": "Do each one **on paper**, timed: about 1 minute per mark.\n\nThen compare with the solution and mark yourself honestly."
+            },
+            {
+              "type": "free",
+              "prompt": "**(a)** State the principle of moments. [2]\n**(b)** By taking moments about C, find F_B. [2]\n**(c)** Find F_C. [1]\n**(d)** The person walks towards D. How far from D are they when the beam is about to tip? [2]",
+              "solution": "**(a)** For a body in equilibrium, the sum of clockwise moments about a point equals the sum of anticlockwise moments about the same point.\n\n**(b)** B to C = 8.0 − 1.0 − 2.0 = 5.0 m\nF_B × 5.0 = 240 × 2.0 + 600 × 1.0 = 1080\n**F_B = 216 N**\n\n**(c)** F_C = 840 − 216 = **624 N**\n\n**(d)** F_B = 0: 240 × 2.0 = 600 × y, y = 0.80 m past C\nDistance from D = 2.0 − 0.80 = **1.2 m**",
+              "skill": "Beams on two supports",
+              "hint": "Measure everything from C.",
+              "image": "images/ch5-review/b-man3.png",
+              "alt": "A 8.0 m uniform beam AD of weight 240 N. Support B is 1.0 m from A, support C is 2.0 m from D. A 600 N person stands 3.0 m from D"
+            },
+            {
+              "type": "free",
+              "prompt": "**(a)** Show that the tension is about 970 N. [2]\n**(b)** Find the magnitude and direction of the force of the pin on the beam. [4]",
+              "solution": "**(a)** T sin 30° × 6 = 300 × 3 + 500 × 4 = 2900\nT = 2900 ÷ 3 = **967 N**\n\n**(b)** H = 967 cos 30° = 837 N\nV = 800 − 967 sin 30° = 800 − 483 = 317 N\n\nR = √(837² + 317²) = **895 N**\nangle = tan⁻¹(317 ÷ 837) = **20.7° above the horizontal**",
+              "skill": "Cables, pins and cranes",
+              "hint": "Moments about the pin, then H and V.",
+              "image": "images/ch5-review/w-beam2.png",
+              "alt": "A uniform 6 m beam of weight 300 N pinned to a wall, held by a cable at the far end at 30 degrees to the beam. A 500 N load is 4 m from the wall"
+            },
+            {
+              "type": "free",
+              "prompt": "Find the magnitudes of the forces at B and at A. (g = 9.81 m s⁻²) [5]",
+              "solution": "**Moments about A:**\nB × 2.0 = (2000 × 1.5 + 5000 × 4) × 9.81 = 225 630\n**B = 1.13 × 10⁵ N**\n\n**At A:**\nhorizontal = 1.13 × 10⁵ N\nvertical = 7000 × 9.81 = 6.87 × 10⁴ N\n\nA = √((1.13 × 10⁵)² + (6.87 × 10⁴)²) = **1.32 × 10⁵ N**",
+              "skill": "Cables, pins and cranes",
+              "hint": "B is horizontal only.",
+              "image": "images/ch5-review/w-crane2.png",
+              "alt": "A crane pinned to a wall at A and resting on a smooth support B, 2.0 m below A. Its 2000 kg mass acts 1.5 m from the wall line and the 5000 kg load hangs 4 m away"
+            },
+            {
+              "type": "free",
+              "prompt": "The cylinder has cross-sectional area 0.020 m² and is in equilibrium.\n**(a)** Show that the upthrust is 20 N. [1]\n**(b)** Find the density of the liquid. [3]\n**(c)** The spring snaps. State and explain what the cylinder does at first. [2]",
+              "solution": "**(a)** Up = down: U = weight + tension = 15 + 5.0 = **20 N**\n\n**(b)** V = 0.020 × 0.10 = 2.0 × 10⁻³ m³\nρ = U ÷ (gV) = 20 ÷ (9.81 × 2.0 × 10⁻³) = **1020 kg m⁻³**\n\n**(c)** It accelerates **upwards**. The upthrust (20 N) is now bigger than the weight (15 N), so there’s a resultant force up.",
+              "skill": "Floating and sinking",
+              "hint": "The spring is stretched, so it pulls down.",
+              "image": "images/ch5-review/f-spring2.png",
+              "alt": "A cylinder of weight 15 N floats low in a liquid with its base 0.10 m below the surface, held down by a spring attached to the bottom with tension 5.0 N"
+            },
+            {
+              "type": "free",
+              "prompt": "A ring is hung from a newton meter and lowered into water (1000 kg m⁻³).\n**(a)** Find the upthrust. [1]\n**(b)** Find the ring’s density. [3]\n**(c)** Silver has density 10 500 kg m⁻³. Is the ring pure silver? [1]",
+              "solution": "**(a)** 2.40 − 2.10 = **0.30 N**\n\n**(b)** V = 0.30 ÷ (1000 × 9.81) = 3.06 × 10⁻⁵ m³\nm = 2.40 ÷ 9.81 = 0.245 kg\nρ = 0.245 ÷ 3.06 × 10⁻⁵ = **8000 kg m⁻³**\n\n**(c)** No. 8000 is much less than 10 500.",
+              "skill": "Weighing things in a liquid",
+              "hint": "U, V, m, then ρ.",
+              "image": "images/ch5-review/u-ring.png",
+              "alt": "A cylinder of weight 2.40 N hangs from a newton meter, fully submerged in water. The meter reads 2.10 N. "
+            },
+            {
+              "type": "free",
+              "prompt": "**(a)** Show that the pressure due to a liquid column is ρgh. [3]\n**(b)** Explain why the graph has an intercept. [1]\n**(c)** Find the density of the liquid. [3]",
+              "solution": "**(a)** V = Ah, m = ρAh, F = ρAhg, p = F ÷ A = **ρgh**\n\n**(b)** When h = 0, **atmospheric pressure** still acts on the base.\n\n**(c)** gradient = (1.2 − 1.0) × 10⁵ ÷ 1.5 = 1.33 × 10⁴ Pa m⁻¹\nρ = 1.33 × 10⁴ ÷ 9.81 = **1360 kg m⁻³**",
+              "skill": "Pressure proofs and graphs",
+              "hint": "Gradient = ρg.",
+              "image": "images/ch5-review/p-graph2.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 1.2 x 10^5 Pa"
+            },
+            {
+              "type": "free",
+              "prompt": "A₁ = 12.0 cm² and A₂ = 4.00 cm². 120 g of water is poured into A₂. (water 1000, mercury 13 600 kg m⁻³)\n**(a)** Explain why the mercury rises in A₁. [2]\n**(b)** Find the height of the water. [1]\n**(c)** Find how far the mercury rises in A₁. [3]",
+              "solution": "**(a)** The water adds pressure on the mercury in A₂. Mercury moves to A₁ until the pressures at the same level are equal again.\n\n**(b)** 120 cm³ ÷ 4.00 cm² = **30 cm**\n\n**(c)** Same volume moves: 12h = 4h₂, so h₂ = 3h\n13 600 × g × (h + 3h) = 1000 × g × 30\n4h = 2.21 cm\n**h = 0.551 cm**",
+              "skill": "Manometers and U-tubes",
+              "hint": "Level line at the bottom of the water.",
+              "image": "images/ch5-review/m-merc2.png",
+              "alt": "Before and after pictures of a mercury U-tube with a wide left arm of area 12.0 square cm and a narrow right arm of area 4.00 square cm. After 120 g of water is poured in the right arm, mercury falls h2 on the right and rises h on the left"
+            },
+            {
+              "type": "free",
+              "prompt": "**(a)** Define the moment of a force about a point. [1]\n**(b)** Find the component of the weight at 90° to the rod. [1]\n**(c)** By taking moments about A, find T. [3]",
+              "solution": "**(a)** Force × **perpendicular distance** of the line of action of the force from the point.\n\n**(b)** 8.0 sin 60° = **6.9 N**\n\n**(c)** 6.0 × 1.5 = 6.93 × 1.0 + T × 2.0\nT = (9.0 − 6.93) ÷ 2.0 = **1.0 N**",
+              "skill": "Angled forces and curbs",
+              "hint": "Distances from A.",
+              "image": "images/ch5-review/a-rod2.png",
+              "alt": "A rod AB resting on the ground at A. Going from B: 0.50 m to the stick at C which pushes with 6.0 N at right angles, then 0.50 m to the weight 8.0 N at D, then 1.00 m to A. The weight is at 60 degrees to the rod. The string tension T acts at B at right angles to the rod"
+            }
+          ]
+        },
+        {
+          "id": "ch5-review-quiz",
+          "title": "Test review quiz",
+          "kind": "quiz",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "F is 15 N, d is 0.60 m and s is 0.50 m. The torque is:",
+              "choices": [
+                "9.0 N m",
+                "7.5 N m",
+                "15 N m",
+                "18 N m"
+              ],
+              "correct": 1,
+              "explain": "Perpendicular distance: 15 × 0.50 = **7.5 N m**",
+              "skill": "Spot the couple",
+              "image": "images/ch5-review/c-blob.png",
+              "alt": "A body with force F to the right at the top and force F to the left at the bottom. d is the slanted distance between the points; s is the vertical distance between the two force lines"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the torque of the couple.",
+              "value": 24.0,
+              "tolerance": 0.36,
+              "unit": "N m",
+              "explain": "60 × 0.40 = **24 N m**",
+              "skill": "Spot the couple",
+              "hint": "2r",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm"
+            },
+            {
+              "type": "choice",
+              "prompt": "For this disc, the resultant force and torque are:",
+              "choices": [
+                "both zero",
+                "force zero, torque non-zero",
+                "force non-zero, torque zero",
+                "both non-zero"
+              ],
+              "correct": 1,
+              "explain": "Two couples: forces cancel, torques don’t.",
+              "skill": "Resultant torque and levers",
+              "image": "images/ch5-review/r-four2.png",
+              "alt": "A disc with 20 N up at the left edge, 20 N down at the right edge, 15 N right at the top and 15 N left at the bottom"
+            },
+            {
+              "type": "number",
+              "prompt": "The weight is changed to 1500 N. Find the minimum F at each end.",
+              "value": 250.0,
+              "tolerance": 3.8,
+              "unit": "N",
+              "explain": "F × 1.20 = 1500 × 0.20 = 300\nF = **250 N**",
+              "skill": "Resultant torque and levers",
+              "hint": "Balance the torques.",
+              "image": "images/ch5-review/r-lever.png",
+              "alt": "A lever of length 1.20 m with force F at each end turns a spindle and a disc of radius 0.20 m. A string from the disc goes over a pulley to a 900 N weight"
+            },
+            {
+              "type": "number",
+              "prompt": "The man now stands 3.0 m from D. Find the force at B.",
+              "value": 333.3,
+              "tolerance": 5.0,
+              "unit": "N",
+              "explain": "F_B × 6.0 = 400 × 3.0 + 800 × 1.0 = 2000\nF_B = **333 N**",
+              "skill": "Beams on two supports",
+              "hint": "How far is he from C now?",
+              "image": "images/ch5-review/b-man2.png",
+              "alt": "A 10.0 m uniform beam AD of weight 400 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 800 N person stands 4.0 m from D"
+            },
+            {
+              "type": "choice",
+              "prompt": "Now find F_C, with the man still 3.0 m from D.",
+              "choices": [
+                "333 N",
+                "600 N",
+                "867 N",
+                "1200 N"
+              ],
+              "correct": 2,
+              "explain": "1200 − 333 = **867 N**",
+              "skill": "Beams on two supports",
+              "hint": "Up = down.",
+              "image": "images/ch5-review/b-man2.png",
+              "alt": "A 10.0 m uniform beam AD of weight 400 N. Support B is 2.0 m from A, support C is 2.0 m from D. A 800 N person stands 4.0 m from D"
+            },
+            {
+              "type": "number",
+              "prompt": "The person moves to the far end of the beam, 4 m from the wall. Find the tension.",
+              "value": 900.0,
+              "tolerance": 14.0,
+              "unit": "N",
+              "explain": "T sin 30° × 4 = 100 × 2 + 400 × 4 = 1800\nT = **900 N**",
+              "skill": "Cables, pins and cranes",
+              "hint": "Moments about the pin.",
+              "image": "images/ch5-review/w-beam3.png",
+              "alt": "A uniform 4 m beam of weight 100 N pinned to a wall, held by a cable at the far end at 30 degrees to the beam. A 400 N load is 2 m from the wall"
+            },
+            {
+              "type": "choice",
+              "prompt": "The force at the smooth support B is:",
+              "choices": [
+                "vertical",
+                "along the crane",
+                "horizontal",
+                "zero"
+              ],
+              "correct": 2,
+              "explain": "Smooth: no friction, so only a **normal** force at 90° to the wall: horizontal.",
+              "skill": "Cables, pins and cranes",
+              "image": "images/ch5-review/w-crane2.png",
+              "alt": "A crane pinned to a wall at A and resting on a smooth support B, 2.0 m below A. Its 2000 kg mass acts 1.5 m from the wall line and the 5000 kg load hangs 4 m away"
+            },
+            {
+              "type": "number",
+              "prompt": "F₁ is 5.0 N and the disc is in equilibrium. Find F₂.",
+              "value": 40.0,
+              "tolerance": 0.6,
+              "unit": "N",
+              "explain": "F₁ × 2r = F₂ sin 30° × ½r\nF₂ = 8 × 5.0 = **40 N**",
+              "skill": "Angled forces and curbs",
+              "hint": "Set the two turning effects equal; r cancels.",
+              "image": "images/ch5-review/a-disc.png",
+              "alt": "A pinned disc. F1 acts up at the right edge and F1 down at the left edge. F2 acts at half the radius from the pin, at 30 degrees to the radius line"
+            },
+            {
+              "type": "choice",
+              "prompt": "Two liquids, 600 and 1200 kg m⁻³, are mixed in **equal masses**. The mixture’s density is:",
+              "choices": [
+                "900 kg m⁻³",
+                "1000 kg m⁻³",
+                "1800 kg m⁻³",
+                "800 kg m⁻³"
+              ],
+              "correct": 3,
+              "explain": "That’s ρ and 2ρ: (4/3) × 600 = **800 kg m⁻³**\n900 is the trap.",
+              "skill": "Density puzzles",
+              "hint": "Total mass ÷ total volume.",
+              "image": "images/ch5-review/d-mix.png",
+              "alt": "Two liquids, density ρ and density 2ρ, of equal mass are mixed into one container"
+            },
+            {
+              "type": "choice",
+              "prompt": "The water is replaced by a denser liquid (all cuboids still fully under). The upthrust:",
+              "choices": [
+                "increases on all of them",
+                "increases only on Z",
+                "stays the same",
+                "decreases on all of them"
+              ],
+              "correct": 0,
+              "explain": "U = ρ_liquid g V. Bigger ρ, bigger U for all.",
+              "skill": "What upthrust depends on",
+              "image": "images/ch5-review/u-cuboids.png",
+              "alt": "Four identical-size cuboids W, X, Y and Z with densities 4 rho, 2 rho, rho and 0.5 rho, all held at the same depth in water by rods"
+            },
+            {
+              "type": "number",
+              "prompt": "The water is replaced by oil of density 800 kg m⁻³. Find the new reading.",
+              "value": 5.6,
+              "tolerance": 0.05,
+              "unit": "N",
+              "explain": "U in water = 3.0 N\nU in oil = 3.0 × 0.80 = 2.4 N\nReading = 8.0 − 2.4 = **5.6 N**",
+              "skill": "Weighing things in a liquid",
+              "hint": "Scale the upthrust.",
+              "image": "images/ch5-review/u-stone.png",
+              "alt": "A cylinder of weight 8.0 N hangs from a newton meter, fully submerged in water. The meter reads 5.0 N. "
+            },
+            {
+              "type": "number",
+              "prompt": "Find the density of the submerged object. (water 1000 kg m⁻³)",
+              "value": 2667.0,
+              "tolerance": 40.0,
+              "unit": "kg m⁻³",
+              "explain": "ρ = 1000 × 8.0 ÷ 3.0 = **2670 kg m⁻³**",
+              "skill": "Weighing things in a liquid",
+              "hint": "Weight ÷ upthrust × water’s density.",
+              "image": "images/ch5-review/u-stone.png",
+              "alt": "A cylinder of weight 8.0 N hangs from a newton meter, fully submerged in water. The meter reads 5.0 N. "
+            },
+            {
+              "type": "choice",
+              "prompt": "An iceberg has 10% of its height showing. The ratio ρi/ρw is:",
+              "choices": [
+                "0.10",
+                "0.90",
+                "1.1",
+                "0.50"
+              ],
+              "correct": 1,
+              "explain": "90% is under water, so ρi/ρw = **0.90**.",
+              "skill": "Floating and sinking",
+              "image": "images/ch5-review/f-icecyl.png",
+              "alt": "A cylindrical iceberg of total height H floating in water with height h showing above the surface"
+            },
+            {
+              "type": "number",
+              "prompt": "The ball is moved to a liquid of density 800 kg m⁻³. What percentage is under the surface?",
+              "value": 75.0,
+              "tolerance": 1,
+              "unit": "%",
+              "explain": "V under = 0.12 ÷ 800 = 1.5 × 10⁻⁴ m³\n1.5 ÷ 2.0 = **75%**",
+              "skill": "Floating and sinking",
+              "hint": "Mass displaced = 0.12 kg.",
+              "image": "images/ch5-review/f-ball3.png",
+              "alt": "A ball of mass 0.12 kg and volume 2.0 × 10⁻⁴ m³ floats partly submerged in water"
+            },
+            {
+              "type": "choice",
+              "prompt": "A liquid of **half** the density is used. The graph’s line has:",
+              "choices": [
+                "same intercept, half the gradient",
+                "half the intercept, same gradient",
+                "both halved",
+                "both the same"
+              ],
+              "correct": 0,
+              "explain": "Intercept = atmospheric pressure (no change). Gradient = ρg (halved).",
+              "skill": "Pressure proofs and graphs",
+              "image": "images/ch5-review/p-graph.png",
+              "alt": "Graph of total pressure P against height h. A straight line starting at P = 1.0 x 10^5 Pa when h = 0 and passing through h = 1.5 m, P = 3.0 x 10^5 Pa"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the pressure due to the liquid at the very bottom of the tube. (g = 9.81 m s⁻²)",
+              "value": 1962.0,
+              "tolerance": 29.0,
+              "unit": "Pa",
+              "explain": "2000 × 9.81 × 0.100 = **1960 Pa**",
+              "skill": "Pressure proofs and graphs",
+              "hint": "Use the full depth.",
+              "image": "images/ch5-review/m-pq.png",
+              "alt": "A U-tube of liquid of density 2000 kg per cubic metre. Level P is 10.0 cm above the base and level Q is 6.0 cm above the base"
+            },
+            {
+              "type": "number",
+              "prompt": "The oil is swapped for 30.0 cm of a liquid of density 700 kg m⁻³. Find the new x.",
+              "value": 9.0,
+              "tolerance": 0.1,
+              "unit": "cm",
+              "explain": "Water height = 700 × 30.0 ÷ 1000 = 21.0 cm\nx = 30.0 − 21.0 = **9.0 cm**",
+              "skill": "Manometers and U-tubes",
+              "hint": "Water height first.",
+              "image": "images/ch5-review/m-oil.png",
+              "alt": "A U-tube. The left arm has a 30.0 cm column of oil (density 850) on top of water. The right arm holds water whose surface is x below the top of the oil"
+            },
+            {
+              "type": "choice",
+              "prompt": "The gas pressure increases. What happens?",
+              "choices": [
+                "The gas side rises",
+                "Both sides rise",
+                "Nothing changes",
+                "The open side rises"
+              ],
+              "correct": 3,
+              "explain": "More push on the gas side sends liquid up the **open** side.",
+              "skill": "Manometers and U-tubes",
+              "image": "images/ch5-review/m-gas.png",
+              "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 10.2 cm above the base and the open side level is 31.4 cm"
+            },
+            {
+              "type": "choice",
+              "prompt": "The wheel is not in equilibrium because:",
+              "choices": [
+                "the forces are not equal",
+                "the resultant force is not zero",
+                "it has no weight",
+                "the resultant torque is not zero"
+              ],
+              "correct": 3,
+              "explain": "Equilibrium needs resultant force = 0 **and** resultant torque = 0.",
+              "skill": "Words that score marks",
+              "image": "images/ch5-review/c-wheel60.png",
+              "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm"
             }
           ]
         }
