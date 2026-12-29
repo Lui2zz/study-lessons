@@ -2,7 +2,7 @@
   "format": 1,
   "id": "physics",
   "title": "Physics",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "fundamentals": [
     {
       "id": "phys-f-speed",
@@ -699,6 +699,234 @@
       "skill": "Manometers and U-tubes",
       "image": "images/ch5-review/m-gas.png",
       "alt": "A U-tube manometer containing water, 1000 kg m⁻³. The gas side level is 10.2 cm above the base and the open side level is 31.4 cm"
+    },
+    {
+      "id": "phys-f-ruth-empty",
+      "type": "choice",
+      "prompt": "Most α-particles go straight through gold foil. This shows…",
+      "choices": [
+        "the nucleus is mostly empty space",
+        "the nucleus is positive",
+        "the atom has no mass",
+        "the atom is mostly empty space"
+      ],
+      "correct": 3,
+      "explain": "**Atom**, not nucleus.",
+      "image": "images/ch12-particles/d-atoms-a.png",
+      "alt": "Path A: alpha particles go straight past the nuclei",
+      "skill": "Rutherford’s experiment"
+    },
+    {
+      "id": "phys-f-ruth-back",
+      "type": "choice",
+      "prompt": "Very few α-particles bounce back. This shows the nucleus is…",
+      "choices": [
+        "mostly empty space",
+        "tiny, with most of the mass",
+        "negative",
+        "large and light"
+      ],
+      "correct": 1,
+      "explain": "C = comes back = heavy core.",
+      "image": "images/ch12-particles/d-atoms-c.png",
+      "alt": "Path C: an alpha particle heads at a nucleus and comes back",
+      "skill": "Rutherford’s experiment"
+    },
+    {
+      "id": "phys-f-isotopes",
+      "type": "choice",
+      "prompt": "Isotopes have…",
+      "choices": [
+        "different protons and neutrons",
+        "same protons, different neutrons",
+        "same neutrons, different protons",
+        "same nucleons, different protons"
+      ],
+      "correct": 1,
+      "explain": "Same Z, different A.",
+      "image": "images/ch12-particles/d-iso-c.png",
+      "alt": "Two carbons: 12 over 6 and 14 over 6",
+      "skill": "Nuclide notation"
+    },
+    {
+      "id": "phys-f-alpha-made-of",
+      "type": "blank",
+      "prompt": "An α-particle is 2 protons and 2 ___.",
+      "accept": [
+        "neutrons"
+      ],
+      "explain": "Same as a helium nucleus.",
+      "image": "images/ch12-particles/d-nuc-aq.png",
+      "alt": "Alpha symbol with top and bottom numbers hidden",
+      "skill": "Meet α, β and γ"
+    },
+    {
+      "id": "phys-f-stops-pal",
+      "type": "choice",
+      "prompt": "What stops α, stops β, and reduces γ?",
+      "choices": [
+        "Paper, aluminium, lead",
+        "Aluminium, paper, lead",
+        "Paper, lead, aluminium",
+        "Lead, paper, aluminium"
+      ],
+      "correct": 0,
+      "explain": "**PAL**",
+      "image": "images/ch12-particles/d-pen-m.png",
+      "alt": "Alpha stops at material 1, beta stops at material 2, gamma is weakened by material 3",
+      "skill": "Range and stopping"
+    },
+    {
+      "id": "phys-f-ionising-order",
+      "type": "choice",
+      "prompt": "Most ionising to least?",
+      "choices": [
+        "γ, β, α",
+        "β, γ, α",
+        "α, β, γ"
+      ],
+      "correct": 2,
+      "explain": "More ionising = shorter range.",
+      "image": "images/ch12-particles/d-pen-q.png",
+      "alt": "X stops at paper, Y stops at aluminium, Z passes through lead but weaker",
+      "skill": "Range and stopping"
+    },
+    {
+      "id": "phys-f-alpha-decay-rule",
+      "type": "choice",
+      "prompt": "α decay changes A and Z by…",
+      "choices": [
+        "A same, Z −2",
+        "A −2, Z −4",
+        "A −4, Z same",
+        "A −4, Z −2"
+      ],
+      "correct": 3,
+      "explain": "α is 4 over 2.",
+      "image": "images/ch12-particles/d-dz-q.png",
+      "alt": "Table of how Z and A change in each decay with the answers hidden",
+      "skill": "Alpha decay"
+    },
+    {
+      "id": "phys-f-beta-minus-rule",
+      "type": "choice",
+      "prompt": "In β⁻ decay, Z…",
+      "choices": [
+        "goes up 1",
+        "goes down 1",
+        "stays the same",
+        "goes down 2"
+      ],
+      "correct": 0,
+      "explain": "Neutron → proton.",
+      "image": "images/ch12-particles/d-dz-q.png",
+      "alt": "Table of how Z and A change in each decay with the answers hidden",
+      "skill": "Beta decay"
+    },
+    {
+      "id": "phys-f-beta-minus-partner",
+      "type": "blank",
+      "prompt": "β⁻ is emitted with an ___.",
+      "accept": [
+        "antineutrino",
+        "an antineutrino",
+        "electron antineutrino",
+        "anti-neutrino",
+        "anti neutrino",
+        "electron anti-neutrino"
+      ],
+      "explain": "One normal + one anti.",
+      "image": "images/ch12-particles/d-flip-mq.png",
+      "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+      "skill": "Beta decay"
+    },
+    {
+      "id": "phys-f-beta-plus-partner",
+      "type": "blank",
+      "prompt": "β⁺ is emitted with a ___.",
+      "accept": [
+        "neutrino",
+        "a neutrino",
+        "electron neutrino"
+      ],
+      "explain": "One anti + one normal.",
+      "image": "images/ch12-particles/d-flip-pq.png",
+      "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+      "skill": "Beta decay"
+    },
+    {
+      "id": "phys-f-fundamental-def",
+      "type": "blank",
+      "prompt": "A particle that cannot be broken into smaller particles is ___.",
+      "accept": [
+        "fundamental",
+        "a fundamental particle",
+        "elementary"
+      ],
+      "explain": "Leptons and quarks.",
+      "image": "images/ch12-particles/d-tree-q.png",
+      "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+      "skill": "Hadrons and leptons"
+    },
+    {
+      "id": "phys-f-quark-charges",
+      "type": "choice",
+      "prompt": "Charge of up, and charge of down?",
+      "choices": [
+        "+1e, −1e",
+        "+⅓ e, −⅔ e",
+        "+⅔ e, −⅓ e",
+        "−⅓ e, +⅔ e"
+      ],
+      "correct": 2,
+      "explain": "Up is positive.",
+      "image": "images/ch12-particles/d-quarks-q.png",
+      "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+      "skill": "Quark charges"
+    },
+    {
+      "id": "phys-f-proton-quarks",
+      "type": "choice",
+      "prompt": "Quarks in a proton?",
+      "choices": [
+        "ddd",
+        "uud",
+        "udd",
+        "uuu"
+      ],
+      "correct": 1,
+      "explain": "⅔ + ⅔ − ⅓ = +1",
+      "image": "images/ch12-particles/d-proton-q.png",
+      "alt": "Proton with its three quarks hidden",
+      "skill": "Baryons and mesons"
+    },
+    {
+      "id": "phys-f-baryon-meson",
+      "type": "choice",
+      "prompt": "Baryon and meson are made of…",
+      "choices": [
+        "2 quarks; 3 antiquarks",
+        "quark + antiquark; 3 quarks",
+        "3 quarks; 2 quarks",
+        "3 quarks; quark + antiquark"
+      ],
+      "correct": 3,
+      "explain": "**M**eson = **M**ix.",
+      "image": "images/ch12-particles/d-bm-q.png",
+      "alt": "X is made of up, down, down. Y is made of down and anti-strange",
+      "skill": "Baryons and mesons"
+    },
+    {
+      "id": "phys-f-weak-force",
+      "type": "blank",
+      "prompt": "β decay is caused by the ___ nuclear force.",
+      "accept": [
+        "weak"
+      ],
+      "explain": "It changes quark flavour.",
+      "image": "images/ch12-particles/d-flip-mq.png",
+      "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+      "skill": "Quarks in beta decay"
     }
   ],
   "units": [
@@ -8330,6 +8558,3209 @@
               "skill": "Words that score marks",
               "image": "images/ch5-review/c-wheel60.png",
               "alt": "A wheel with two vertical 60 N forces at its left and right edges in opposite directions. The radius is 20 cm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch12-particles",
+      "title": "Particle Physics",
+      "subtitle": "Rutherford, α β γ, decay equations, quarks",
+      "color": "purple",
+      "number": 12,
+      "resources": [
+        {
+          "title": "Khan Academy · Radioactive decay",
+          "url": "https://www.khanacademy.org/search?page_search_query=alpha%20beta%20gamma%20decay",
+          "subtitle": "Videos and practice"
+        },
+        {
+          "title": "Khan Academy · Quarks and particles",
+          "url": "https://www.khanacademy.org/search?page_search_query=quarks",
+          "subtitle": "Videos and practice"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ch12-particles-diagnostic",
+          "title": "Particles check-in",
+          "symbol": "stethoscope",
+          "kind": "diagnostic",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "An α-particle heads straight at a gold nucleus and comes back. What is the best reason?",
+              "choices": [
+                "The electrons push it back",
+                "The nucleus is tiny, positive and heavy",
+                "The nucleus is negative and light",
+                "The foil is too thick to pass"
+              ],
+              "correct": 1,
+              "explain": "Only something **positive** and **heavy** can turn an α-particle around.",
+              "image": "images/ch12-particles/d-atoms-c.png",
+              "alt": "Path C: an alpha particle heads at a nucleus and comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which particle has almost no mass?",
+              "choices": [
+                "3",
+                "1",
+                "2"
+              ],
+              "correct": 0,
+              "explain": "**3** is the electron: only **1/1840 u**.",
+              "image": "images/ch12-particles/d-atom-q.png",
+              "alt": "Atom with labels hidden: 1 is a + particle in the nucleus, 2 is a plain grey particle in the nucleus, 3 orbits outside",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "number",
+              "prompt": "How many neutrons are in this nucleus?",
+              "value": 14,
+              "tolerance": 0.01,
+              "explain": "27 − 13 = **14**",
+              "image": "images/ch12-particles/d-nuc-al.png",
+              "alt": "Aluminium, top number 27, bottom number 13",
+              "skill": "Nuclide notation",
+              "hint": "Top number minus bottom number."
+            },
+            {
+              "type": "choice",
+              "prompt": "Which picture shows radiation with a charge of +2e?",
+              "choices": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "correct": 0,
+              "explain": "**1** is α: 2 protons, so **+2e**.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which one is the most ionising?",
+              "choices": [
+                "X",
+                "Y",
+                "Z"
+              ],
+              "correct": 0,
+              "explain": "X stops at paper, so it’s **α**: shortest range, **most ionising**.",
+              "image": "images/ch12-particles/d-pen-q.png",
+              "alt": "X stops at paper, Y stops at aluminium, Z passes through lead but weaker",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why does R go straight?",
+              "choices": [
+                "It is negative",
+                "It is too slow",
+                "It has no charge",
+                "It is too heavy"
+              ],
+              "correct": 2,
+              "explain": "R is **γ**. **No charge**, so no force from the field.",
+              "image": "images/ch12-particles/d-field-q.png",
+              "alt": "Between plates with − on top: P curves gently up, Q curves sharply down, R goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing top number.",
+              "value": 237,
+              "tolerance": 0.01,
+              "explain": "241 − 4 = **237**",
+              "image": "images/ch12-particles/d-eq-am.png",
+              "alt": "Americium 241 over 95 becomes Np with hidden top number over 93, plus alpha",
+              "skill": "Alpha decay",
+              "hint": "The top numbers must balance."
+            },
+            {
+              "type": "blank",
+              "prompt": "The missing particle is an ___.",
+              "accept": [
+                "antineutrino",
+                "an antineutrino",
+                "electron antineutrino",
+                "anti-neutrino",
+                "anti neutrino",
+                "electron anti-neutrino"
+              ],
+              "explain": "β⁻ always comes with an **antineutrino**.",
+              "image": "images/ch12-particles/d-eq-bmq.png",
+              "alt": "Carbon 14 over 6 becomes nitrogen 14 over 7 plus beta minus plus a hidden particle",
+              "skill": "Beta decay",
+              "hint": "It has no charge and almost no mass."
+            },
+            {
+              "type": "choice",
+              "prompt": "Which graph is for β-particles?",
+              "choices": [
+                "Y",
+                "X"
+              ],
+              "correct": 0,
+              "explain": "β energies are **continuous**: any value in a range.",
+              "image": "images/ch12-particles/d-spec-q.png",
+              "alt": "Graph X is a single line at one energy. Graph Y is a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which number is where leptons go?",
+              "choices": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "correct": 0,
+              "explain": "Electron, positron, neutrino = **leptons**.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of a strange quark?",
+              "choices": [
+                "−⅔ e",
+                "+⅓ e",
+                "+⅔ e",
+                "−⅓ e"
+              ],
+              "correct": 3,
+              "explain": "Strange is in the **bottom row** with down and bottom: **−⅓ e**.",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which one is a meson?",
+              "choices": [
+                "X",
+                "Y"
+              ],
+              "correct": 1,
+              "explain": "Y is a **quark + antiquark**, so it’s a meson.",
+              "image": "images/ch12-particles/d-bm-q.png",
+              "alt": "X is made of up, down, down. Y is made of down and anti-strange",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What does the hidden quark become?",
+              "choices": [
+                "Up",
+                "Down",
+                "Anti-up",
+                "Strange"
+              ],
+              "correct": 0,
+              "explain": "In β⁻ decay, **down → up**.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the number of protons, p.",
+              "value": 2,
+              "tolerance": 0.05,
+              "explain": "p = 4.8 × 10⁷ × 4 × 1.66 × 10⁻²⁷ ÷ 1.60 × 10⁻¹⁹ = 1.99 ≈ **2**\n(It’s helium.)",
+              "image": "images/ch12-particles/d-c-be.png",
+              "alt": "Mystery nucleus: 4 nucleons, charge ÷ mass = 4.8 × 10⁷ C/kg",
+              "skill": "Particle calculations",
+              "hint": "Charge = p × e and mass = 4 × u."
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-rutherford",
+          "title": "Rutherford’s experiment",
+          "symbol": "scope",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Fire α at gold",
+              "text": "Rutherford fired **α-particles** at very thin **gold foil**.\n\nA detector all around counted where they went.",
+              "image": "images/ch12-particles/d-ruth.png",
+              "alt": "Alpha source firing at gold foil inside a circular detector. Most go straight on, some bend, very few come back"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is number 2?",
+              "choices": [
+                "Detector",
+                "α source",
+                "Gold foil",
+                "Lead block"
+              ],
+              "correct": 2,
+              "explain": "The beam hits the thin **gold foil**.",
+              "image": "images/ch12-particles/d-ruth-q.png",
+              "alt": "The same setup with labels hidden: 1 is the box firing the beam, 2 is the thin sheet, 3 is the ring around it. X goes straight on, Y bends, Z comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "blank",
+              "prompt": "Number 1 is the source of ___ particles.",
+              "accept": [
+                "alpha",
+                "α",
+                "alpha particle",
+                "an alpha particle",
+                "a"
+              ],
+              "explain": "The source fires **α-particles**.",
+              "image": "images/ch12-particles/d-ruth-q.png",
+              "alt": "The same setup with labels hidden: 1 is the box firing the beam, 2 is the thin sheet, 3 is the ring around it. X goes straight on, Y bends, Z comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "read",
+              "title": "Remember it as A, B, C",
+              "text": "**A** = straight through. **Most** do this.\n**B** = **B**ends a bit. **Some** do this.\n**C** = **C**omes back. **Very few** do this.",
+              "image": "images/ch12-particles/d-atoms.png",
+              "alt": "Alpha particles passing a column of gold atoms. A goes straight through, B bends, C comes back"
+            },
+            {
+              "type": "choice",
+              "prompt": "How many α-particles take path A?",
+              "choices": [
+                "Very few",
+                "Most of them",
+                "About half",
+                "None"
+              ],
+              "correct": 1,
+              "explain": "A is the big one: **most** go straight through.",
+              "image": "images/ch12-particles/d-atoms-a.png",
+              "alt": "Path A: alpha particles go straight past the nuclei",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "choice",
+              "prompt": "How many take path C?",
+              "choices": [
+                "About half",
+                "Most of them",
+                "All of them",
+                "Very few"
+              ],
+              "correct": 3,
+              "explain": "Coming back is very rare.",
+              "image": "images/ch12-particles/d-atoms-c.png",
+              "alt": "Path C: an alpha particle heads at a nucleus and comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "read",
+              "title": "What each one means",
+              "text": "**A** → the **atom** is mostly **empty space**\n**B** → the nucleus is **positive** (it repels α)\n**C** → the nucleus is **tiny** and holds **most of the mass**",
+              "image": "images/ch12-particles/d-obs.png",
+              "alt": "Table: most straight through means mostly empty space; some bend means positive nucleus; few bounce back means tiny nucleus with most of the mass"
+            },
+            {
+              "type": "choice",
+              "prompt": "Path A shows that…",
+              "choices": [
+                "the nucleus is heavy",
+                "the nucleus is positive",
+                "the atom is mostly empty space",
+                "electrons are negative"
+              ],
+              "correct": 2,
+              "explain": "Nothing in the way = **empty space**.",
+              "image": "images/ch12-particles/d-atoms-a.png",
+              "alt": "Path A: alpha particles go straight past the nuclei",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "choice",
+              "prompt": "Path B shows that…",
+              "choices": [
+                "the nucleus is positive",
+                "the nucleus is neutral",
+                "the atom is empty",
+                "the atom is solid"
+              ],
+              "correct": 0,
+              "explain": "α is +. It gets pushed away, so the nucleus is **+** too.",
+              "image": "images/ch12-particles/d-atoms-b.png",
+              "alt": "Path B: an alpha particle bends as it passes near a nucleus",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "choice",
+              "prompt": "Path C shows that the nucleus…",
+              "choices": [
+                "is made of electrons",
+                "has no charge",
+                "is mostly empty space",
+                "has most of the atom’s mass"
+              ],
+              "correct": 3,
+              "explain": "Only something **heavy** can turn α around.",
+              "image": "images/ch12-particles/d-atoms-c.png",
+              "alt": "Path C: an alpha particle heads at a nucleus and comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "“Most α-particles pass straight through, so the **nucleus** is mostly empty space.”",
+              "isTrue": false,
+              "explain": "Say **atom**, not nucleus. The **atom** is mostly empty space. The nucleus is packed tight.",
+              "image": "images/ch12-particles/d-atoms-a.png",
+              "alt": "Path A: alpha particles go straight past the nuclei",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Without looking back, write the meaning of A, B and C.",
+              "solution": "**A:** the atom is mostly empty space.\n\n**B:** the nucleus is positively charged.\n\n**C:** the nucleus is tiny and has most of the atom’s mass.",
+              "image": "images/ch12-particles/d-obs-q.png",
+              "alt": "Table of the three observations with the meanings hidden",
+              "skill": "Rutherford’s experiment"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-inside-atom",
+          "title": "Inside the atom",
+          "symbol": "atom",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Three particles",
+              "text": "**Proton** and **neutron**: in the nucleus.\n**Electron**: outside, in energy levels.",
+              "image": "images/ch12-particles/d-atom.png",
+              "alt": "Atom with labels: proton and neutron in the nucleus, electron in a shell"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which one is the neutron?",
+              "choices": [
+                "1",
+                "2",
+                "3"
+              ],
+              "correct": 1,
+              "explain": "**2**: in the nucleus with no + sign.",
+              "image": "images/ch12-particles/d-atom-q.png",
+              "alt": "Atom with labels hidden: 1 is a + particle in the nucleus, 2 is a plain grey particle in the nucleus, 3 orbits outside",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "read",
+              "title": "Mass and charge",
+              "text": "**Proton**: 1 u, **+1e**\n**Neutron**: 1 u, **0**\n**Electron**: 1/1840 u, **−1e**\n\nTrick: **P**roton **P**ositive, **Neutr**on **Neutr**al.",
+              "image": "images/ch12-particles/d-pne.png",
+              "alt": "Table: proton 1 u, +1e, nucleus. Neutron 1 u, 0, nucleus. Electron 1/1840 u, −1e, outside"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of a proton?",
+              "choices": [
+                "0",
+                "+1e",
+                "+2e",
+                "−1e"
+              ],
+              "correct": 1,
+              "explain": "**P**roton, **P**ositive.",
+              "image": "images/ch12-particles/d-pne-q.png",
+              "alt": "Table of proton, neutron and electron with mass and charge hidden",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the mass of a neutron, in u?",
+              "value": 1,
+              "tolerance": 0.01,
+              "unit": "u",
+              "explain": "Proton and neutron are both **1 u**.",
+              "image": "images/ch12-particles/d-pne-q.png",
+              "alt": "Table of proton, neutron and electron with mass and charge hidden",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the mass of an electron?",
+              "choices": [
+                "1/2 u",
+                "1/1840 u",
+                "1 u",
+                "1840 u"
+              ],
+              "correct": 1,
+              "explain": "Tiny: **1/1840 u**.",
+              "image": "images/ch12-particles/d-pne-q.png",
+              "alt": "Table of proton, neutron and electron with mass and charge hidden",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "blank",
+              "prompt": "Who am I? The ___.",
+              "accept": [
+                "neutron"
+              ],
+              "explain": "In the nucleus, 1 u, no charge = **neutron**.",
+              "image": "images/ch12-particles/d-c-neutron.png",
+              "alt": "Clues: inside the nucleus, mass 1 u, charge 0",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "read",
+              "title": "Charged atoms",
+              "text": "**Fewer** electrons than protons → **positive**\n**More** electrons than protons → **negative**\n\nElectrons are negative, so losing them leaves you +.",
+              "image": "images/ch12-particles/d-ion-pos.png",
+              "alt": "Atom with 3 protons and 2 electrons"
+            },
+            {
+              "type": "choice",
+              "prompt": "Is this atom positive, negative or neutral?",
+              "choices": [
+                "Negative",
+                "Neutral",
+                "Positive"
+              ],
+              "correct": 0,
+              "explain": "4 electrons beats 3 protons → **negative**.",
+              "image": "images/ch12-particles/d-ion-neg.png",
+              "alt": "Atom with 3 protons and 4 electrons",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "number",
+              "prompt": "Count. What is the overall charge of this atom, in e?",
+              "value": 1,
+              "tolerance": 0.01,
+              "unit": "e",
+              "explain": "+3 − 2 = **+1**",
+              "image": "images/ch12-particles/d-ion-count.png",
+              "alt": "Atom with three + particles in the nucleus and two − particles outside",
+              "hint": "Protons minus electrons.",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "choice",
+              "prompt": "Flashback: path B happens because the nucleus is…",
+              "choices": [
+                "negative",
+                "neutral",
+                "positive",
+                "empty"
+              ],
+              "correct": 2,
+              "explain": "+ repels +.",
+              "image": "images/ch12-particles/d-atoms-b.png",
+              "alt": "Path B: an alpha particle bends as it passes near a nucleus",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Fill in the whole table from memory.",
+              "solution": "**Proton:** 1 u, +1e\n\n**Neutron:** 1 u, 0\n\n**Electron:** 1/1840 u, −1e",
+              "image": "images/ch12-particles/d-pne-q.png",
+              "alt": "Table of proton, neutron and electron with mass and charge hidden",
+              "skill": "Inside the atom"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-nuclide",
+          "title": "Nuclide notation",
+          "symbol": "number",
+          "steps": [
+            {
+              "type": "blank",
+              "prompt": "Flashback: an atom with more electrons than protons is ___ charged.",
+              "accept": [
+                "negatively",
+                "negative"
+              ],
+              "explain": "Extra electrons = extra negative.",
+              "image": "images/ch12-particles/d-ion-neg.png",
+              "alt": "Atom with 3 protons and 4 electrons",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "read",
+              "title": "Two numbers",
+              "text": "**Top (A)** = protons + neutrons\n**Bottom (Z)** = protons\n\n**Neutrons = top − bottom**",
+              "image": "images/ch12-particles/d-nuc.png",
+              "alt": "Lithium: top number 7 is protons plus neutrons, bottom number 3 is protons, Li is the element"
+            },
+            {
+              "type": "choice",
+              "prompt": "What does number 1 (the 7) count?",
+              "choices": [
+                "Protons only",
+                "Neutrons only",
+                "Electrons only",
+                "Protons + neutrons"
+              ],
+              "correct": 3,
+              "explain": "Top = **A** = protons + neutrons.",
+              "image": "images/ch12-particles/d-nuc-q.png",
+              "alt": "Lithium symbol: 1 points to the top number 7, 2 to the bottom number 3, 3 to Li",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "choice",
+              "prompt": "What does number 2 (the 3) count?",
+              "choices": [
+                "Protons",
+                "Protons + neutrons",
+                "Quarks",
+                "Neutrons"
+              ],
+              "correct": 0,
+              "explain": "Bottom = **Z** = protons.",
+              "image": "images/ch12-particles/d-nuc-q.png",
+              "alt": "Lithium symbol: 1 points to the top number 7, 2 to the bottom number 3, 3 to Li",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "number",
+              "prompt": "How many protons are in gold?",
+              "value": 79,
+              "tolerance": 0.01,
+              "explain": "Bottom number = **79**.",
+              "image": "images/ch12-particles/d-nuc-au.png",
+              "alt": "Gold, top number 197, bottom number 79",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "number",
+              "prompt": "How many neutrons are in this gold nucleus?",
+              "value": 118,
+              "tolerance": 0.01,
+              "explain": "197 − 79 = **118**",
+              "image": "images/ch12-particles/d-nuc-au.png",
+              "alt": "Gold, top number 197, bottom number 79",
+              "hint": "Top minus bottom.",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "number",
+              "prompt": "How many neutrons are in this uranium nucleus?",
+              "value": 146,
+              "tolerance": 0.01,
+              "explain": "238 − 92 = **146**",
+              "image": "images/ch12-particles/d-nuc-u.png",
+              "alt": "Uranium, top number 238, bottom number 92",
+              "hint": "Top minus bottom.",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "read",
+              "title": "Tiny particles too",
+              "text": "Electron: mass ≈ 0, so **top = 0**.\nCharge −1, so **bottom = −1**.\n\nHere the bottom number is just the **charge**.",
+              "image": "images/ch12-particles/d-nuc-e.png",
+              "alt": "Electron, top number 0, bottom number −1"
+            },
+            {
+              "type": "choice",
+              "prompt": "What are the two numbers on an α-particle? (top, bottom)",
+              "choices": [
+                "4 and 0",
+                "2 and 2",
+                "4 and 2",
+                "2 and 4"
+              ],
+              "correct": 2,
+              "explain": "2 protons + 2 neutrons: top **4**, bottom **2**.",
+              "image": "images/ch12-particles/d-nuc-aq.png",
+              "alt": "Alpha symbol with top and bottom numbers hidden",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "choice",
+              "prompt": "What are the two numbers on a neutrino? (top, bottom)",
+              "choices": [
+                "0 and +1",
+                "0 and 0",
+                "1 and 0",
+                "0 and −1"
+              ],
+              "correct": 1,
+              "explain": "Almost no mass, no charge: **0 and 0**.",
+              "image": "images/ch12-particles/d-nuc-nu.png",
+              "alt": "Neutrino symbol with top and bottom numbers hidden",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "read",
+              "title": "Isotopes",
+              "text": "**Isotopes**: nuclei with the **same number of protons** but **different numbers of neutrons**.\n\nSame bottom number. Different top number.",
+              "image": "images/ch12-particles/d-iso-c.png",
+              "alt": "Two carbons: 12 over 6 and 14 over 6"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which two are isotopes of the same element?",
+              "choices": [
+                "P and Q",
+                "Q and R",
+                "P and R"
+              ],
+              "correct": 0,
+              "explain": "**P and Q** both have Z = 17.\nQ and R only share the top number. That’s the trap.",
+              "image": "images/ch12-particles/d-iso-abc.png",
+              "alt": "P is 35 over 17, Q is 37 over 17, R is 37 over 18",
+              "hint": "Which number must match?",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Say the definition of isotopes out loud, then check.",
+              "solution": "Nuclei with the **same number of protons** but **different numbers of neutrons**.",
+              "image": "images/ch12-particles/d-iso-c.png",
+              "alt": "Two carbons: 12 over 6 and 14 over 6",
+              "skill": "Nuclide notation"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-meet-radiation",
+          "title": "Meet α, β and γ",
+          "symbol": "rays",
+          "steps": [
+            {
+              "type": "number",
+              "prompt": "Flashback: how many neutrons are in this helium nucleus?",
+              "value": 2,
+              "tolerance": 0.01,
+              "explain": "4 − 2 = **2**",
+              "image": "images/ch12-particles/d-nuc-he.png",
+              "alt": "Helium, top number 4, bottom number 2",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "read",
+              "title": "Four kinds",
+              "text": "**α** = 2 protons + 2 neutrons (a helium nucleus)\n**β⁻** = electron\n**β⁺** = positron (anti-electron)\n**γ** = electromagnetic wave",
+              "image": "images/ch12-particles/d-radpics.png",
+              "alt": "Alpha as 2 protons and 2 neutrons, beta minus as an electron, beta plus as a positron, gamma as a wave"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which kind of radiation is this?",
+              "choices": [
+                "γ",
+                "β⁺",
+                "α",
+                "β⁻"
+              ],
+              "correct": 2,
+              "explain": "2 protons + 2 neutrons = **α**.",
+              "image": "images/ch12-particles/d-p-alpha.png",
+              "alt": "A cluster of two + particles and two neutral particles",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "choice",
+              "prompt": "This anti-electron is which radiation?",
+              "choices": [
+                "β⁺",
+                "γ",
+                "α",
+                "β⁻"
+              ],
+              "correct": 0,
+              "explain": "Positive electron = **positron = β⁺**.",
+              "image": "images/ch12-particles/d-p-eplus.png",
+              "alt": "A small particle with a + charge, coloured as antimatter",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "blank",
+              "prompt": "Picture 2 is a β⁻ particle. Another name for it is an ___.",
+              "accept": [
+                "electron"
+              ],
+              "explain": "β⁻ **is** an electron.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "read",
+              "title": "The numbers",
+              "text": "Charge: **+2, −1, +1, 0**\nMass: **4, ≈0, ≈0, 0**\n\nHeavy α is **slow** (0.05c). Light β is **fast** (over 0.99c). γ is light, so exactly **c**.",
+              "image": "images/ch12-particles/d-rad.png",
+              "alt": "Table of what alpha, beta minus, beta plus and gamma are, with mass, charge and speed"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the mass of an α-particle, in u?",
+              "value": 4,
+              "tolerance": 0.01,
+              "unit": "u",
+              "explain": "2 protons + 2 neutrons = **4 u**",
+              "image": "images/ch12-particles/d-p-alpha.png",
+              "alt": "A cluster of two + particles and two neutral particles",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of an α-particle?",
+              "choices": [
+                "+1e",
+                "+4e",
+                "0",
+                "+2e"
+              ],
+              "correct": 3,
+              "explain": "Only the 2 protons are charged: **+2e**.",
+              "image": "images/ch12-particles/d-p-alpha.png",
+              "alt": "A cluster of two + particles and two neutral particles",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which one is the slowest?",
+              "choices": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "correct": 0,
+              "explain": "**1**, α. Heavy = slow, about **0.05c**.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "blank",
+              "prompt": "Who am I? ___",
+              "accept": [
+                "gamma",
+                "γ",
+                "gamma ray",
+                "gamma rays",
+                "a gamma ray",
+                "gamma radiation"
+              ],
+              "explain": "No mass, no charge, speed c = **γ**.",
+              "image": "images/ch12-particles/d-c-gamma.png",
+              "alt": "Clues: no mass, no charge, travels at c, electromagnetic wave",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "blank",
+              "prompt": "Who am I? The ___.",
+              "accept": [
+                "positron",
+                "beta plus",
+                "β+",
+                "β⁺"
+              ],
+              "explain": "Antimatter version of the electron = **positron**.",
+              "image": "images/ch12-particles/d-c-positron.png",
+              "alt": "Clues: mass of an electron, charge +1e, antimatter",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Fill in the whole table from memory.",
+              "solution": "**α:** 2p + 2n, 4 u, +2e, 0.05c\n\n**β⁻:** electron, ≈ 0, −1e, > 0.99c\n\n**β⁺:** positron, ≈ 0, +1e, > 0.99c\n\n**γ:** EM wave, 0, 0, c",
+              "image": "images/ch12-particles/d-rad-q.png",
+              "alt": "Table of alpha, beta minus, beta plus and gamma with everything else hidden",
+              "skill": "Meet α, β and γ"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-range-stopping",
+          "title": "Range and stopping",
+          "symbol": "shield",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: which one is an electromagnetic wave?",
+              "choices": [
+                "4",
+                "3",
+                "2",
+                "1"
+              ],
+              "correct": 0,
+              "explain": "**4** is γ.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "read",
+              "title": "Remember PAL",
+              "text": "**P**aper stops α.\n**A**luminium (a few mm) stops β.\n**L**ead only **reduces** γ.",
+              "image": "images/ch12-particles/d-pen.png",
+              "alt": "Alpha stops at paper, beta stops at aluminium, gamma passes through and is weakened by lead"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is material 1?",
+              "choices": [
+                "Lead",
+                "Paper",
+                "Aluminium",
+                "Gold foil"
+              ],
+              "correct": 1,
+              "explain": "**P** in PAL: paper stops α.",
+              "image": "images/ch12-particles/d-pen-m.png",
+              "alt": "Alpha stops at material 1, beta stops at material 2, gamma is weakened by material 3",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is material 2?",
+              "choices": [
+                "Lead",
+                "Aluminium",
+                "Paper",
+                "Air"
+              ],
+              "correct": 1,
+              "explain": "**A** in PAL: aluminium stops β.",
+              "image": "images/ch12-particles/d-pen-m.png",
+              "alt": "Alpha stops at material 1, beta stops at material 2, gamma is weakened by material 3",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which radiation is Z?",
+              "choices": [
+                "γ",
+                "β⁻",
+                "α",
+                "β⁺"
+              ],
+              "correct": 0,
+              "explain": "It goes through everything and is only weakened by lead: **γ**.",
+              "image": "images/ch12-particles/d-pen-q.png",
+              "alt": "X stops at paper, Y stops at aluminium, Z passes through lead but weaker",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "read",
+              "title": "Ionising",
+              "text": "**Ionising** = knocking electrons off atoms.\n\nα is best at it, so it uses up its energy fast and **stops first**.\n\n**More ionising = shorter range.**",
+              "image": "images/ch12-particles/d-pen-t.png",
+              "alt": "Table: alpha few cm, paper, high. Beta few tens of cm, few mm aluminium, medium. Gamma infinite, only reduced by lead, low"
+            },
+            {
+              "type": "choice",
+              "prompt": "How far does α travel in air?",
+              "choices": [
+                "A few 10s of cm",
+                "Forever",
+                "A few cm",
+                "A few km"
+              ],
+              "correct": 2,
+              "explain": "α only gets **a few cm**.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which has the lowest ionising power?",
+              "choices": [
+                "γ",
+                "β",
+                "α"
+              ],
+              "correct": 0,
+              "explain": "γ has the longest range, so it’s the **least** ionising.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "Lead stops all γ rays.",
+              "isTrue": false,
+              "explain": "Lead only **reduces** γ. Say “reduced”, not “stopped”.",
+              "image": "images/ch12-particles/d-pen.png",
+              "alt": "Alpha stops at paper, beta stops at aluminium, gamma passes through and is weakened by lead",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "blank",
+              "prompt": "Who am I? ___",
+              "accept": [
+                "alpha",
+                "α",
+                "alpha particle",
+                "an alpha particle",
+                "a"
+              ],
+              "explain": "Most ionising + stopped by paper = **α**.",
+              "image": "images/ch12-particles/d-c-alpha.png",
+              "alt": "Clues: most ionising, stopped by paper, charge +2e",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 1B: explain why the apparatus must be in a vacuum. [1]",
+              "solution": "α-particles have a **very short range in air** (a few cm).\n\nIn air they would hit air molecules, lose energy and be stopped or deflected **before reaching the detector**.",
+              "image": "images/ch12-particles/d-wxy.png",
+              "alt": "Alpha source and foil in a vacuum. Detector D moves around the path from W (behind the foil, source side) through X (straight ahead) to Y (source side)",
+              "hint": "How far does α get in air?",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Fill in the whole table from memory.",
+              "solution": "**α:** few cm, paper, high\n\n**β:** few 10s of cm, few mm aluminium, medium\n\n**γ:** infinite, only reduced by lead, low",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-field",
+          "title": "Bending in a field",
+          "symbol": "arrow.triangle.branch",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: which one is stopped by a few mm of aluminium?",
+              "choices": [
+                "Y",
+                "X",
+                "Z"
+              ],
+              "correct": 0,
+              "explain": "**A** in PAL: β.",
+              "image": "images/ch12-particles/d-pen-q.png",
+              "alt": "X stops at paper, Y stops at aluminium, Z passes through lead but weaker",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "read",
+              "title": "Opposites attract",
+              "text": "**α (+)** bends to the **− plate**.\n**β⁻ (−)** bends to the **+ plate**.\n**γ (0)** goes **straight**.",
+              "image": "images/ch12-particles/d-field.png",
+              "alt": "Between charged plates alpha curves gently to the − plate, beta minus curves sharply to the + plate, gamma goes straight"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which one is α?",
+              "choices": [
+                "P",
+                "Q",
+                "R"
+              ],
+              "correct": 0,
+              "explain": "P bends to the **−** plate, so it’s **+**.",
+              "image": "images/ch12-particles/d-field-q.png",
+              "alt": "Between plates with − on top: P curves gently up, Q curves sharply down, R goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which one is β⁻?",
+              "choices": [
+                "P",
+                "Q",
+                "R"
+              ],
+              "correct": 1,
+              "explain": "Q bends to the **+** plate, so it’s **−**.",
+              "image": "images/ch12-particles/d-field-q.png",
+              "alt": "Between plates with − on top: P curves gently up, Q curves sharply down, R goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "read",
+              "title": "Who bends more?",
+              "text": "β is **very light**, so it gets a **bigger acceleration** and bends **a lot**.\n\nα is **heavy**, so it only bends **a little**.",
+              "image": "images/ch12-particles/d-field.png",
+              "alt": "Between charged plates alpha curves gently to the − plate, beta minus curves sharply to the + plate, gamma goes straight"
+            },
+            {
+              "type": "choice",
+              "prompt": "α has twice the charge of β. Why does it bend less?",
+              "choices": [
+                "It has much more mass",
+                "It has no charge",
+                "It moves at c",
+                "It is a wave"
+              ],
+              "correct": 0,
+              "explain": "a = F ÷ m. α’s mass is thousands of times bigger, so **a is small**.",
+              "image": "images/ch12-particles/d-field.png",
+              "alt": "Between charged plates alpha curves gently to the − plate, beta minus curves sharply to the + plate, gamma goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "choice",
+              "prompt": "The plates are swapped. Which way does α go now?",
+              "choices": [
+                "Straight on",
+                "Up, to the + plate",
+                "Down, to the − plate",
+                "Back to the source"
+              ],
+              "correct": 2,
+              "explain": "α is +, so it always goes to the **−** plate.",
+              "image": "images/ch12-particles/d-field-flip.png",
+              "alt": "Plates swapped, + on top: beta minus curves up, alpha curves down, gamma goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "choice",
+              "prompt": "β⁺ and α both bend up here. Why?",
+              "choices": [
+                "Both are waves",
+                "Both are positive",
+                "Both are heavy",
+                "Both are neutral"
+              ],
+              "correct": 1,
+              "explain": "Both are **+**, so both go to the **−** plate. β⁺ bends more because it’s lighter.",
+              "image": "images/ch12-particles/d-field-bp.png",
+              "alt": "Beta plus and alpha both curve to the − plate; beta plus curves more sharply",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "blank",
+              "prompt": "Path R goes straight because γ has no ___.",
+              "accept": [
+                "charge",
+                "electric charge"
+              ],
+              "explain": "No charge = no electric force.",
+              "image": "images/ch12-particles/d-field-q.png",
+              "alt": "Between plates with − on top: P curves gently up, Q curves sharply down, R goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "choice",
+              "prompt": "Flashback: which particle gives an atom its mass but no charge?",
+              "choices": [
+                "2",
+                "1",
+                "3"
+              ],
+              "correct": 0,
+              "explain": "**2** is the neutron: 1 u, charge 0.",
+              "image": "images/ch12-particles/d-atom-q.png",
+              "alt": "Atom with labels hidden: 1 is a + particle in the nucleus, 2 is a plain grey particle in the nucleus, 3 orbits outside",
+              "skill": "Inside the atom"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-reps-1",
+          "title": "Memory reps 1",
+          "symbol": "brain",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Rep time",
+              "text": "No new facts here. Try to **pull each answer out of your head** before you look at the choices.\n\nMissing one is fine. It comes back at the end.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave"
+            },
+            {
+              "type": "blank",
+              "prompt": "Path A: the atom is mostly ___ space.",
+              "accept": [
+                "empty"
+              ],
+              "explain": "A → **empty space**.",
+              "image": "images/ch12-particles/d-atoms-a.png",
+              "alt": "Path A: alpha particles go straight past the nuclei",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "blank",
+              "prompt": "Path B: the nucleus has a ___ charge.",
+              "accept": [
+                "positive",
+                "+",
+                "plus"
+              ],
+              "explain": "B → **positive**.",
+              "image": "images/ch12-particles/d-atoms-b.png",
+              "alt": "Path B: an alpha particle bends as it passes near a nucleus",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "blank",
+              "prompt": "Path C: the nucleus has most of the atom’s ___.",
+              "accept": [
+                "mass"
+              ],
+              "explain": "C → **mass**.",
+              "image": "images/ch12-particles/d-atoms-c.png",
+              "alt": "Path C: an alpha particle heads at a nucleus and comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "blank",
+              "prompt": "α is stopped by ___.",
+              "accept": [
+                "paper",
+                "a sheet of paper",
+                "skin"
+              ],
+              "explain": "**P**AL.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "blank",
+              "prompt": "β is stopped by a few mm of ___.",
+              "accept": [
+                "aluminium",
+                "aluminum",
+                "al"
+              ],
+              "explain": "P**A**L.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "blank",
+              "prompt": "γ is only reduced by ___.",
+              "accept": [
+                "lead",
+                "pb"
+              ],
+              "explain": "PA**L**.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "blank",
+              "prompt": "Isotopes have the same number of ___.",
+              "accept": [
+                "protons",
+                "proton"
+              ],
+              "explain": "Same protons, different neutrons.",
+              "image": "images/ch12-particles/d-iso-c.png",
+              "alt": "Two carbons: 12 over 6 and 14 over 6",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "blank",
+              "prompt": "Isotopes have different numbers of ___.",
+              "accept": [
+                "neutrons",
+                "neutron"
+              ],
+              "explain": "Same protons, different neutrons.",
+              "image": "images/ch12-particles/d-iso-c.png",
+              "alt": "Two carbons: 12 over 6 and 14 over 6",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "number",
+              "prompt": "An α-particle has how many protons?",
+              "value": 2,
+              "tolerance": 0.01,
+              "explain": "2 protons, 2 neutrons.",
+              "image": "images/ch12-particles/d-nuc-aq.png",
+              "alt": "Alpha symbol with top and bottom numbers hidden",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "blank",
+              "prompt": "Path Q bends down. It is a β⁻, also called an ___.",
+              "accept": [
+                "electron"
+              ],
+              "explain": "β⁻ = electron.",
+              "image": "images/ch12-particles/d-field-q.png",
+              "alt": "Between plates with − on top: P curves gently up, Q curves sharply down, R goes straight",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "blank",
+              "prompt": "A β⁺ is also called a ___.",
+              "accept": [
+                "positron"
+              ],
+              "explain": "**P**ositron = **p**lus.",
+              "image": "images/ch12-particles/d-p-eplus.png",
+              "alt": "A small particle with a + charge, coloured as antimatter",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which bends the most in a field?",
+              "choices": [
+                "β⁻",
+                "γ",
+                "α"
+              ],
+              "correct": 0,
+              "explain": "Lightest charged particle bends most.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "choice",
+              "prompt": "Put them in order, most ionising first.",
+              "choices": [
+                "γ, β, α",
+                "β, α, γ",
+                "α, β, γ",
+                "α, γ, β"
+              ],
+              "correct": 2,
+              "explain": "α high, β medium, γ low.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-alpha-decay",
+          "title": "Alpha decay",
+          "symbol": "arrow.up.right.circle",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: what are the numbers on an α-particle? (top, bottom)",
+              "choices": [
+                "4 and 2",
+                "2 and 4",
+                "4 and 4",
+                "0 and −1"
+              ],
+              "correct": 0,
+              "explain": "Top 4, bottom 2.",
+              "image": "images/ch12-particles/d-nuc-aq.png",
+              "alt": "Alpha symbol with top and bottom numbers hidden",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "read",
+              "title": "A nucleus spits out an α",
+              "text": "It loses 2 protons and 2 neutrons.",
+              "image": "images/ch12-particles/d-alpha-out.png",
+              "alt": "A big nucleus splits into a smaller nucleus and an alpha particle"
+            },
+            {
+              "type": "read",
+              "title": "The rule",
+              "text": "**Top: −4**\n**Bottom: −2**\n\nTop numbers must balance. Bottom numbers must balance.",
+              "image": "images/ch12-particles/d-eq-a.png",
+              "alt": "Alpha decay: A goes down 4 and Z goes down 2"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing top number for Rn.",
+              "value": 222,
+              "tolerance": 0.01,
+              "explain": "226 − 4 = **222**",
+              "image": "images/ch12-particles/d-eq-ra.png",
+              "alt": "Radium 226 over 88 becomes Rn with hidden numbers, plus alpha 4 over 2",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing bottom number for Rn.",
+              "value": 86,
+              "tolerance": 0.01,
+              "explain": "88 − 2 = **86**",
+              "image": "images/ch12-particles/d-eq-ra.png",
+              "alt": "Radium 226 over 88 becomes Rn with hidden numbers, plus alpha 4 over 2",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question 1E: find X.",
+              "value": 218,
+              "tolerance": 0.01,
+              "explain": "222 − 4 = **218**",
+              "image": "images/ch12-particles/d-eq-rn.png",
+              "alt": "Radon 222 over 86 becomes Po with X over Y, plus alpha",
+              "hint": "What is the top number of α?",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question 1E: find Y.",
+              "value": 84,
+              "tolerance": 0.01,
+              "explain": "86 − 2 = **84**",
+              "image": "images/ch12-particles/d-eq-rn.png",
+              "alt": "Radon 222 over 86 becomes Po with X over Y, plus alpha",
+              "hint": "What is the bottom number of α?",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing bottom number.",
+              "value": 92,
+              "tolerance": 0.01,
+              "explain": "94 − 2 = **92**",
+              "image": "images/ch12-particles/d-eq-pu.png",
+              "alt": "Plutonium 239 over 94 becomes U 235 over a hidden number, plus alpha",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "Top drops by 4 and bottom drops by 2. The hidden particle is ___.",
+              "accept": [
+                "alpha",
+                "α",
+                "alpha particle",
+                "an alpha particle",
+                "a"
+              ],
+              "explain": "4 over 2 = **α**.",
+              "image": "images/ch12-particles/d-eq-un.png",
+              "alt": "Uranium 238 over 92 becomes thorium 234 over 90 plus a hidden particle",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "read",
+              "title": "γ changes nothing",
+              "text": "γ has no mass and no charge.\n\nSo top and bottom **stay the same**, and it stays the **same element**.",
+              "image": "images/ch12-particles/d-eq-g.png",
+              "alt": "Gamma emission: A and Z stay the same"
+            },
+            {
+              "type": "blank",
+              "prompt": "Nothing changed. The hidden radiation is ___.",
+              "accept": [
+                "gamma",
+                "γ",
+                "gamma ray",
+                "gamma radiation",
+                "a gamma ray"
+              ],
+              "explain": "Same top, same bottom = **γ**.",
+              "image": "images/ch12-particles/d-eq-co.png",
+              "alt": "Nickel 60 over 28 stays nickel 60 over 28 and emits a hidden particle",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "Flashback: what stops α?",
+              "choices": [
+                "Only lead",
+                "Only aluminium",
+                "Nothing",
+                "Paper"
+              ],
+              "correct": 3,
+              "explain": "**P**AL.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-beta-decay",
+          "title": "Beta decay",
+          "symbol": "arrow.left.arrow.right.circle",
+          "steps": [
+            {
+              "type": "number",
+              "prompt": "Flashback: find the missing top number.",
+              "value": 237,
+              "tolerance": 0.01,
+              "explain": "241 − 4 = **237**",
+              "image": "images/ch12-particles/d-eq-am.png",
+              "alt": "Americium 241 over 95 becomes Np with hidden top number over 93, plus alpha",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "read",
+              "title": "β⁻ decay",
+              "text": "A neutron turns into a proton.\n\n**Top: same**\n**Bottom: +1**\n\nOut come a β⁻ **and an antineutrino (ν̄)**.",
+              "image": "images/ch12-particles/d-eq-bm.png",
+              "alt": "Beta minus decay: A same, Z up 1, with a beta minus and an antineutrino"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing bottom number for Y.",
+              "value": 39,
+              "tolerance": 0.01,
+              "explain": "? − 1 = 38, so ? = **39**. β⁻ makes Z go **up** 1.",
+              "image": "images/ch12-particles/d-eq-sr.png",
+              "alt": "Strontium 90 over 38 becomes Y 90 over a hidden number, plus beta minus plus a hidden particle",
+              "hint": "Bottom numbers must add up to 38.",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "read",
+              "title": "β⁺ decay",
+              "text": "A proton turns into a neutron.\n\n**Top: same**\n**Bottom: −1**\n\nOut come a β⁺ **and a neutrino (ν)**.",
+              "image": "images/ch12-particles/d-eq-bp.png",
+              "alt": "Beta plus decay: A same, Z down 1, with a beta plus and a neutrino"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing bottom number for Ne.",
+              "value": 10,
+              "tolerance": 0.01,
+              "explain": "? + 1 = 11, so ? = **10**. β⁺ makes Z go **down** 1.",
+              "image": "images/ch12-particles/d-eq-na.png",
+              "alt": "Sodium 22 over 11 becomes Ne 22 over a hidden number, plus beta plus and a hidden particle",
+              "hint": "Bottom numbers must add up to 11.",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "read",
+              "title": "Which neutrino?",
+              "text": "Always **one normal + one anti**.\n\n**β⁻**: electron (normal) + **anti**neutrino\n**β⁺**: positron (anti) + **normal** neutrino",
+              "image": "images/ch12-particles/d-pair.png",
+              "alt": "Beta minus: electron with antineutrino. Beta plus: positron with neutrino"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which particle is missing?",
+              "choices": [
+                "Neutrino",
+                "Antineutrino",
+                "Positron",
+                "γ ray"
+              ],
+              "correct": 1,
+              "explain": "The electron is normal, so its partner is **anti**.",
+              "image": "images/ch12-particles/d-eq-bmq.png",
+              "alt": "Carbon 14 over 6 becomes nitrogen 14 over 7 plus beta minus plus a hidden particle",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which particle is missing here?",
+              "choices": [
+                "α-particle",
+                "Neutrino",
+                "Electron",
+                "Antineutrino"
+              ],
+              "correct": 1,
+              "explain": "The positron is anti, so its partner is **normal**.",
+              "image": "images/ch12-particles/d-eq-na.png",
+              "alt": "Sodium 22 over 11 becomes Ne 22 over a hidden number, plus beta plus and a hidden particle",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "The bottom number goes from 9 to 8. What is the hidden particle?",
+              "choices": [
+                "β⁺",
+                "γ",
+                "α",
+                "β⁻"
+              ],
+              "correct": 0,
+              "explain": "9 = 8 + **1**, so its charge is +1: **β⁺**.",
+              "image": "images/ch12-particles/d-eq-f18.png",
+              "alt": "Fluorine 18 over 9 becomes oxygen 18 over 8 plus a hidden particle plus a neutrino",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the top number for Xe.",
+              "value": 131,
+              "tolerance": 0.01,
+              "explain": "β has top number 0, so it stays **131**.",
+              "image": "images/ch12-particles/d-eq-i.png",
+              "alt": "Iodine 131 over 53 becomes Xe with hidden numbers, plus beta minus plus an antineutrino",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the bottom number for Xe.",
+              "value": 54,
+              "tolerance": 0.01,
+              "explain": "53 = 54 − 1, so **54**.",
+              "image": "images/ch12-particles/d-eq-i.png",
+              "alt": "Iodine 131 over 53 becomes Xe with hidden numbers, plus beta minus plus an antineutrino",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "Who am I? The ___.",
+              "accept": [
+                "neutrino",
+                "a neutrino",
+                "electron neutrino"
+              ],
+              "explain": "It leaves with β⁺ = **neutrino**.",
+              "image": "images/ch12-particles/d-c-neutrino.png",
+              "alt": "Clues: charge 0, almost no mass, leaves with a beta plus",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Fill in the whole table from memory.",
+              "solution": "**α:** Z −2, A −4\n\n**β⁻:** Z +1, A same\n\n**β⁺:** Z −1, A same\n\n**γ:** nothing changes",
+              "image": "images/ch12-particles/d-dz-q.png",
+              "alt": "Table of how Z and A change in each decay with the answers hidden",
+              "skill": "Beta decay"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-energy",
+          "title": "Energy of α and β",
+          "symbol": "chart.xyaxis.line",
+          "steps": [
+            {
+              "type": "blank",
+              "prompt": "Flashback: who am I? The ___.",
+              "accept": [
+                "antineutrino",
+                "an antineutrino",
+                "electron antineutrino",
+                "anti-neutrino",
+                "anti neutrino",
+                "electron anti-neutrino"
+              ],
+              "explain": "It leaves with β⁻ = **antineutrino**.",
+              "image": "images/ch12-particles/d-c-anu.png",
+              "alt": "Clues: charge 0, almost no mass, leaves with a beta minus",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "read",
+              "title": "α: fixed energy",
+              "text": "Only **2** things share the energy: daughter + α.\n\nThe split is always the same, so α has **one fixed (discrete) energy**.",
+              "image": "images/ch12-particles/d-spec.png",
+              "alt": "Alpha graph is a single line at one energy. Beta graph is a wide hump"
+            },
+            {
+              "type": "read",
+              "title": "β: a range of energies",
+              "text": "**3** things share the energy: daughter + β + neutrino.\n\nThe split can change, so β has a **continuous range** of energies.",
+              "image": "images/ch12-particles/d-share.png",
+              "alt": "Alpha decay: energy shared by daughter and alpha. Beta decay: shared by daughter, beta and neutrino"
+            },
+            {
+              "type": "choice",
+              "prompt": "Graph X shows which radiation?",
+              "choices": [
+                "β⁻",
+                "β⁺",
+                "α"
+              ],
+              "correct": 2,
+              "explain": "One line = one fixed energy = **α**.",
+              "image": "images/ch12-particles/d-spec-q.png",
+              "alt": "Graph X is a single line at one energy. Graph Y is a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why is Y spread out?",
+              "choices": [
+                "The nucleus has no energy",
+                "The β-particles are heavy",
+                "The energy is lost to the air",
+                "The energy is shared with a neutrino or antineutrino"
+              ],
+              "correct": 3,
+              "explain": "**3 particles share**, so the β can get any amount up to a maximum.",
+              "image": "images/ch12-particles/d-spec-q.png",
+              "alt": "Graph X is a single line at one energy. Graph Y is a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "blank",
+              "prompt": "β energies are not fixed. They are ___.",
+              "accept": [
+                "continuous",
+                "a continuous range",
+                "variable"
+              ],
+              "explain": "Continuous = any value in a range.",
+              "image": "images/ch12-particles/d-spec-b.png",
+              "alt": "Graph of number against kinetic energy: a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "blank",
+              "prompt": "α energies are fixed. The word for this is ___.",
+              "accept": [
+                "discrete"
+              ],
+              "explain": "**Discrete** = only certain values.",
+              "image": "images/ch12-particles/d-spec-a.png",
+              "alt": "Graph of number against kinetic energy: one thin line",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "number",
+              "prompt": "How many particles share the energy in β decay?",
+              "value": 3,
+              "tolerance": 0.01,
+              "explain": "Daughter, β, and neutrino (or antineutrino).",
+              "image": "images/ch12-particles/d-spec-b.png",
+              "alt": "Graph of number against kinetic energy: a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "choice",
+              "prompt": "Positive particles with a continuous range of energies. What are they?",
+              "choices": [
+                "β⁺",
+                "γ",
+                "β⁻",
+                "α"
+              ],
+              "correct": 0,
+              "explain": "Positive: α or β⁺.\nContinuous: must be β.\nBoth: **β⁺**.",
+              "image": "images/ch12-particles/d-c-cont.png",
+              "alt": "The emitted particles are positive and have a continuous range of kinetic energies",
+              "hint": "Use one clue at a time.",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 2D: state and explain which decay is happening. [3]",
+              "solution": "**β⁺ decay.**\n\n1. Positive charge → α or β⁺ (not β⁻).\n2. α-particles have one fixed energy, so it isn’t α.\n3. In β⁺ decay the energy is **shared with a neutrino**, so the β⁺ can have a **continuous range** of energies.",
+              "image": "images/ch12-particles/d-c-cont.png",
+              "alt": "The emitted particles are positive and have a continuous range of kinetic energies",
+              "hint": "Which two are positive? Which one has a range of energies?",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "choice",
+              "prompt": "Flashback: how does Z change in β⁺ decay?",
+              "choices": [
+                "Stays the same",
+                "Up 1",
+                "Down 1",
+                "Down 2"
+              ],
+              "correct": 2,
+              "explain": "β⁺ takes away +1.",
+              "image": "images/ch12-particles/d-dz-q.png",
+              "alt": "Table of how Z and A change in each decay with the answers hidden",
+              "skill": "Beta decay"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-families",
+          "title": "Hadrons and leptons",
+          "symbol": "point.3.connected.trianglepath.dotted",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: which graph is for α?",
+              "choices": [
+                "X",
+                "Y"
+              ],
+              "correct": 0,
+              "explain": "One line = fixed energy.",
+              "image": "images/ch12-particles/d-spec-q.png",
+              "alt": "Graph X is a single line at one energy. Graph Y is a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "read",
+              "title": "The family tree",
+              "text": "**Fundamental** particle: **cannot be broken down into smaller particles**.\n\nLeptons and quarks are fundamental.\n**Hadrons** are not. They’re made of quarks.",
+              "image": "images/ch12-particles/d-tree.png",
+              "alt": "Family tree: particles split into fundamental (leptons, quarks) and hadrons (baryons, mesons)"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is box 2?",
+              "choices": [
+                "Quarks",
+                "Hadrons",
+                "Leptons",
+                "Antimatter"
+              ],
+              "correct": 1,
+              "explain": "Made of quarks = **hadrons**.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is box 3?",
+              "choices": [
+                "Hadrons",
+                "Baryons",
+                "Mesons",
+                "Leptons"
+              ],
+              "correct": 3,
+              "explain": "Electron, positron, neutrino = **leptons**.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "read",
+              "title": "Strong force test",
+              "text": "**Hadrons** feel the **strong** nuclear force.\n**Leptons** don’t.\n\nTrick: **L**epton = **L**ight. **H**adron = **H**eavy.",
+              "image": "images/ch12-particles/d-tree.png",
+              "alt": "Family tree: particles split into fundamental (leptons, quarks) and hadrons (baryons, mesons)"
+            },
+            {
+              "type": "blank",
+              "prompt": "Who am I? A ___.",
+              "accept": [
+                "lepton"
+              ],
+              "explain": "Fundamental + no strong force = **lepton**.",
+              "image": "images/ch12-particles/d-c-lepton.png",
+              "alt": "Clues: fundamental, includes electron, positron and neutrino, does not feel the strong force",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "multi",
+              "prompt": "Which of these are fundamental?",
+              "choices": [
+                "Electron",
+                "Proton",
+                "Quark",
+                "Neutrino",
+                "Neutron"
+              ],
+              "answers": [
+                0,
+                2,
+                3
+              ],
+              "explain": "Protons and neutrons are made of quarks, so they’re not fundamental.",
+              "image": "images/ch12-particles/d-mirror-q.png",
+              "alt": "Electron and proton with their antimatter partners hidden",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "Protons and neutrons are…",
+              "choices": [
+                "fundamental",
+                "quarks",
+                "hadrons",
+                "leptons"
+              ],
+              "correct": 2,
+              "explain": "They’re made of quarks = **hadrons**.",
+              "image": "images/ch12-particles/d-atom-q.png",
+              "alt": "Atom with labels hidden: 1 is a + particle in the nucleus, 2 is a plain grey particle in the nucleus, 3 orbits outside",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "read",
+              "title": "Antimatter",
+              "text": "Every particle has an **antiparticle**.\n\n**Same mass. Opposite charge.**",
+              "image": "images/ch12-particles/d-mirror.png",
+              "alt": "Electron and positron, proton and antiproton, with opposite charges"
+            },
+            {
+              "type": "blank",
+              "prompt": "The antiparticle of the electron is the ___.",
+              "accept": [
+                "positron",
+                "antielectron",
+                "anti-electron"
+              ],
+              "explain": "Same mass, charge +1e.",
+              "image": "images/ch12-particles/d-mirror-q.png",
+              "alt": "Electron and proton with their antimatter partners hidden",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of an antiproton?",
+              "choices": [
+                "−1e",
+                "0",
+                "−2e",
+                "+1e"
+              ],
+              "correct": 0,
+              "explain": "Opposite of the proton: **−1e**.",
+              "image": "images/ch12-particles/d-mirror-q.png",
+              "alt": "Electron and proton with their antimatter partners hidden",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question 4B: what is the charge on a positron?",
+              "choices": [
+                "0",
+                "−e",
+                "+2e",
+                "+e"
+              ],
+              "correct": 3,
+              "explain": "**+e**, opposite of the electron.",
+              "image": "images/ch12-particles/d-p-eplus.png",
+              "alt": "A small particle with a + charge, coloured as antimatter",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "Packet question 4C: which group of fundamental particles does the positron belong to?",
+              "choices": [
+                "Hadrons",
+                "Leptons",
+                "Mesons",
+                "Quarks"
+              ],
+              "correct": 1,
+              "explain": "Electron is a lepton, so its antiparticle is too.",
+              "image": "images/ch12-particles/d-p-eplus.png",
+              "alt": "A small particle with a + charge, coloured as antimatter",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 2A: state what is meant by a fundamental particle. [1]",
+              "solution": "A particle that **cannot be broken down into smaller particles**.\n\n(It has no smaller parts inside it.)",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-quark-charges",
+          "title": "Quark charges",
+          "symbol": "plus.forwardslash.minus",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: which number are quarks?",
+              "choices": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "correct": 1,
+              "explain": "Up, down, strange… = **quarks**.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "read",
+              "title": "Six quarks, two rows",
+              "text": "**Up, charm, top** = **+⅔ e**\n**Down, strange, bottom** = **−⅓ e**\n\nTrick: up and top sound high → positive. Down and bottom sound low → negative.",
+              "image": "images/ch12-particles/d-quarks.png",
+              "alt": "Up, charm and top have charge +2/3 e. Down, strange and bottom have −1/3 e"
+            },
+            {
+              "type": "choice",
+              "prompt": "Top row: what is the charge?",
+              "choices": [
+                "−⅓ e",
+                "+⅔ e",
+                "+⅓ e",
+                "+1e"
+              ],
+              "correct": 1,
+              "explain": "Up, charm, top: **+⅔ e**.",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "choice",
+              "prompt": "Bottom row: what is the charge?",
+              "choices": [
+                "−⅓ e",
+                "−1e",
+                "−⅔ e",
+                "+⅔ e"
+              ],
+              "correct": 0,
+              "explain": "Down, strange, bottom: **−⅓ e**.",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "multi",
+              "prompt": "Which quarks have charge +⅔ e?",
+              "choices": [
+                "Up",
+                "Down",
+                "Charm",
+                "Strange",
+                "Top"
+              ],
+              "answers": [
+                0,
+                2,
+                4
+              ],
+              "explain": "Up, charm, top.",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "read",
+              "title": "Antiquarks: flip the sign",
+              "text": "Same number, **opposite sign**.\n\nAnti-up: **−⅔ e**\nAnti-down: **+⅓ e**",
+              "image": "images/ch12-particles/d-antiq.png",
+              "alt": "Anti-up, anti-charm, anti-top have −2/3 e. Anti-down, anti-strange, anti-bottom have +1/3 e"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of an anti-strange quark?",
+              "choices": [
+                "−⅓ e",
+                "+⅔ e",
+                "+⅓ e",
+                "−⅔ e"
+              ],
+              "correct": 2,
+              "explain": "Strange is −⅓, so flip it: **+⅓ e**.",
+              "image": "images/ch12-particles/d-antiq-q.png",
+              "alt": "Six antiquarks in two rows with charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of an anti-charm quark?",
+              "choices": [
+                "−⅓ e",
+                "+⅔ e",
+                "+⅓ e",
+                "−⅔ e"
+              ],
+              "correct": 3,
+              "explain": "Charm is +⅔, so flip it: **−⅔ e**.",
+              "image": "images/ch12-particles/d-antiq-q.png",
+              "alt": "Six antiquarks in two rows with charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 5A: compare a strange quark and an anti-strange quark. [2]",
+              "solution": "**Same:** they have the same mass.\n\n**Different:** opposite charge. Strange is **−⅓ e**, anti-strange is **+⅓ e**.",
+              "image": "images/ch12-particles/d-sspair.png",
+              "alt": "A strange quark next to an anti-strange quark",
+              "hint": "One thing is the same, one thing is opposite.",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "read",
+              "title": "Charge comes in lumps",
+              "text": "**Q = ne**\n\nAny object’s charge is a **whole number** of e.\nWe say charge is **quantised**.\n\nOnly quarks have parts of e, and they’re always stuck inside hadrons.",
+              "image": "images/ch12-particles/d-c-qne.png",
+              "alt": "Q = n × e, e = 1.60 × 10⁻¹⁹ C, n is a whole number"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which charge can’t exist on an object?",
+              "choices": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "correct": 2,
+              "explain": "4.0 ÷ 1.6 = **2.5**. Not a whole number.\nA = 1e, B = 2e, D = 5e.",
+              "image": "images/ch12-particles/d-c-qtest.png",
+              "alt": "Charges A 1.6, B 3.2, C 4.0, D 8.0, all × 10⁻¹⁹ C",
+              "hint": "Divide each one by 1.6 × 10⁻¹⁹.",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "free",
+              "prompt": "Cover-up rep. Name all 6 quarks and their charges.",
+              "solution": "**Up, charm, top:** +⅔ e\n\n**Down, strange, bottom:** −⅓ e",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-baryons-mesons",
+          "title": "Baryons and mesons",
+          "symbol": "circle.grid.2x1",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: what is the charge of an anti-down quark?",
+              "choices": [
+                "+⅓ e",
+                "−⅓ e",
+                "+⅔ e",
+                "−⅔ e"
+              ],
+              "correct": 0,
+              "explain": "Down is −⅓. Flip it.",
+              "image": "images/ch12-particles/d-antiq-q.png",
+              "alt": "Six antiquarks in two rows with charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "read",
+              "title": "Two kinds of hadron",
+              "text": "**Baryon** = **3 quarks**\n**Meson** = **1 quark + 1 antiquark**\n\nTrick: **M**eson = **M**ix of matter and antimatter.",
+              "image": "images/ch12-particles/d-bm.png",
+              "alt": "A baryon with 3 quarks and a meson with a quark and an antiquark"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is this?",
+              "choices": [
+                "Quark",
+                "Meson",
+                "Baryon",
+                "Lepton"
+              ],
+              "correct": 2,
+              "explain": "3 quarks = **baryon**.",
+              "image": "images/ch12-particles/d-uds.png",
+              "alt": "A particle made of up, down, strange",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is this?",
+              "choices": [
+                "Baryon",
+                "Meson",
+                "Antiproton",
+                "Lepton"
+              ],
+              "correct": 1,
+              "explain": "Quark + antiquark = **meson**.",
+              "image": "images/ch12-particles/d-sbaru.png",
+              "alt": "A particle made of up and anti-strange",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "read",
+              "title": "The proton: uud",
+              "text": "⅔ + ⅔ − ⅓ = **+1**\n\nTrick: pr**o**ton is **positive**, so it has more **ups**.",
+              "image": "images/ch12-particles/d-proton.png",
+              "alt": "Proton made of up, up, down"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which quarks go in a proton?",
+              "choices": [
+                "udd",
+                "ddd",
+                "uuu",
+                "uud"
+              ],
+              "correct": 3,
+              "explain": "2 ups, 1 down: ⅔ + ⅔ − ⅓ = **+1**.",
+              "image": "images/ch12-particles/d-proton-q.png",
+              "alt": "Proton with its three quarks hidden",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "read",
+              "title": "The neutron: udd",
+              "text": "⅔ − ⅓ − ⅓ = **0**\n\nTrick: neutro**n** goes dow**n**, dow**n**.",
+              "image": "images/ch12-particles/d-neutron.png",
+              "alt": "Neutron made of up, down, down"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which quarks go in a neutron?",
+              "choices": [
+                "uud",
+                "uds",
+                "udd",
+                "ddd"
+              ],
+              "correct": 2,
+              "explain": "1 up, 2 downs: ⅔ − ⅓ − ⅓ = **0**.",
+              "image": "images/ch12-particles/d-neutron-q.png",
+              "alt": "Neutron with its three quarks hidden",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the total charge of this particle, in e?",
+              "value": 2,
+              "tolerance": 0.01,
+              "unit": "e",
+              "explain": "⅔ + ⅔ + ⅔ = **+2**",
+              "image": "images/ch12-particles/d-uuu.png",
+              "alt": "A particle made of three up quarks",
+              "hint": "Add ⅔ three times.",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the charge of this kaon, in e?",
+              "value": 0,
+              "tolerance": 0.01,
+              "unit": "e",
+              "explain": "−⅓ + ⅓ = **0**. That’s why it’s called K⁰.",
+              "image": "images/ch12-particles/d-k0.png",
+              "alt": "Kaon made of down and anti-strange",
+              "hint": "Anti-strange has the opposite sign to strange.",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the charge of this pion, in e?",
+              "value": 1,
+              "tolerance": 0.01,
+              "unit": "e",
+              "explain": "⅔ + ⅓ = **+1**",
+              "image": "images/ch12-particles/d-udbar.png",
+              "alt": "Pion made of up and anti-down",
+              "hint": "Find the anti-down charge first.",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 5D: explain why the neutron is a baryon and the K⁰ is a meson. [2]",
+              "solution": "**Neutron:** made of **3 quarks** (udd) → baryon.\n\n**K⁰:** made of **a quark and an antiquark** (down + anti-strange) → meson.",
+              "image": "images/ch12-particles/d-bm-q.png",
+              "alt": "X is made of up, down, down. Y is made of down and anti-strange",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 4D: give the flavour and charge of the three antiquarks in an antiproton. [3]",
+              "solution": "A proton is **uud**, so swap each quark for its antiquark:\n\n**anti-up:** −⅔ e\n**anti-up:** −⅔ e\n**anti-down:** +⅓ e\n\nCheck: −⅔ − ⅔ + ⅓ = **−1** ✓",
+              "image": "images/ch12-particles/d-pbar-q.png",
+              "alt": "Antiproton with its three antiquarks hidden",
+              "hint": "Start from the proton’s quarks.",
+              "skill": "Baryons and mesons"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-quarks-in-beta",
+          "title": "Quarks in beta decay",
+          "symbol": "arrow.triangle.swap",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Flashback: which quarks are in a neutron?",
+              "choices": [
+                "udd",
+                "uuu",
+                "uss",
+                "uud"
+              ],
+              "correct": 0,
+              "explain": "dow**n** dow**n** neutro**n**.",
+              "image": "images/ch12-particles/d-neutron-q.png",
+              "alt": "Neutron with its three quarks hidden",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "read",
+              "title": "β⁻: down → up",
+              "text": "One **down** turns into an **up**.\n\nudd → uud, so the **neutron becomes a proton**.",
+              "image": "images/ch12-particles/d-flip-m.png",
+              "alt": "Beta minus: a down quark in the neutron becomes up, making a proton, plus an electron and an antineutrino"
+            },
+            {
+              "type": "read",
+              "title": "β⁺: up → down",
+              "text": "One **up** turns into a **down**.\n\nuud → udd, so the **proton becomes a neutron**.",
+              "image": "images/ch12-particles/d-flip-p.png",
+              "alt": "Beta plus: an up quark in the proton becomes down, making a neutron, plus a positron and a neutrino"
+            },
+            {
+              "type": "choice",
+              "prompt": "What does the hidden quark become here?",
+              "choices": [
+                "Up",
+                "Anti-up",
+                "Strange",
+                "Down"
+              ],
+              "correct": 3,
+              "explain": "Proton → neutron needs **up → down**.",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which two particles leave here?",
+              "choices": [
+                "Electron + neutrino",
+                "Electron + antineutrino",
+                "Positron + antineutrino",
+                "Positron + neutrino"
+              ],
+              "correct": 1,
+              "explain": "Neutron → proton is **β⁻**: electron + **anti**neutrino.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "read",
+              "title": "Who does it?",
+              "text": "The **weak nuclear force** causes β decay.\n\nIt’s the one that changes quark flavour.",
+              "image": "images/ch12-particles/d-c-weak.png",
+              "alt": "Clues: changes quark flavour, causes beta decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "Which force turns a neutron into a proton? The ___ nuclear force.",
+              "accept": [
+                "weak"
+              ],
+              "explain": "Weak force = β decay.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "read",
+              "title": "Charge check for β⁻",
+              "text": "Quark: −⅓ → +⅔. That’s a change of **+1**.\n\nThe β⁻ carries away **−1**.\n\n+1 − 1 = **0**. Charge is conserved.",
+              "image": "images/ch12-particles/d-flip-m.png",
+              "alt": "Beta minus: a down quark in the neutron becomes up, making a proton, plus an electron and an antineutrino"
+            },
+            {
+              "type": "choice",
+              "prompt": "In β⁺ decay, by how much does the quark’s charge change?",
+              "choices": [
+                "−⅓ e",
+                "−1e",
+                "+1e",
+                "+⅔ e"
+              ],
+              "correct": 1,
+              "explain": "+⅔ → −⅓ is a change of **−1e**. The β⁺ takes +1e to balance it.",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "hint": "New charge minus old charge.",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 5F: use quarks to show charge is conserved when a neutron decays to a proton. [3]",
+              "solution": "**Before:** neutron = udd = ⅔ − ⅓ − ⅓ = **0**\n\n**After:** proton = uud = ⅔ + ⅔ − ⅓ = **+1**, β⁻ = **−1**, antineutrino = **0**\n\nTotal after = +1 − 1 + 0 = **0** ✓\n\nBefore = after, so charge is conserved.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "hint": "Add up the charge before, then after.",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "read",
+              "title": "What never changes",
+              "text": "In every nuclear decay these stay the same:\n\n**charge**, **nucleon number**, **momentum**, **mass–energy**",
+              "image": "images/ch12-particles/d-cons.png",
+              "alt": "Conserved: charge, nucleon number, momentum, mass–energy"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 5E: state three quantities conserved in nuclear decay. [3]",
+              "solution": "Any three:\n\n**charge** (proton number balances)\n**nucleon number**\n**momentum**\n**mass–energy**",
+              "image": "images/ch12-particles/d-cons-q.png",
+              "alt": "Four hidden boxes",
+              "skill": "Quarks in beta decay"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-reps-2",
+          "title": "Memory reps 2",
+          "symbol": "brain.head.profile",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Rep time again",
+              "text": "Say the answer **before** you type it.\n\nDo this lesson again tomorrow and the day before your test.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)"
+            },
+            {
+              "type": "blank",
+              "prompt": "β⁻ decay: the bottom number goes ___ by 1.",
+              "accept": [
+                "up"
+              ],
+              "explain": "β⁻ → Z up 1.",
+              "image": "images/ch12-particles/d-eq-bmq.png",
+              "alt": "Carbon 14 over 6 becomes nitrogen 14 over 7 plus beta minus plus a hidden particle",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "β⁺ comes out with a ___.",
+              "accept": [
+                "neutrino",
+                "a neutrino",
+                "electron neutrino"
+              ],
+              "explain": "Positron is anti, partner is normal.",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "β⁻ comes out with an ___.",
+              "accept": [
+                "antineutrino",
+                "an antineutrino",
+                "electron antineutrino",
+                "anti-neutrino",
+                "anti neutrino",
+                "electron anti-neutrino"
+              ],
+              "explain": "Electron is normal, partner is anti.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "Box 5: hadrons with 3 quarks are called ___.",
+              "accept": [
+                "baryons",
+                "baryon"
+              ],
+              "explain": "3 quarks = **baryon**.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "blank",
+              "prompt": "Box 6: a quark + antiquark is a ___.",
+              "accept": [
+                "meson",
+                "mesons"
+              ],
+              "explain": "**M**eson = **M**ix.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "blank",
+              "prompt": "Type the 3 quark letters in a proton: ___",
+              "accept": [
+                "uud",
+                "udu",
+                "duu",
+                "u u d"
+              ],
+              "explain": "⅔ + ⅔ − ⅓ = +1",
+              "image": "images/ch12-particles/d-proton-q.png",
+              "alt": "Proton with its three quarks hidden",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "blank",
+              "prompt": "Type the 3 quark letters in a neutron: ___",
+              "accept": [
+                "udd",
+                "ddu",
+                "dud",
+                "u d d"
+              ],
+              "explain": "⅔ − ⅓ − ⅓ = 0",
+              "image": "images/ch12-particles/d-neutron-q.png",
+              "alt": "Neutron with its three quarks hidden",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "choice",
+              "prompt": "Up, charm, top: charge?",
+              "choices": [
+                "+⅔ e",
+                "+⅓ e",
+                "−⅓ e",
+                "−⅔ e"
+              ],
+              "correct": 0,
+              "explain": "High words, positive.",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "choice",
+              "prompt": "Down, strange, bottom: charge?",
+              "choices": [
+                "+⅔ e",
+                "−⅔ e",
+                "−⅓ e",
+                "+⅓ e"
+              ],
+              "correct": 2,
+              "explain": "Low words, negative.",
+              "image": "images/ch12-particles/d-quarks-q.png",
+              "alt": "Six quarks in two rows: up, charm, top and down, strange, bottom. Charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "blank",
+              "prompt": "The ___ nuclear force causes β decay.",
+              "accept": [
+                "weak"
+              ],
+              "explain": "**Weak** force changes quark flavour.",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "β⁻: which quark change?",
+              "choices": [
+                "up → strange",
+                "down → strange",
+                "up → down",
+                "down → up"
+              ],
+              "correct": 3,
+              "explain": "Neutron → proton.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "β⁺: which quark change?",
+              "choices": [
+                "up → down",
+                "up → anti-up",
+                "down → bottom",
+                "down → up"
+              ],
+              "correct": 0,
+              "explain": "Proton → neutron.",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "blank",
+              "prompt": "A particle that can’t be broken into smaller ones is a ___ particle.",
+              "accept": [
+                "fundamental",
+                "elementary"
+              ],
+              "explain": "Leptons and quarks are fundamental.",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "α energy is ___, β energy is ___.",
+              "choices": [
+                "discrete, discrete",
+                "continuous, continuous",
+                "discrete, continuous",
+                "continuous, discrete"
+              ],
+              "correct": 2,
+              "explain": "2 share → fixed. 3 share → range.",
+              "image": "images/ch12-particles/d-spec-q.png",
+              "alt": "Graph X is a single line at one energy. Graph Y is a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "free",
+              "prompt": "Big rep: draw the particle family tree from memory.",
+              "solution": "**Fundamental** → leptons (electron, positron, neutrino) and quarks\n\n**Hadrons** → baryons (3 quarks: proton, neutron) and mesons (quark + antiquark: pion, kaon)",
+              "image": "images/ch12-particles/d-tree-q.png",
+              "alt": "Family tree with names hidden. 1 splits into 3 (electron, positron, neutrino) and 4 (up, down, strange). 2 splits into 5 (3 quarks) and 6 (quark plus antiquark)",
+              "skill": "Hadrons and leptons"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-exam-traps",
+          "title": "Exam traps",
+          "symbol": "exclamationmark.triangle",
+          "steps": [
+            {
+              "type": "truefalse",
+              "prompt": "The **nucleus** is mostly empty space.",
+              "isTrue": false,
+              "explain": "The **atom** is. This is the easiest mark to lose.",
+              "image": "images/ch12-particles/d-atoms-a.png",
+              "alt": "Path A: alpha particles go straight past the nuclei",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "A baryon and a hadron are the same thing.",
+              "isTrue": false,
+              "explain": "Baryons are **one type** of hadron. Mesons are hadrons too.",
+              "image": "images/ch12-particles/d-bm-q.png",
+              "alt": "X is made of up, down, down. Y is made of down and anti-strange",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "truefalse",
+              "prompt": "β⁻ particles come from the electron shells.",
+              "isTrue": false,
+              "explain": "They’re made **in the nucleus** when a neutron turns into a proton.",
+              "image": "images/ch12-particles/d-flip-mq.png",
+              "alt": "A neutron changes: one down quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "Two nuclei have the same top number but different bottom numbers. Are they isotopes?",
+              "choices": [
+                "No, the neutron numbers match",
+                "No, the proton numbers differ",
+                "Yes, the nucleon numbers match",
+                "Yes, both are heavy"
+              ],
+              "correct": 1,
+              "explain": "Isotopes need the **same Z**. Q and R don’t match.",
+              "image": "images/ch12-particles/d-iso-abc.png",
+              "alt": "P is 35 over 17, Q is 37 over 17, R is 37 over 18",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why does β⁻ decay make Z go **up**, even though a particle leaves?",
+              "choices": [
+                "An α-particle left",
+                "An electron joined the nucleus",
+                "A proton left the nucleus",
+                "A neutron became a proton"
+              ],
+              "correct": 3,
+              "explain": "One more proton → Z up 1.",
+              "image": "images/ch12-particles/d-eq-bmq.png",
+              "alt": "Carbon 14 over 6 becomes nitrogen 14 over 7 plus beta minus plus a hidden particle",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which answer earns the mark for “what stops γ”?",
+              "choices": [
+                "Lead stops it completely",
+                "Paper stops it",
+                "Lead reduces it",
+                "Air stops it"
+              ],
+              "correct": 2,
+              "explain": "γ is only **reduced**.",
+              "image": "images/ch12-particles/d-pen-m.png",
+              "alt": "Alpha stops at material 1, beta stops at material 2, gamma is weakened by material 3",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which statement about leptons is right?",
+              "choices": [
+                "They don’t feel the strong force",
+                "They are made of quarks",
+                "They don’t feel any force",
+                "They are all negative"
+              ],
+              "correct": 0,
+              "explain": "Leptons do feel the **weak** force (β decay). It’s the **strong** force they ignore.",
+              "image": "images/ch12-particles/d-p-eminus.png",
+              "alt": "A small particle with a − charge",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "A meson is made of…",
+              "choices": [
+                "two antiquarks",
+                "three antiquarks",
+                "any two quarks",
+                "a quark and an antiquark"
+              ],
+              "correct": 3,
+              "explain": "“Two quarks” loses the mark. Say **quark + antiquark**.",
+              "image": "images/ch12-particles/d-sbaru.png",
+              "alt": "A particle made of up and anti-strange",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is this particle?",
+              "choices": [
+                "Proton",
+                "Antiproton",
+                "Pion",
+                "Antineutron"
+              ],
+              "correct": 1,
+              "explain": "−⅔ − ⅔ + ⅓ = **−1**. Anti-uud = antiproton.",
+              "image": "images/ch12-particles/d-pbar.png",
+              "alt": "A particle made of anti-up, anti-up, anti-down",
+              "skill": "Baryons and mesons",
+              "hint": "Add the charges."
+            },
+            {
+              "type": "number",
+              "prompt": "U-238 gives off one α, then two β⁻. What is its final bottom number?",
+              "value": 92,
+              "tolerance": 0.01,
+              "explain": "α: 92 − 2 = 90\nβ⁻ twice: 90 + 1 + 1 = **92**\nIt’s uranium again!",
+              "image": "images/ch12-particles/d-eq-chain.png",
+              "alt": "Uranium 238 over 92 decays by one alpha then two beta minus; the result is hidden",
+              "skill": "Beta decay",
+              "hint": "Do one decay at a time."
+            },
+            {
+              "type": "number",
+              "prompt": "What is its final top number?",
+              "value": 234,
+              "tolerance": 0.01,
+              "explain": "Only α changes the top: 238 − 4 = **234**.",
+              "image": "images/ch12-particles/d-eq-chain.png",
+              "alt": "Uranium 238 over 92 decays by one alpha then two beta minus; the result is hidden",
+              "skill": "Beta decay",
+              "hint": "Which of the decays changes the top number?"
+            },
+            {
+              "type": "multi",
+              "prompt": "Which of these are true for this decay?",
+              "choices": [
+                "A proton becomes a neutron",
+                "An antineutrino is released",
+                "The weak force causes it",
+                "The nucleon number stays the same"
+              ],
+              "answers": [
+                0,
+                2,
+                3
+              ],
+              "explain": "β⁺ releases a normal **neutrino**, not an antineutrino.",
+              "image": "images/ch12-particles/d-eq-pnq.png",
+              "alt": "A proton becomes a neutron plus beta plus plus a neutrino",
+              "skill": "Quarks in beta decay"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-calculations",
+          "title": "Particle calculations",
+          "symbol": "function",
+          "steps": [
+            {
+              "type": "read",
+              "title": "Two numbers do it all",
+              "text": "**Mass** = nucleons × **1.66 × 10⁻²⁷ kg**\n**Charge** = protons × **1.60 × 10⁻¹⁹ C**\n\nBoth are on your data sheet.",
+              "image": "images/ch12-particles/d-c-u.png",
+              "alt": "1 u = 1.66 × 10⁻²⁷ kg and e = 1.60 × 10⁻¹⁹ C"
+            },
+            {
+              "type": "number",
+              "prompt": "The mass of an α-particle is ? × 10⁻²⁷ kg.",
+              "value": 6.64,
+              "tolerance": 0.07,
+              "unit": "× 10⁻²⁷ kg",
+              "explain": "4 × 1.66 = **6.64**",
+              "image": "images/ch12-particles/d-p-alpha.png",
+              "alt": "A cluster of two + particles and two neutral particles",
+              "hint": "An α-particle has a mass of 4 u.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "number",
+              "prompt": "The charge of an α-particle is ? × 10⁻¹⁹ C.",
+              "value": 3.2,
+              "tolerance": 0.03,
+              "unit": "× 10⁻¹⁹ C",
+              "explain": "2 × 1.60 = **3.20**",
+              "image": "images/ch12-particles/d-p-alpha.png",
+              "alt": "A cluster of two + particles and two neutral particles",
+              "hint": "Count the protons.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 1D: calculate mass ÷ charge for an α-particle. [3]",
+              "solution": "**Mass** = 4 × 1.66 × 10⁻²⁷ = 6.64 × 10⁻²⁷ kg\n\n**Charge** = 2 × 1.60 × 10⁻¹⁹ = 3.20 × 10⁻¹⁹ C\n\n**Ratio** = 6.64 × 10⁻²⁷ ÷ 3.20 × 10⁻¹⁹ = **2.08 × 10⁻⁸ kg C⁻¹**",
+              "image": "images/ch12-particles/d-c-mass4.png",
+              "alt": "Alpha: mass 4 × 1.66 × 10⁻²⁷ kg, charge 2 × 1.60 × 10⁻¹⁹ C",
+              "hint": "Find the mass, then the charge, then divide.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 2B: determine p. [3]",
+              "solution": "charge ÷ mass = p × e ÷ (14 × u)\n\np = 4.1 × 10⁷ × 14 × 1.66 × 10⁻²⁷ ÷ 1.60 × 10⁻¹⁹\n\np = 5.96 ≈ **6**\n\nIt must be a whole number of protons. (It’s carbon-14.)",
+              "image": "images/ch12-particles/d-c-x14.png",
+              "alt": "Nucleus X: 14 nucleons, p protons, charge ÷ mass = 4.1 × 10⁷ C/kg",
+              "hint": "Write charge as p × e and mass as 14 × u.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "read",
+              "title": "α hits gold",
+              "text": "**Momentum = m × v**\n\nTotal before = total after.\nThe α bounces **back**, so its velocity after is **negative**.",
+              "image": "images/ch12-particles/d-coll.png",
+              "alt": "Before: 4 u alpha at 5.60 × 10⁶ m/s heads to a 197 u gold nucleus at rest. After: alpha goes back at 5.38 × 10⁶ m/s and gold moves forward"
+            },
+            {
+              "type": "free",
+              "prompt": "Packet question 6B: show the α’s momentum before is 3.72 × 10⁻²⁰ kg m s⁻¹.",
+              "solution": "m = 4 × 1.66 × 10⁻²⁷ = 6.64 × 10⁻²⁷ kg\n\np = mv = 6.64 × 10⁻²⁷ × 5.60 × 10⁶\n\n= **3.72 × 10⁻²⁰ kg m s⁻¹** ✓",
+              "image": "images/ch12-particles/d-coll.png",
+              "alt": "Before: 4 u alpha at 5.60 × 10⁶ m/s heads to a 197 u gold nucleus at rest. After: alpha goes back at 5.38 × 10⁶ m/s and gold moves forward",
+              "hint": "Find the mass in kg first.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question 6C: find the speed of the gold nucleus after. Answer in × 10⁵ m/s.",
+              "value": 2.2,
+              "tolerance": 0.05,
+              "unit": "× 10⁵ m/s",
+              "explain": "The u cancels, so use 4 and 197:\n4 × 5.60 = −4 × 5.38 + 197v\n197v = 4 × 10.98 = 43.92\nv = 0.223 × 10⁶ = **2.2 × 10⁵ m/s**",
+              "image": "images/ch12-particles/d-coll.png",
+              "alt": "Before: 4 u alpha at 5.60 × 10⁶ m/s heads to a 197 u gold nucleus at rest. After: alpha goes back at 5.38 × 10⁶ m/s and gold moves forward",
+              "hint": "The α’s velocity after is negative.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "number",
+              "prompt": "How big is the α’s change in velocity? Answer in × 10⁶ m/s.",
+              "value": 10.98,
+              "tolerance": 0.05,
+              "unit": "× 10⁶ m/s",
+              "explain": "It turns around, so **add**: 5.60 + 5.38 = **10.98**",
+              "image": "images/ch12-particles/d-c-unc.png",
+              "alt": "Alpha bounces straight back: 5.60 × 10⁶ before, 5.38 × 10⁶ after, each ± 5 × 10⁴ m/s",
+              "hint": "It reversed direction. Add or subtract?",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question 6D: find the percentage uncertainty in the change in velocity.",
+              "value": 0.9,
+              "tolerance": 0.05,
+              "unit": "%",
+              "explain": "Uncertainties **add**: 5 × 10⁴ + 5 × 10⁴ = 1 × 10⁵\n1 × 10⁵ ÷ 10.98 × 10⁶ × 100 = **0.9%**",
+              "image": "images/ch12-particles/d-c-unc.png",
+              "alt": "Alpha bounces straight back: 5.60 × 10⁶ before, 5.38 × 10⁶ after, each ± 5 × 10⁴ m/s",
+              "hint": "Add the two absolute uncertainties first.",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "number",
+              "prompt": "Packet question 6E: how many up quarks are in this nucleus?",
+              "value": 3,
+              "tolerance": 0.01,
+              "explain": "1 proton (uud) → 2 ups\n1 neutron (udd) → 1 up\nTotal = **3**",
+              "image": "images/ch12-particles/d-nuc-h2.png",
+              "alt": "Hydrogen, top number 2, bottom number 1",
+              "hint": "How many protons and neutrons does it have?",
+              "skill": "Particle calculations"
+            },
+            {
+              "type": "number",
+              "prompt": "How many down quarks are in an α-particle?",
+              "value": 6,
+              "tolerance": 0.01,
+              "explain": "2 protons × 1 + 2 neutrons × 2 = **6**",
+              "image": "images/ch12-particles/d-p-alpha.png",
+              "alt": "A cluster of two + particles and two neutral particles",
+              "hint": "uud and udd.",
+              "skill": "Particle calculations"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-packet-paper2",
+          "title": "Packet practice: Paper 2 style",
+          "symbol": "doc.text",
+          "steps": [
+            {
+              "type": "free",
+              "prompt": "1A) Describe the structure of an α-particle. [2]",
+              "solution": "**2 protons** [1]\n**2 neutrons** [1]\n\n(The same as a helium nucleus.)",
+              "image": "images/ch12-particles/d-c-alpha.png",
+              "alt": "Clues: most ionising, stopped by paper, charge +2e",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "free",
+              "prompt": "1C) State and explain the readings on D as it moves along WXY. [3]",
+              "solution": "**Highest count at X** (straight ahead): most α-particles go straight through because the atom is mostly **empty space**. [1]\n\n**Count drops as D moves away from X**: only some are deflected, by the **positive** nucleus. [1]\n\n**Very low near W and Y**: very few come back, because the nucleus is **tiny** and has **most of the mass**. [1]",
+              "image": "images/ch12-particles/d-wxy.png",
+              "alt": "Alpha source and foil in a vacuum. Detector D moves around the path from W (behind the foil, source side) through X (straight ahead) to Y (source side)",
+              "skill": "Rutherford’s experiment",
+              "hint": "Use A, B, C: straight, bends, comes back."
+            },
+            {
+              "type": "free",
+              "prompt": "2C) X has 6 protons. Complete the β⁻ decay equation. [3]",
+              "solution": "**X:** 14 over **6**\n\n**Z:** **14** over **7**\n\n**β⁻:** **0** over **−1**\n\n**antineutrino (ν̄):** **0** over **0**\n\nCheck bottom: 6 = 7 − 1 + 0 ✓",
+              "image": "images/ch12-particles/d-eq-14x.png",
+              "alt": "X with 14 over a blank becomes Z plus two particles, all blank",
+              "skill": "Beta decay",
+              "hint": "β⁻: top same, bottom up 1. Don’t forget the last particle."
+            },
+            {
+              "type": "free",
+              "prompt": "3) Compare α, β and γ radiation. [5]",
+              "solution": "Pick 5 clear comparisons:\n\n**What:** α = 2p + 2n, β = electron or positron, γ = EM wave\n**Charge:** α +2e, β ±1e, γ 0\n**Mass:** α 4 u, β ≈ 0, γ 0\n**Ionising:** α high, β medium, γ low\n**Stopped by:** α paper, β few mm aluminium, γ only reduced by lead\n**In a field:** α bends a little, β bends a lot, γ goes straight",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Meet α, β and γ",
+              "hint": "Go through the columns of your tables."
+            },
+            {
+              "type": "free",
+              "prompt": "4A) Nitrogen-12 (Z = 7) decays to carbon-12 (Z = 6). Write the full equation. [3]",
+              "solution": "Z goes **down 1**, so it’s **β⁺**.\n\n¹²₇N → ¹²₆C + ⁰₊₁β + ⁰₀ν\n\nCheck bottom: 7 = 6 + 1 + 0 ✓\n\nThe **neutrino** is the mark people forget.",
+              "image": "images/ch12-particles/d-eq-n12.png",
+              "alt": "Nitrogen 12 over 7 decays, products hidden",
+              "skill": "Beta decay",
+              "hint": "Does Z go up or down?"
+            },
+            {
+              "type": "free",
+              "prompt": "5C) Use quarks to show the neutron is neutral. [3]",
+              "solution": "Neutron = **u d d** [1]\n\nu = +⅔ e, d = −⅓ e [1]\n\n+⅔ − ⅓ − ⅓ = **0** [1]",
+              "image": "images/ch12-particles/d-neutron-q.png",
+              "alt": "Neutron with its three quarks hidden",
+              "skill": "Baryons and mesons"
+            },
+            {
+              "type": "free",
+              "prompt": "6A) State the observation that shows the atom is mostly empty space.",
+              "solution": "**Most α-particles pass straight through** the foil with no deflection.",
+              "image": "images/ch12-particles/d-ruth-q.png",
+              "alt": "The same setup with labels hidden: 1 is the box firing the beam, 2 is the thin sheet, 3 is the ring around it. X goes straight on, Y bends, Z comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "free",
+              "prompt": "6F) Describe the general quark composition of a meson.",
+              "solution": "**One quark and one antiquark.**",
+              "image": "images/ch12-particles/d-sbaru.png",
+              "alt": "A particle made of up and anti-strange",
+              "skill": "Baryons and mesons"
+            }
+          ]
+        },
+        {
+          "id": "ch12-particles-quiz",
+          "title": "Chapter 12 quiz",
+          "symbol": "flag.checkered",
+          "kind": "quiz",
+          "steps": [
+            {
+              "type": "choice",
+              "prompt": "Which path is taken by the most α-particles?",
+              "choices": [
+                "X",
+                "Y",
+                "Z"
+              ],
+              "correct": 0,
+              "explain": "X goes straight on. **Most** do this.",
+              "image": "images/ch12-particles/d-ruth-q.png",
+              "alt": "The same setup with labels hidden: 1 is the box firing the beam, 2 is the thin sheet, 3 is the ring around it. X goes straight on, Y bends, Z comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why do a few α-particles come back?",
+              "choices": [
+                "They hit electrons",
+                "They meet a tiny, heavy, positive nucleus",
+                "They are attracted to the source",
+                "They run out of energy in the foil"
+              ],
+              "correct": 1,
+              "explain": "Tiny (rare), positive (repels), heavy (turns α around).",
+              "image": "images/ch12-particles/d-atoms-c.png",
+              "alt": "Path C: an alpha particle heads at a nucleus and comes back",
+              "skill": "Rutherford’s experiment"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the overall charge of this atom?",
+              "choices": [
+                "−1e",
+                "0",
+                "+1e",
+                "−4e"
+              ],
+              "correct": 0,
+              "explain": "+3 − 4 = **−1**",
+              "image": "images/ch12-particles/d-ion-neg.png",
+              "alt": "Atom with 3 protons and 4 electrons",
+              "skill": "Inside the atom"
+            },
+            {
+              "type": "number",
+              "prompt": "How many neutrons does Q have?",
+              "value": 20,
+              "tolerance": 0.01,
+              "explain": "37 − 17 = **20**",
+              "image": "images/ch12-particles/d-iso-abc.png",
+              "alt": "P is 35 over 17, Q is 37 over 17, R is 37 over 18",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "blank",
+              "prompt": "P and Q are ___ of the same element.",
+              "accept": [
+                "isotopes",
+                "isotope"
+              ],
+              "explain": "Same protons, different neutrons.",
+              "image": "images/ch12-particles/d-iso-abc.png",
+              "alt": "P is 35 over 17, Q is 37 over 17, R is 37 over 18",
+              "skill": "Nuclide notation"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which picture shows radiation that travels at exactly c?",
+              "choices": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "correct": 3,
+              "explain": "γ is an electromagnetic wave.",
+              "image": "images/ch12-particles/d-radpics-q.png",
+              "alt": "Four pictures: 1 is a cluster of four particles, 2 is a small − particle, 3 is a small + particle, 4 is a wave",
+              "skill": "Meet α, β and γ"
+            },
+            {
+              "type": "choice",
+              "prompt": "Which list is in order of range in air, shortest first?",
+              "choices": [
+                "γ, β, α",
+                "α, γ, β",
+                "α, β, γ",
+                "β, α, γ"
+              ],
+              "correct": 2,
+              "explain": "α few cm, β few 10s of cm, γ infinite.",
+              "image": "images/ch12-particles/d-pen-tq.png",
+              "alt": "Table of range, stopping material and ionising power for alpha, beta and gamma with the answers hidden",
+              "skill": "Range and stopping"
+            },
+            {
+              "type": "choice",
+              "prompt": "P bends less than Q. Why?",
+              "choices": [
+                "P is negative",
+                "P has no charge",
+                "P is faster",
+                "P is much heavier"
+              ],
+              "correct": 3,
+              "explain": "P is α. Big mass, small acceleration.",
+              "image": "images/ch12-particles/d-field-q.png",
+              "alt": "Between plates with − on top: P curves gently up, Q curves sharply down, R goes straight",
+              "skill": "Bending in a field"
+            },
+            {
+              "type": "number",
+              "prompt": "Find the missing bottom number.",
+              "value": 92,
+              "tolerance": 0.01,
+              "explain": "94 − 2 = **92**",
+              "image": "images/ch12-particles/d-eq-pu.png",
+              "alt": "Plutonium 239 over 94 becomes U 235 over a hidden number, plus alpha",
+              "skill": "Alpha decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the hidden particle?",
+              "choices": [
+                "β⁻",
+                "β⁺",
+                "γ",
+                "α"
+              ],
+              "correct": 0,
+              "explain": "83 = 84 − **1**, so its charge is −1: **β⁻**.",
+              "image": "images/ch12-particles/d-eq-bi.png",
+              "alt": "Bismuth 212 over 83 becomes polonium 212 over 84 plus a hidden particle plus an antineutrino",
+              "skill": "Beta decay",
+              "hint": "Balance the bottom numbers."
+            },
+            {
+              "type": "blank",
+              "prompt": "The missing particle in this β⁻ decay is an ___.",
+              "accept": [
+                "antineutrino",
+                "an antineutrino",
+                "electron antineutrino",
+                "anti-neutrino",
+                "anti neutrino",
+                "electron anti-neutrino"
+              ],
+              "explain": "β⁻ + **anti**neutrino.",
+              "image": "images/ch12-particles/d-eq-sr.png",
+              "alt": "Strontium 90 over 38 becomes Y 90 over a hidden number, plus beta minus plus a hidden particle",
+              "skill": "Beta decay"
+            },
+            {
+              "type": "choice",
+              "prompt": "Why do β-particles have a range of energies?",
+              "choices": [
+                "They have a negative charge",
+                "They move close to c",
+                "Energy is shared between 3 particles",
+                "They lose energy in the air"
+              ],
+              "correct": 2,
+              "explain": "Daughter, β and (anti)neutrino share it.",
+              "image": "images/ch12-particles/d-spec-b.png",
+              "alt": "Graph of number against kinetic energy: a wide hump",
+              "skill": "Energy of α and β"
+            },
+            {
+              "type": "multi",
+              "prompt": "Which of these are hadrons?",
+              "choices": [
+                "Proton",
+                "Electron",
+                "Pion",
+                "Neutrino",
+                "Neutron"
+              ],
+              "answers": [
+                0,
+                2,
+                4
+              ],
+              "explain": "Proton and neutron are baryons, pion is a meson. All are made of quarks.",
+              "image": "images/ch12-particles/d-mirror-q.png",
+              "alt": "Electron and proton with their antimatter partners hidden",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "How do an electron and a positron compare?",
+              "choices": [
+                "Same mass, same charge",
+                "Same mass, opposite charge",
+                "Opposite mass, same charge",
+                "Different mass, opposite charge"
+              ],
+              "correct": 1,
+              "explain": "That’s antimatter: **same mass, opposite charge**.",
+              "image": "images/ch12-particles/d-mirror-q.png",
+              "alt": "Electron and proton with their antimatter partners hidden",
+              "skill": "Hadrons and leptons"
+            },
+            {
+              "type": "choice",
+              "prompt": "What is the charge of an anti-up quark?",
+              "choices": [
+                "+⅔ e",
+                "−⅓ e",
+                "+⅓ e",
+                "−⅔ e"
+              ],
+              "correct": 3,
+              "explain": "Up is +⅔. Flip it.",
+              "image": "images/ch12-particles/d-antiq-q.png",
+              "alt": "Six antiquarks in two rows with charges hidden",
+              "skill": "Quark charges"
+            },
+            {
+              "type": "number",
+              "prompt": "What is the total charge of this particle, in e?",
+              "value": 0,
+              "tolerance": 0.01,
+              "unit": "e",
+              "explain": "+⅔ − ⅓ − ⅓ = **0**",
+              "image": "images/ch12-particles/d-uss.png",
+              "alt": "A particle made of up, strange, strange",
+              "skill": "Baryons and mesons",
+              "hint": "Strange has the same charge as down."
+            },
+            {
+              "type": "choice",
+              "prompt": "This particle is a…",
+              "choices": [
+                "meson with charge +1e",
+                "baryon with charge −1e",
+                "meson with charge −1e",
+                "baryon with charge 0"
+              ],
+              "correct": 2,
+              "explain": "Quark + antiquark = meson. −⅔ − ⅓ = **−1**",
+              "image": "images/ch12-particles/d-ubard.png",
+              "alt": "A particle made of anti-up and down",
+              "skill": "Baryons and mesons",
+              "hint": "Count the quarks, then add the charges."
+            },
+            {
+              "type": "choice",
+              "prompt": "Which force causes this change?",
+              "choices": [
+                "Weak nuclear",
+                "Gravitational",
+                "Magnetic",
+                "Strong nuclear"
+              ],
+              "correct": 0,
+              "explain": "The **weak** force changes quark flavour.",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay"
+            },
+            {
+              "type": "number",
+              "prompt": "How many up quarks are in this helium nucleus?",
+              "value": 6,
+              "tolerance": 0.01,
+              "explain": "2 protons × 2 ups + 2 neutrons × 1 up = **6**",
+              "image": "images/ch12-particles/d-nuc-he.png",
+              "alt": "Helium, top number 4, bottom number 2",
+              "skill": "Particle calculations",
+              "hint": "uud and udd."
+            },
+            {
+              "type": "free",
+              "prompt": "Use quarks to explain β⁺ decay, and show that charge is conserved. [4]",
+              "solution": "An **up quark changes to a down quark**, so a **proton becomes a neutron**. [1]\n\nThe **weak** force causes it. A **positron and a neutrino** are emitted. [1]\n\nQuark charge change: −⅓ − (+⅔) = **−1e** [1]\n\nThe positron carries **+1e**, so the total change is **0** ✓ [1]",
+              "image": "images/ch12-particles/d-flip-pq.png",
+              "alt": "A proton changes: one up quark becomes a hidden quark, and two hidden particles leave",
+              "skill": "Quarks in beta decay",
+              "hint": "Up or down? Then add the charges."
             }
           ]
         }
