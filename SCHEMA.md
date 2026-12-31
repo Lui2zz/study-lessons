@@ -4,11 +4,12 @@ This repo holds the study courses for the Mindful Scroll app, one file per cours
 
 | Course | File | Opened from | Lesson/unit ids |
 |---|---|---|---|
-| Physics | `physics.json` | Activities → Math → Physics | anything unique (existing ones have no prefix) |
-| Calculus | `calc.json` | Activities → Math → Calculus | **must start with `calc-`**, e.g. `calc-u6-riemann-sums` |
+| Physics | `physics.json` | Study → Physics | anything unique (existing ones have no prefix) |
+| Calculus | `calc.json` | Study → Calc | **must start with `calc-`**, e.g. `calc-u6-riemann-sums` |
+| AI | `ai.json` | Tech tab | **must start with `ai-`**, e.g. `ai-neuron-weights` |
 
 The app downloads a course file (and every image it uses) each time that course is
-opened, so anything pushed here shows up on the phone without reinstalling. Both files
+opened, so anything pushed here shows up on the phone without reinstalling. All files
 use the same format, described below.
 
 Give this file to whoever (or whatever agent) writes lessons. It is the whole contract.
@@ -91,15 +92,16 @@ When given a new packet or chapter (photos or PDF):
 
 | Field | Required | Notes |
 |---|---|---|
-| `id` (top level) | yes | `physics` or `calc`. Never change it. |
-| `units[].id`, `lessons[].id` | yes | Lowercase words joined by `-`, unique across **all** course files. In `calc.json` they must start with `calc-`. Never change after publishing. |
+| `id` (top level) | yes | `physics`, `calc` or `ai`. Never change it. |
+| `units[].id`, `lessons[].id` | yes | Lowercase words joined by `-`, unique across **all** course files. In `calc.json` they must start with `calc-`, in `ai.json` with `ai-`. Never change after publishing. |
 | `units[].number` | no | The number shown as "Unit N". Use the class's unit number (Calculus started at Unit 5). Defaults to the unit's position in the file. |
 | `units[].resources` | no | Extra practice links shown under the unit, e.g. the matching Khan Academy unit. See "Resources". |
 | `resources` (top level) | no | Links for the whole course, shown at the bottom. If missing, the app shows Khan Academy's course page. |
 | `units[].color` | no | `blue`, `green`, `orange`, `purple`, `teal` or `pink`. Default `blue`. Vary it between units. |
-| `lessons[].kind` | no | `lesson` (default), `quiz` or `diagnostic`. In a lesson, missed questions repeat at the end. A quiz doesn't repeat them; it ends with a score and a review of the misses. A diagnostic works like a quiz but is always open (not on the unlock path) and ends with a score per skill plus which lesson to study. |
+| `lessons[].kind` | no | `lesson` (default), `quiz`, `diagnostic` or `project` (see "Projects"). In a lesson, missed questions repeat at the end. A quiz doesn't repeat them; it ends with a score and a review of the misses. A diagnostic works like a quiz but is always open (not on the unlock path) and ends with a score per skill plus which lesson to study. |
 | `lessons[].symbol` | no | An [SF Symbol](https://developer.apple.com/sf-symbols/) name, e.g. `atom`, `bolt`, `scalemass`, `waveform`, `function`, `chart.xyaxis.line`, `chart.bar`, `sum`, `lightbulb`, `arrow.right`. Wrong names show nothing, so stick to common ones. Quizzes default to a checkered flag. |
-| `lessons[].xp` | no | Default 10 (quiz 20). Replays earn half. |
+| `lessons[].pass` | no | Quizzes only. Percent needed to pass, e.g. `70`. Below it the quiz isn't marked done, so the path stays locked until a retake passes. |
+| `lessons[].xp` | no | Default 10 (quiz 20, project 50). Replays earn half. |
 
 ## Fundamentals (spaced repetition)
 
@@ -118,7 +120,7 @@ day; each correct answer pushes it further out (1, 2, 4, 8, 16, 32 days). A card
 **locked in** once it has been remembered over about two weeks.
 
 - Same step types as questions (`choice`, `multi`, `truefalse`, `number`, `blank`).
-  **Not `read`.** Avoid `free`, which is slow to rep.
+  **Not `read`, `video` or `task`.** Avoid `free`, which is slow to rep.
 - **Every card needs a unique, permanent `id`** (`calc-f-…` in Calculus, e.g.
   `phys-f-…` in Physics). Its schedule is saved by id, so never rename or reuse one.
 - One fact per card, answerable in a few seconds. Give each a `skill` and an `explain`.
@@ -186,13 +188,68 @@ can also have one picture per option, shown in a 2-column grid. This is good for
 "choiceImages": ["images/calc-u5/graph-a.png", "images/calc-u5/graph-b.png", "images/calc-u5/graph-c.png", "images/calc-u5/graph-d.png"]
 ```
 
+## Videos, code and read-aloud
+
+These fields work on **any** step, questions included:
+
+| Field | What it does |
+|---|---|
+| `video` | A YouTube link, or an `https://` link ending in `.mp4`, `.m4v`, `.mov` or `.m3u8`. Plays inside the app and needs internet. |
+| `videoTitle`, `videoStart` | The video's name, and the second to start from. |
+| `code` | Shown in a code block with Copy and Share buttons. Use `\n` for new lines and spaces for indents. Keep lines under ~50 characters. |
+| `link` | `{ "title": "Open Google Colab", "url": "https://…" }`, shown as a button. |
+| `say` | What the read-aloud button should say **instead of** the text on screen. |
+
+- **Only use a video you've checked:** open the link, make sure it's the right one and that
+  its owner allows playing it on other sites. Prefer short, clear ones, and never make a
+  question depend on a video, since it can disappear or be blocked offline.
+- **Read-aloud** already works on every step without doing anything. It reads the title, text,
+  question and choices, says symbols like × and √ in words, and skips code. Add `say` only
+  when the text would sound wrong out loud, like a long formula. In a question, `say` must
+  not give away the answer.
+
+## Projects (hands-on builds)
+
+A lesson with `"kind": "project"` is a checklist, not a quiz. Ticks are saved, so it can take
+several days. It's done when every task is ticked.
+
+```json
+{ "id": "ai-neuron-build", "title": "Build: a neuron that learns", "kind": "project",
+  "goal": "Write a neuron in Python and watch it teach itself.",
+  "needs": ["A computer", "A Google account (free)"], "minutes": 40,
+  "steps": [
+    { "type": "read", "title": "What you'll use", "text": "Google Colab runs Python in the browser." },
+    { "type": "task", "id": "hello", "title": "Run your first line", "text": "Paste this and press play.",
+      "code": "print(\"Hello\")", "check": "Hello appears under the cell.",
+      "link": { "title": "Open Google Colab", "url": "https://colab.research.google.com" } }
+  ] }
+```
+
+- Only `read`, `video` and `task` steps show in a project.
+- Every `task` needs an `id` that is unique in its project. **Never change it**: the tick is saved by it.
+- `check` says what they should see if it worked. Give every task one.
+- **Run all code yourself, in order, before publishing it.** Broken code stops a beginner completely.
+- Only use free tools, and don't ask for passwords, payments or photos of people.
+
+## The AI course (`ai.json`)
+
+Each **unit** is one short course in the Tech tab. The learner starts with **zero knowledge**
+of AI and of coding.
+
+- Order inside a unit: 5 to 8 lessons, then an **exam** (`quiz` with `"pass": 70`, about 10
+  questions), then a **project** that uses what the unit taught. No diagnostic is needed.
+- One idea per lesson. Explain every new word the first time, in **bold**, with an everyday
+  example. Only use words that were taught earlier.
+- Two or three short sentences per `read` step, then a question about it.
+- Add new units at the end, ids like `ai-robots` and `ai-robots-sensors`, cards like `ai-f-…`.
+
 ## Step types
 
 ### `read`: teach an idea
 ```json
 { "type": "read", "title": "Impulse", "text": "Impulse is force × time…", "image": "images/ch4/impulse.png", "alt": "…" }
 ```
-Needs `text` or `image`.
+Needs `text`, `image`, `video` or `code`.
 
 ### `choice`: one correct option
 ```json
@@ -249,13 +306,24 @@ The learner works it on paper, taps **Show solution**, then taps **I got it** or
 Every question except `free` should have `explain`. It's shown after every answer,
 right or wrong.
 
+### `video`: watch something
+```json
+{ "type": "video", "title": "Watch: gradient descent", "videoTitle": "Gradient descent, how neural networks learn",
+  "video": "https://www.youtube.com/watch?v=IHZwWFHWa-w", "videoStart": 30,
+  "text": "Look for the moment the ball stops rolling." }
+```
+Plays inside the lesson. `text` should say what to look for. See "Videos, code and read-aloud".
+
+### `task`: one thing to do (projects only)
+See "Projects".
+
 Unknown `type`s and steps missing a required field are skipped by the app (the
 validator reports them as errors), so a typo costs one step, not the lesson.
 
 ## Publishing
 
 The phone already has this repo's link (Settings → Lessons, the Physics link).
-`calc.json` is found automatically in the same folder as `physics.json`. Every push
+`calc.json` and `ai.json` are found automatically in the same folder as `physics.json`. Every push
 shows up the next time that course is opened, or when you pull down on the course
 screen. GitHub can take up to ~5 minutes to serve a new version. Images are downloaded
 and saved at the same time, so lessons with pictures work offline afterwards.

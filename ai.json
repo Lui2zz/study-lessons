@@ -1,0 +1,4194 @@
+{
+ "format": 1,
+ "id": "ai",
+ "title": "AI",
+ "updated": "2026-12-31",
+ "resources": [
+  {
+   "title": "3Blue1Brown · Neural networks",
+   "subtitle": "The videos used in this course, and more",
+   "url": "https://www.3blue1brown.com/topics/neural-networks"
+  },
+  {
+   "title": "TensorFlow Playground",
+   "subtitle": "Watch a small network learn in your browser",
+   "url": "https://playground.tensorflow.org"
+  },
+  {
+   "title": "Kaggle Learn",
+   "subtitle": "Free short coding courses for after this one",
+   "url": "https://www.kaggle.com/learn"
+  }
+ ],
+ "fundamentals": [
+  {
+   "id": "ai-f-input",
+   "type": "blank",
+   "prompt": "What goes into an AI is the ___.",
+   "accept": [
+    "input"
+   ],
+   "explain": "Input in, output out.",
+   "skill": "What AI really is"
+  },
+  {
+   "id": "ai-f-ml",
+   "type": "choice",
+   "prompt": "Learning patterns from examples instead of hand-written rules is…",
+   "choices": [
+    "Machine learning",
+    "Programming by hand",
+    "Pooling"
+   ],
+   "correct": 0,
+   "explain": "Examples in, pattern out.",
+   "skill": "Rules or learning?"
+  },
+  {
+   "id": "ai-f-label",
+   "type": "blank",
+   "prompt": "The right answer attached to an example is a ___.",
+   "accept": [
+    "label"
+   ],
+   "explain": "Photo plus the word \"dog\".",
+   "skill": "Data and labels"
+  },
+  {
+   "id": "ai-f-test",
+   "type": "choice",
+   "prompt": "Which examples stay hidden until the end?",
+   "choices": [
+    "The labels",
+    "The test set",
+    "The training set"
+   ],
+   "correct": 1,
+   "explain": "It checks the model on new examples.",
+   "skill": "Testing fairly"
+  },
+  {
+   "id": "ai-f-neuron",
+   "type": "choice",
+   "prompt": "What a neuron does, in order:",
+   "choices": [
+    "Add, multiply, decide",
+    "Decide, add, multiply",
+    "Multiply, add, decide"
+   ],
+   "correct": 2,
+   "explain": "Weights first, then the sum, then the output.",
+   "skill": "What is a neuron?"
+  },
+  {
+   "id": "ai-f-weight",
+   "type": "blank",
+   "prompt": "The number that says how much an input matters is a ___.",
+   "accept": [
+    "weight"
+   ],
+   "explain": "Bigger weight, bigger effect.",
+   "skill": "Weights and bias"
+  },
+  {
+   "id": "ai-f-sum",
+   "type": "number",
+   "prompt": "Inputs 1 and 1, weights 2 and 3, bias −4. Total?",
+   "value": 1,
+   "explain": "2 + 3 − 4 = 1.",
+   "skill": "Weights and bias"
+  },
+  {
+   "id": "ai-f-relu",
+   "type": "number",
+   "prompt": "ReLU of −7?",
+   "value": 0,
+   "explain": "ReLU turns negatives into 0.",
+   "skill": "Making the decision"
+  },
+  {
+   "id": "ai-f-error",
+   "type": "choice",
+   "prompt": "Error equals…",
+   "choices": [
+    "Bias plus input",
+    "Right answer minus guess",
+    "Guess times weight"
+   ],
+   "correct": 1,
+   "explain": "It shows which way to nudge.",
+   "skill": "How a neuron learns"
+  },
+  {
+   "id": "ai-f-hidden",
+   "type": "choice",
+   "prompt": "Layers between input and output are called…",
+   "choices": [
+    "Test layers",
+    "Hidden layers",
+    "Label layers"
+   ],
+   "correct": 1,
+   "explain": "You don't see them directly.",
+   "skill": "Layers"
+  },
+  {
+   "id": "ai-f-loss",
+   "type": "truefalse",
+   "prompt": "Lower loss means better guesses.",
+   "isTrue": true,
+   "explain": "Loss measures how wrong the model is.",
+   "skill": "Measuring mistakes"
+  },
+  {
+   "id": "ai-f-descent",
+   "type": "choice",
+   "prompt": "Taking small steps toward a lower loss is…",
+   "choices": [
+    "Gradient descent",
+    "Pooling",
+    "Clustering"
+   ],
+   "correct": 0,
+   "explain": "Walking downhill in fog.",
+   "skill": "Walking downhill"
+  },
+  {
+   "id": "ai-f-backprop",
+   "type": "choice",
+   "prompt": "Working backward to share out the blame for a mistake is…",
+   "choices": [
+    "Inference",
+    "Pretraining",
+    "Backpropagation"
+   ],
+   "correct": 2,
+   "explain": "From the output back to the input.",
+   "skill": "Sharing the blame"
+  },
+  {
+   "id": "ai-f-epoch",
+   "type": "blank",
+   "prompt": "One pass through all the training data is an ___.",
+   "accept": [
+    "epoch"
+   ],
+   "explain": "Training takes many.",
+   "skill": "Sharing the blame"
+  },
+  {
+   "id": "ai-f-overfit",
+   "type": "choice",
+   "prompt": "Great on training data, bad on test data:",
+   "choices": [
+    "Underfitting",
+    "Regression",
+    "Overfitting"
+   ],
+   "correct": 2,
+   "explain": "It memorized.",
+   "skill": "Memorizing vs. learning"
+  },
+  {
+   "id": "ai-f-regress",
+   "type": "choice",
+   "prompt": "Predicting an amount is…",
+   "choices": [
+    "Regression",
+    "Classification",
+    "Clustering"
+   ],
+   "correct": 0,
+   "explain": "Classification picks a group.",
+   "skill": "What are you asking?"
+  },
+  {
+   "id": "ai-f-unsup",
+   "type": "choice",
+   "prompt": "Learning without labels is…",
+   "choices": [
+    "Supervised",
+    "Unsupervised",
+    "Regression"
+   ],
+   "correct": 1,
+   "explain": "It finds structure by itself.",
+   "skill": "Three ways to learn"
+  },
+  {
+   "id": "ai-f-conv",
+   "type": "choice",
+   "prompt": "Sliding a small filter over a picture is a…",
+   "choices": [
+    "Label",
+    "Convolution",
+    "Token"
+   ],
+   "correct": 1,
+   "explain": "It's how CNNs find edges.",
+   "skill": "Sliding filters"
+  },
+  {
+   "id": "ai-f-diff",
+   "type": "choice",
+   "prompt": "A diffusion model makes a picture by…",
+   "choices": [
+    "Copying a photo",
+    "Removing noise step by step",
+    "Sorting pixels"
+   ],
+   "correct": 1,
+   "explain": "It starts from pure noise.",
+   "skill": "Drawing from noise"
+  },
+  {
+   "id": "ai-f-token",
+   "type": "blank",
+   "prompt": "Text is cut into pieces called ___.",
+   "accept": [
+    "tokens",
+    "token"
+   ],
+   "explain": "A token can be a word or part of one.",
+   "skill": "Tokens"
+  },
+  {
+   "id": "ai-f-embed",
+   "type": "choice",
+   "prompt": "A list of numbers that stands for a word's meaning is an…",
+   "choices": [
+    "Error",
+    "Embedding",
+    "Epoch"
+   ],
+   "correct": 1,
+   "explain": "Similar words are close together.",
+   "skill": "Meaning as a map"
+  },
+  {
+   "id": "ai-f-attn",
+   "type": "choice",
+   "prompt": "What lets each word look at the other words that matter?",
+   "choices": [
+    "Pooling",
+    "Attention",
+    "Bias"
+   ],
+   "correct": 1,
+   "explain": "It's the heart of the transformer.",
+   "skill": "Paying attention"
+  },
+  {
+   "id": "ai-f-halluc",
+   "type": "choice",
+   "prompt": "Confident but invented chatbot text is a…",
+   "choices": [
+    "Convolution",
+    "Prompt",
+    "Hallucination"
+   ],
+   "correct": 2,
+   "explain": "Likely isn't the same as true.",
+   "skill": "Why chatbots make things up"
+  },
+  {
+   "id": "ai-f-rag",
+   "type": "choice",
+   "prompt": "Finding notes first, then answering from them, is…",
+   "choices": [
+    "ReLU",
+    "RAG",
+    "KNN"
+   ],
+   "correct": 1,
+   "explain": "Retrieval-augmented generation.",
+   "skill": "Giving it your notes"
+  }
+ ],
+ "units": [
+  {
+   "id": "ai-start",
+   "number": 1,
+   "title": "What is AI?",
+   "subtitle": "The big idea, with no math and no code",
+   "color": "purple",
+   "lessons": [
+    {
+     "id": "ai-start-what",
+     "title": "What AI really is",
+     "symbol": "sparkles",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Welcome",
+       "text": "You don't need to know anything to start. No coding, no hard math.\n\nEvery new word is explained the first time you see it. Go slowly and repeat lessons whenever you like."
+      },
+      {
+       "type": "read",
+       "title": "AI in one sentence",
+       "text": "**Artificial intelligence (AI)** means getting a computer to do something that normally takes human thinking.\n\nRecognizing a face, understanding speech and writing a sentence are all examples."
+      },
+      {
+       "type": "read",
+       "title": "It isn't magic",
+       "text": "An AI is a computer program. It takes something in, does a lot of arithmetic, and gives something out.\n\nWhat goes in is called the **input**. What comes out is called the **output**."
+      },
+      {
+       "type": "choice",
+       "prompt": "You show an app a photo of a plant and it says \"rose\". What is the input?",
+       "choices": [
+        "The word \"rose\"",
+        "The app",
+        "The photo"
+       ],
+       "correct": 2,
+       "explain": "The input is what goes in: the photo. The word \"rose\" comes out, so it's the output."
+      },
+      {
+       "type": "choice",
+       "prompt": "In the same plant app, what is the output?",
+       "choices": [
+        "The photo",
+        "The camera",
+        "The word \"rose\""
+       ],
+       "correct": 2,
+       "explain": "The output is what the AI gives back."
+      },
+      {
+       "type": "read",
+       "title": "Today's AI is narrow",
+       "text": "A chess AI can beat a world champion, but it can't tell you what's in a photo. Most AI is good at the kind of job it was built for.\n\nChatbots handle many jobs, but they still make mistakes a person wouldn't."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "An AI that plays great chess can automatically drive a car too.",
+       "isTrue": false,
+       "explain": "It only learned chess. Driving would need a different AI, or a lot of new learning."
+      },
+      {
+       "type": "blank",
+       "prompt": "What goes into an AI is called the ___.",
+       "accept": [
+        "input",
+        "the input",
+        "inputs"
+       ],
+       "explain": "Input goes in, output comes out."
+      }
+     ]
+    },
+    {
+     "id": "ai-start-rules",
+     "title": "Rules or learning?",
+     "symbol": "arrow.triangle.branch",
+     "steps": [
+      {
+       "type": "read",
+       "title": "The old way: rules",
+       "text": "In normal programming, a person writes every rule.\n\n\"If the password is wrong, show an error.\" The computer follows the rules exactly."
+      },
+      {
+       "type": "read",
+       "title": "Where rules break",
+       "text": "Now try writing rules to spot a cat in a photo. Pointy ears? Foxes have those. Four legs? So do tables.\n\nThere are too many exceptions to write down."
+      },
+      {
+       "type": "read",
+       "title": "The new way: learning",
+       "text": "**Machine learning** flips it around. Instead of writing the rules, you show the computer lots of examples and it works out the pattern itself.\n\nMost of what people call AI today is machine learning.",
+       "image": "images/ai/ai-rules.png",
+       "alt": "Two rows. Normal program: rules plus data give answers. Machine learning: data plus answers give rules."
+      },
+      {
+       "type": "choice",
+       "prompt": "What does a person provide in machine learning?",
+       "choices": [
+        "Examples to learn from",
+        "Every rule, written by hand",
+        "Nothing at all"
+       ],
+       "correct": 0,
+       "explain": "People choose the examples. The computer finds the pattern in them."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which jobs are better solved by learning than by hand-written rules?",
+       "choices": [
+        "Spotting spam that keeps changing",
+        "Checking whether a password matches",
+        "Recognizing handwriting",
+        "Adding up a shopping bill"
+       ],
+       "answers": [
+        0,
+        2
+       ],
+       "explain": "Adding and matching have exact rules. Handwriting and spam have endless variations."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Machine learning is one kind of AI.",
+       "isTrue": true,
+       "explain": "AI is the big idea. Machine learning is the most common way to do it today."
+      },
+      {
+       "type": "video",
+       "title": "Watch: how machines learn",
+       "video": "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
+       "text": "A friendly cartoon from CGP Grey. While you watch, look for who builds the examples and who does the testing.",
+       "videoTitle": "How Machines Learn"
+      }
+     ]
+    },
+    {
+     "id": "ai-start-data",
+     "title": "Data and labels",
+     "symbol": "tray.full",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Data is the teacher",
+       "text": "The examples an AI learns from are called **data**. Photos, sentences, songs and numbers can all be data.\n\nNo data, no learning."
+      },
+      {
+       "type": "read",
+       "title": "Labels",
+       "text": "Often each example comes with the right answer attached. That answer is called a **label**.\n\nA photo of a dog with the label \"dog\" is one labeled example."
+      },
+      {
+       "type": "choice",
+       "prompt": "You have 500 emails, each marked \"spam\" or \"not spam\". What are the labels?",
+       "choices": [
+        "The people who sent them",
+        "The spam or not spam marks",
+        "The 500 emails"
+       ],
+       "correct": 1,
+       "explain": "The label is the right answer attached to each example."
+      },
+      {
+       "type": "read",
+       "title": "Features",
+       "text": "Computers only work with numbers, so we describe each example with numbers.\n\nEach fact you use is called a **feature**. For a house, features could be its size, its age and the number of bedrooms."
+      },
+      {
+       "type": "multi",
+       "prompt": "You want to predict if a student will pass a test. Which are useful features?",
+       "choices": [
+        "Score on the last quiz",
+        "Hours studied",
+        "The color of their backpack"
+       ],
+       "answers": [
+        0,
+        1
+       ],
+       "explain": "Good features have something to do with the answer."
+      },
+      {
+       "type": "read",
+       "title": "Good data matters",
+       "text": "If every dog photo is taken on grass, the AI may learn \"grass means dog\".\n\nIt learns whatever pattern is in the data, even the wrong one."
+      },
+      {
+       "type": "choice",
+       "prompt": "An AI saw only white cats while learning. What might happen with a black cat?",
+       "choices": [
+        "It will refuse to look",
+        "It will always work",
+        "It may not recognize it as a cat"
+       ],
+       "correct": 2,
+       "explain": "It never saw an example like that, so its pattern may not fit."
+      },
+      {
+       "type": "blank",
+       "prompt": "The right answer attached to an example is called a ___.",
+       "accept": [
+        "label",
+        "a label",
+        "labels"
+       ],
+       "explain": "Example plus label equals one labeled example."
+      }
+     ]
+    },
+    {
+     "id": "ai-start-train",
+     "title": "Training a model",
+     "symbol": "dumbbell",
+     "steps": [
+      {
+       "type": "read",
+       "title": "What is a model?",
+       "text": "The thing that does the learning is called a **model**. You can picture it as a machine covered in little knobs.\n\nTurning the knobs changes its answers."
+      },
+      {
+       "type": "read",
+       "title": "Training",
+       "text": "**Training** means showing the model examples and turning its knobs a tiny bit each time it's wrong.\n\nAfter many examples, the knobs end up in useful positions.",
+       "image": "images/ai/ai-loop.png",
+       "alt": "A loop of four steps: guess, check, adjust, repeat."
+      },
+      {
+       "type": "choice",
+       "prompt": "What changes inside a model during training?",
+       "choices": [
+        "The examples",
+        "Its knobs (numbers inside it)",
+        "The speed of the computer"
+       ],
+       "correct": 1,
+       "explain": "The examples stay the same. The numbers inside the model change."
+      },
+      {
+       "type": "read",
+       "title": "Using it",
+       "text": "Once trained, you give the model something new and it makes a **prediction**. That just means its best guess.\n\nThis step is also called **inference**."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which of these are training?",
+       "choices": [
+        "Adjusting its knobs after a wrong guess",
+        "Showing it 10,000 labeled photos",
+        "Asking a finished app what's in your photo"
+       ],
+       "answers": [
+        0,
+        1
+       ],
+       "explain": "Asking a finished model for an answer is using it, not training it."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A prediction is always right.",
+       "isTrue": false,
+       "explain": "It's a best guess. Good models are right often, not always."
+      },
+      {
+       "type": "blank",
+       "prompt": "Showing a model examples so its knobs improve is called ___.",
+       "accept": [
+        "training",
+        "learning"
+       ],
+       "explain": "Train first, then use."
+      }
+     ]
+    },
+    {
+     "id": "ai-start-test",
+     "title": "Testing fairly",
+     "symbol": "checkmark.shield",
+     "steps": [
+      {
+       "type": "read",
+       "title": "The practice test problem",
+       "text": "Imagine a teacher gives you a test with the exact questions you practiced. A perfect score wouldn't prove you understand.\n\nModels have the same problem."
+      },
+      {
+       "type": "read",
+       "title": "Split your data",
+       "text": "So we split the examples in two.\n\nThe **training set** is for learning. The **test set** is kept hidden, and only used at the end to check the model.",
+       "image": "images/ai/ai-split.png",
+       "alt": "A bar of data divided into 80 percent for training and 20 percent for testing."
+      },
+      {
+       "type": "number",
+       "prompt": "You have 100 photos and keep 20 for testing. How many are left for training?",
+       "value": 80,
+       "explain": "100 − 20 = 80."
+      },
+      {
+       "type": "read",
+       "title": "Accuracy",
+       "text": "**Accuracy** is the share of answers it got right.\n\n9 right out of 10 is 90% accuracy."
+      },
+      {
+       "type": "number",
+       "prompt": "A model gets 45 out of 50 test photos right. What is its accuracy in percent?",
+       "value": 90,
+       "explain": "45 ÷ 50 = 0.9, which is 90%.",
+       "unit": "%",
+       "hint": "Divide the right answers by the total, then multiply by 100."
+      },
+      {
+       "type": "choice",
+       "prompt": "Why must the test set stay hidden during training?",
+       "choices": [
+        "To save space",
+        "To make training faster",
+        "To see if the model handles things it hasn't seen"
+       ],
+       "correct": 2,
+       "explain": "What matters is how it does on new examples, because that's how you'll use it."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A model that scores 100% on its training examples must be great.",
+       "isTrue": false,
+       "explain": "It may have memorized them. The test set tells you the truth."
+      }
+     ]
+    },
+    {
+     "id": "ai-start-map",
+     "title": "The AI family tree",
+     "symbol": "square.stack.3d.up",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Words inside words",
+       "text": "People mix these words up all the time. Each one sits inside the one before it.",
+       "image": "images/ai/ai-nest.png",
+       "alt": "Nested boxes: AI contains machine learning, which contains deep learning, which contains generative AI such as chatbots."
+      },
+      {
+       "type": "read",
+       "title": "From big to small",
+       "text": "**AI** is the whole idea.\n**Machine learning** is AI that learns from examples.\n**Deep learning** is machine learning with big neural networks.\n**Generative AI** makes new text, pictures or sound."
+      },
+      {
+       "type": "choice",
+       "prompt": "Which is the biggest category?",
+       "choices": [
+        "AI",
+        "Deep learning",
+        "Generative AI"
+       ],
+       "correct": 0,
+       "explain": "Everything else here is a kind of AI."
+      },
+      {
+       "type": "choice",
+       "prompt": "A tool that writes a poem when you ask is an example of what?",
+       "choices": [
+        "Generative AI",
+        "A test set",
+        "A normal calculator"
+       ],
+       "correct": 0,
+       "explain": "It generates, meaning it makes, something new."
+      },
+      {
+       "type": "video",
+       "title": "Watch: the same map, explained",
+       "video": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+       "text": "IBM explains these four words again. Hearing it a second way helps it stick.",
+       "videoTitle": "AI, Machine Learning, Deep Learning and Generative AI Explained"
+      },
+      {
+       "type": "read",
+       "title": "Your route",
+       "text": "Next you'll build one **neuron**, the smallest piece of a neural network. Then a whole network, then the different kinds of models, then image AI, then chatbots, and finally your own project."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Deep learning is a kind of machine learning.",
+       "isTrue": true,
+       "explain": "It's machine learning that uses neural networks with many layers."
+      }
+     ]
+    },
+    {
+     "id": "ai-start-exam",
+     "title": "Exam: What is AI?",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "choice",
+       "prompt": "Which sentence best describes AI?",
+       "choices": [
+        "Getting computers to do things that normally take human thinking",
+        "A robot with feelings",
+        "Any machine that uses electricity"
+       ],
+       "correct": 0,
+       "explain": "AI is about the task, not about robots or feelings.",
+       "skill": "What AI really is"
+      },
+      {
+       "type": "choice",
+       "prompt": "A music app hears a song and shows its title. What is the output?",
+       "choices": [
+        "The sound of the song",
+        "The title",
+        "The microphone"
+       ],
+       "correct": 1,
+       "explain": "The output is what comes back out.",
+       "skill": "What AI really is"
+      },
+      {
+       "type": "choice",
+       "prompt": "What is the main difference between machine learning and normal programming?",
+       "choices": [
+        "A person writes even more rules",
+        "It needs no computer",
+        "The computer finds the pattern from examples"
+       ],
+       "correct": 2,
+       "explain": "Examples in, pattern out.",
+       "skill": "Rules or learning?"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which job is easiest with plain rules?",
+       "choices": [
+        "Understanding a joke",
+        "Recognizing a friend's voice",
+        "Turning kilometers into miles"
+       ],
+       "correct": 2,
+       "explain": "It's one fixed formula, so there's nothing to learn.",
+       "skill": "Rules or learning?"
+      },
+      {
+       "type": "choice",
+       "prompt": "You collect fruit photos and write \"apple\" or \"pear\" under each. What did you add?",
+       "choices": [
+        "Labels",
+        "Predictions",
+        "Features"
+       ],
+       "correct": 0,
+       "explain": "A label is the right answer for an example.",
+       "skill": "Data and labels"
+      },
+      {
+       "type": "multi",
+       "prompt": "Predicting the price of a used phone: which are useful features?",
+       "choices": [
+        "Its storage size",
+        "Its age",
+        "The seller's favorite food"
+       ],
+       "answers": [
+        0,
+        1
+       ],
+       "explain": "Age and storage affect the price.",
+       "skill": "Data and labels"
+      },
+      {
+       "type": "choice",
+       "prompt": "What happens during training?",
+       "choices": [
+        "The model is sold",
+        "The numbers inside the model are adjusted",
+        "The test set is memorized"
+       ],
+       "correct": 1,
+       "explain": "Guess, check, adjust, repeat.",
+       "skill": "Training a model"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Using a finished model to get an answer is called inference.",
+       "isTrue": true,
+       "explain": "Training comes first, inference is using it.",
+       "skill": "Training a model"
+      },
+      {
+       "type": "number",
+       "prompt": "A model gets 30 of 40 test questions right. Accuracy in percent?",
+       "value": 75,
+       "explain": "30 ÷ 40 = 0.75 = 75%.",
+       "unit": "%",
+       "skill": "Testing fairly"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which list goes from biggest to smallest?",
+       "choices": [
+        "Deep learning, AI, machine learning",
+        "Machine learning, deep learning, AI",
+        "AI, machine learning, deep learning"
+       ],
+       "correct": 2,
+       "explain": "Each one contains the next.",
+       "skill": "The AI family tree"
+      }
+     ]
+    },
+    {
+     "id": "ai-start-build",
+     "title": "Build: teach a computer to see",
+     "kind": "project",
+     "goal": "Train your own AI to tell two objects apart with your camera. No code needed.",
+     "needs": [
+      "A computer with a camera",
+      "Two objects, like a mug and a book"
+     ],
+     "minutes": 30,
+     "steps": [
+      {
+       "type": "read",
+       "title": "What you'll use",
+       "text": "**Teachable Machine** is a free website by Google. You show it examples and it trains a real model in your browser.\n\nUse objects, not people's faces."
+      },
+      {
+       "type": "task",
+       "id": "open",
+       "title": "Open Teachable Machine",
+       "text": "Open the link on your computer. If it asks, choose **Image Project**, then **Standard image model**. Allow the camera when the browser asks.",
+       "link": {
+        "title": "Open Teachable Machine",
+        "url": "https://teachablemachine.withgoogle.com/train/image"
+       },
+       "check": "You see boxes called Class 1 and Class 2."
+      },
+      {
+       "type": "task",
+       "id": "name",
+       "title": "Name your two classes",
+       "text": "A **class** is a group the AI can choose. Rename Class 1 and Class 2 to your objects, like \"Mug\" and \"Book\". These names are your **labels**.",
+       "check": "Both boxes show your names."
+      },
+      {
+       "type": "task",
+       "id": "data",
+       "title": "Collect your data",
+       "text": "Click **Webcam**, then hold the record button while you slowly turn the object. Get about 100 pictures of each. Change the distance and angle as you go.",
+       "check": "Each class has around 100 samples."
+      },
+      {
+       "type": "task",
+       "id": "train",
+       "title": "Train the model",
+       "text": "Click **Train Model** and keep that browser tab open until it's done. It's doing guess, check, adjust many times.",
+       "check": "The button says the model is trained, and a preview shows bars for each class."
+      },
+      {
+       "type": "task",
+       "id": "test",
+       "title": "Test it on something new",
+       "text": "Hold up each object in a new way: another angle, further away, another room. Do 10 tries and count how many are right. That's your accuracy.",
+       "check": "You have a score out of 10."
+      },
+      {
+       "type": "task",
+       "id": "break",
+       "title": "Try to break it",
+       "text": "Show it something it has never seen, like your hand or a shoe. It must still pick one of your two classes. Why? Because those are the only answers it knows.",
+       "check": "You found at least one thing it gets wrong."
+      },
+      {
+       "type": "task",
+       "id": "improve",
+       "title": "Make it better",
+       "text": "Add a third class called \"Nothing\" with pictures of the empty room. Train again and repeat your 10 tries.",
+       "check": "You know whether your score went up or down, and can say why."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai-neuron",
+   "number": 2,
+   "title": "One neuron",
+   "subtitle": "Your first Python, and the smallest piece of AI",
+   "color": "blue",
+   "lessons": [
+    {
+     "id": "ai-neuron-python",
+     "title": "Your first Python",
+     "symbol": "chevron.left.forwardslash.chevron.right",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Why code?",
+       "text": "**Code** is a list of instructions for a computer. **Python** is the language most people use for AI, and it reads almost like English.\n\nYou'll only learn the few pieces you need."
+      },
+      {
+       "type": "read",
+       "title": "Print",
+       "text": "`print` shows something on the screen. Text goes inside quotation marks.",
+       "code": "print(\"Hello\")",
+       "say": "Print shows something on the screen. Text goes inside quotation marks."
+      },
+      {
+       "type": "choice",
+       "prompt": "What does this show?",
+       "choices": [
+        "print",
+        "I am learning AI",
+        "Nothing"
+       ],
+       "correct": 1,
+       "explain": "`print` shows whatever is inside the parentheses.",
+       "code": "print(\"I am learning AI\")"
+      },
+      {
+       "type": "read",
+       "title": "Variables",
+       "text": "A **variable** is a name for something you want to remember. The `=` sign means \"store this under that name\".",
+       "code": "age = 16\nprint(age)"
+      },
+      {
+       "type": "number",
+       "prompt": "What number does this show?",
+       "value": 7,
+       "explain": "5 is stored as a, 2 is stored as b, and 5 + 2 = 7.",
+       "code": "a = 5\nb = 2\nprint(a + b)"
+      },
+      {
+       "type": "read",
+       "title": "Multiply",
+       "text": "In Python, `*` means multiply. Multiplying happens before adding, just like in math class.",
+       "code": "print(2 * 3 + 1)",
+       "say": "In Python, the star sign means multiply. Multiplying happens before adding, just like in math class."
+      },
+      {
+       "type": "number",
+       "prompt": "What number does this show?",
+       "value": 10,
+       "explain": "4 × 2 = 8 first, then 8 + 2 = 10.",
+       "code": "print(2 + 4 * 2)"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "In Python, `x = 3` stores the number 3 under the name x.",
+       "isTrue": true,
+       "explain": "One = sign stores a value."
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-python2",
+     "title": "Choices, lists and loops",
+     "symbol": "repeat",
+     "steps": [
+      {
+       "type": "read",
+       "title": "If",
+       "text": "`if` runs a line only when something is true. The spaces at the start of a line show which lines belong to the `if`.",
+       "code": "score = 80\nif score > 70:\n    print(\"Passed\")"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does this show?",
+       "choices": [
+        "Cold",
+        "Nothing",
+        "15"
+       ],
+       "correct": 1,
+       "explain": "15 is not less than 10, so the print line is skipped.",
+       "code": "temp = 15\nif temp < 10:\n    print(\"Cold\")"
+      },
+      {
+       "type": "read",
+       "title": "Lists",
+       "text": "A **list** holds many things in order, inside square brackets.",
+       "code": "scores = [90, 75, 60]"
+      },
+      {
+       "type": "read",
+       "title": "Loops",
+       "text": "A **loop** repeats lines. This one takes each score in turn and prints it.",
+       "code": "scores = [90, 75, 60]\nfor s in scores:\n    print(s)"
+      },
+      {
+       "type": "number",
+       "prompt": "How many lines does this print?",
+       "value": 4,
+       "explain": "There are 4 things in the list, so the loop runs 4 times.",
+       "code": "for n in [2, 4, 6, 8]:\n    print(n)"
+      },
+      {
+       "type": "read",
+       "title": "Functions",
+       "text": "A **function** is a little machine you name and use again. You give it inputs, and `return` hands back the output.",
+       "code": "def double(x):\n    return x * 2\n\nprint(double(5))"
+      },
+      {
+       "type": "number",
+       "prompt": "What does this show?",
+       "value": 9,
+       "explain": "x is 8, so it returns 8 + 1 = 9.",
+       "code": "def add_one(x):\n    return x + 1\n\nprint(add_one(8))"
+      },
+      {
+       "type": "read",
+       "title": "Enough to start",
+       "text": "That's all the Python you need for your first AI. You don't have to memorize it. Programmers look things up all day."
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-what",
+     "title": "What is a neuron?",
+     "symbol": "circle.hexagongrid",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Borrowed from the brain",
+       "text": "Your brain has billions of cells called neurons. Each gets signals from others and decides whether to pass one on.\n\nAn AI **neuron** copies that idea with simple math. It isn't alive."
+      },
+      {
+       "type": "read",
+       "title": "One small decision",
+       "text": "Picture a neuron that decides: **should I take an umbrella?**\n\nIt gets two inputs. Is it raining? Is it windy? We write 1 for yes and 0 for no.",
+       "image": "images/ai/ai-neuron.png",
+       "alt": "A neuron: rain and wind enter as inputs, each multiplied by a weight, added together with a bias, then an output of yes or no."
+      },
+      {
+       "type": "choice",
+       "prompt": "It's raining but not windy. What are the inputs (rain, windy)?",
+       "choices": [
+        "1 and 0",
+        "1 and 1",
+        "0 and 1"
+       ],
+       "correct": 0,
+       "explain": "1 means yes, 0 means no."
+      },
+      {
+       "type": "read",
+       "title": "Three steps",
+       "text": "Every neuron does the same three things:\n\n1. Multiply each input by how much it matters.\n2. Add everything up.\n3. Decide what to send out."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "An AI neuron is a tiny calculation.",
+       "isTrue": true,
+       "explain": "Multiply, add, decide. That's the whole thing."
+      },
+      {
+       "type": "choice",
+       "prompt": "What does a neuron do first?",
+       "choices": [
+        "Multiplies each input by how much it matters",
+        "Decides the output",
+        "Asks a person"
+       ],
+       "correct": 0,
+       "explain": "Multiply, then add, then decide."
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-weights",
+     "title": "Weights and bias",
+     "symbol": "scalemass",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Weights",
+       "text": "A **weight** is a number that says how much an input matters.\n\nFor the umbrella, rain matters a lot, so give it 2. Wind matters less, so give it 1."
+      },
+      {
+       "type": "read",
+       "title": "Add it up",
+       "text": "It's raining (1) and windy (1):\n\n1 × 2 + 1 × 1 = 3\n\nBigger total, stronger reason to take the umbrella."
+      },
+      {
+       "type": "number",
+       "prompt": "Rain is 1 and wind is 0. Rain's weight is 2 and wind's weight is 1. What is the total?",
+       "value": 2,
+       "explain": "1 × 2 + 0 × 1 = 2.",
+       "hint": "Multiply each input by its weight, then add."
+      },
+      {
+       "type": "read",
+       "title": "Bias",
+       "text": "The **bias** is one extra number added at the end. It sets how easily the neuron says yes.\n\nA bias of −1.5 means \"I need a good reason before I say yes\"."
+      },
+      {
+       "type": "number",
+       "prompt": "Only rain: inputs 1 and 0, weights 2 and 1, bias −1.5. What is the total?",
+       "value": 0.5,
+       "explain": "2 + 0 − 1.5 = 0.5.",
+       "tolerance": 0.01,
+       "hint": "Add the bias after the weighted inputs."
+      },
+      {
+       "type": "number",
+       "prompt": "Only wind: inputs 0 and 1, weights 2 and 1, bias −1.5. What is the total?",
+       "value": -0.5,
+       "explain": "0 + 1 − 1.5 = −0.5.",
+       "tolerance": 0.01,
+       "hint": "The answer is below zero."
+      },
+      {
+       "type": "choice",
+       "prompt": "You want the neuron to care less about wind. What do you do?",
+       "choices": [
+        "Make wind's weight smaller",
+        "Remove the output",
+        "Make wind's weight bigger"
+       ],
+       "correct": 0,
+       "explain": "A weight is how much an input matters."
+      },
+      {
+       "type": "blank",
+       "prompt": "The number that says how much an input matters is its ___.",
+       "accept": [
+        "weight",
+        "weights"
+       ],
+       "explain": "Weights and biases are the \"knobs\" from the first course."
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-activation",
+     "title": "Making the decision",
+     "symbol": "switch.2",
+     "steps": [
+      {
+       "type": "read",
+       "title": "From a number to a decision",
+       "text": "The total can be any number. The neuron passes it through an **activation function**, which turns it into the output.\n\nThe simplest one is a step: above 0 means yes (1), otherwise no (0)."
+      },
+      {
+       "type": "choice",
+       "prompt": "The total is 0.5. With the step rule, what is the output?",
+       "choices": [
+        "1 (take the umbrella)",
+        "0.5",
+        "0 (leave it)"
+       ],
+       "correct": 0,
+       "explain": "0.5 is above 0, so it says yes."
+      },
+      {
+       "type": "choice",
+       "prompt": "The total is −0.5. What is the output?",
+       "choices": [
+        "1 (take the umbrella)",
+        "0 (leave it)",
+        "−0.5"
+       ],
+       "correct": 1,
+       "explain": "It isn't above 0, so it says no."
+      },
+      {
+       "type": "read",
+       "title": "Softer choices",
+       "text": "A step is all or nothing. Real networks use smoother shapes.\n\n**Sigmoid** squeezes any number to between 0 and 1, like \"82% sure\".\n**ReLU** keeps positive numbers and turns negative ones into 0.",
+       "image": "images/ai/ai-activation.png",
+       "alt": "Three graphs: a step that jumps from 0 to 1, a sigmoid S-shaped curve, and ReLU, flat at 0 then rising."
+      },
+      {
+       "type": "number",
+       "prompt": "ReLU keeps positive numbers and turns negatives into 0. What is ReLU of −3?",
+       "value": 0,
+       "explain": "−3 is negative, so it becomes 0."
+      },
+      {
+       "type": "number",
+       "prompt": "What is ReLU of 4?",
+       "value": 4,
+       "explain": "Positive numbers pass through unchanged."
+      },
+      {
+       "type": "choice",
+       "prompt": "Which one gives a number between 0 and 1, like how sure it is?",
+       "choices": [
+        "Bias",
+        "Sigmoid",
+        "ReLU"
+       ],
+       "correct": 1,
+       "explain": "Sigmoid squeezes everything between 0 and 1."
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-learn",
+     "title": "How a neuron learns",
+     "symbol": "arrow.triangle.2.circlepath",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Nobody picks the weights",
+       "text": "So far we chose the weights ourselves. The clever part is that a neuron can find them on its own.\n\nIt starts with weights that are useless, like all zeros."
+      },
+      {
+       "type": "read",
+       "title": "Learn from mistakes",
+       "text": "For each example:\n\n1. Make a guess.\n2. Find the **error**: right answer − guess.\n3. Nudge the weights a little to shrink the error."
+      },
+      {
+       "type": "number",
+       "prompt": "The right answer is 1 and the neuron guessed 0. What is the error?",
+       "value": 1,
+       "explain": "1 − 0 = 1. The guess was too low."
+      },
+      {
+       "type": "number",
+       "prompt": "The right answer is 0 and it guessed 1. What is the error?",
+       "value": -1,
+       "explain": "0 − 1 = −1. The guess was too high."
+      },
+      {
+       "type": "read",
+       "title": "Small steps",
+       "text": "How big each nudge is depends on the **learning rate**. A common trick is to use a small number like 0.1.\n\nThe nudge is: learning rate × error × input."
+      },
+      {
+       "type": "number",
+       "prompt": "Learning rate 0.1, error 1, input 1. How big is the nudge?",
+       "value": 0.1,
+       "explain": "0.1 × 1 × 1 = 0.1.",
+       "tolerance": 0.001
+      },
+      {
+       "type": "choice",
+       "prompt": "The guess was right, so the error is 0. What happens to the weights?",
+       "choices": [
+        "They go to 0",
+        "They double",
+        "They stay the same"
+       ],
+       "correct": 2,
+       "explain": "Anything times 0 is 0, so there's no nudge."
+      },
+      {
+       "type": "read",
+       "title": "That's real machine learning",
+       "text": "Go through all the examples again and again and the mistakes shrink. In your build, you'll watch this happen in about 20 lines of Python."
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-exam",
+     "title": "Exam: One neuron",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "number",
+       "prompt": "What does this show?",
+       "value": 11,
+       "explain": "3 × 3 = 9 first, then 9 + 2 = 11.",
+       "code": "x = 3\nprint(x * 3 + 2)",
+       "skill": "Your first Python"
+      },
+      {
+       "type": "number",
+       "prompt": "How many times does this loop run?",
+       "value": 3,
+       "explain": "There are three things in the list.",
+       "code": "for word in [\"a\", \"b\", \"c\"]:\n    print(word)",
+       "skill": "Choices, lists and loops"
+      },
+      {
+       "type": "number",
+       "prompt": "What does this show?",
+       "value": 12,
+       "explain": "It returns 6 + 6 = 12.",
+       "code": "def twice(n):\n    return n + n\n\nprint(twice(6))",
+       "skill": "Choices, lists and loops"
+      },
+      {
+       "type": "choice",
+       "prompt": "What are the three steps of a neuron, in order?",
+       "choices": [
+        "Decide, multiply, add",
+        "Add, decide, multiply",
+        "Multiply, add, decide"
+       ],
+       "correct": 2,
+       "explain": "Multiply by weights, add up with the bias, then decide.",
+       "skill": "What is a neuron?"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does a big weight mean?",
+       "choices": [
+        "That input matters a lot",
+        "The input is wrong",
+        "The neuron is slow"
+       ],
+       "correct": 0,
+       "explain": "Weights set how much each input counts.",
+       "skill": "Weights and bias"
+      },
+      {
+       "type": "number",
+       "prompt": "Inputs 1 and 1, weights 3 and −1, bias 1. What is the total?",
+       "value": 3,
+       "explain": "3 − 1 + 1 = 3.",
+       "skill": "Weights and bias"
+      },
+      {
+       "type": "choice",
+       "prompt": "The total is −2. What does ReLU give?",
+       "choices": [
+        "0",
+        "−2",
+        "2"
+       ],
+       "correct": 0,
+       "explain": "ReLU turns negatives into 0.",
+       "skill": "Making the decision"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Sigmoid always gives a number between 0 and 1.",
+       "isTrue": true,
+       "explain": "That's why it works well for how sure a model is.",
+       "skill": "Making the decision"
+      },
+      {
+       "type": "number",
+       "prompt": "Right answer 1, guess 0, learning rate 0.1, input 1. What is the nudge?",
+       "value": 0.1,
+       "explain": "0.1 × (1 − 0) × 1 = 0.1.",
+       "tolerance": 0.001,
+       "skill": "How a neuron learns"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does the error tell the neuron?",
+       "choices": [
+        "Which computer to use",
+        "Which way to nudge the weights, and how much",
+        "How old the data is"
+       ],
+       "correct": 1,
+       "explain": "Error is the right answer minus the guess.",
+       "skill": "How a neuron learns"
+      }
+     ]
+    },
+    {
+     "id": "ai-neuron-build",
+     "title": "Build: a neuron that learns",
+     "kind": "project",
+     "goal": "Write a neuron in Python and watch it teach itself when to take an umbrella.",
+     "needs": [
+      "A computer",
+      "A Google account (free)"
+     ],
+     "minutes": 40,
+     "steps": [
+      {
+       "type": "read",
+       "title": "What you'll use",
+       "text": "**Google Colab** is a free website that runs Python for you, so there's nothing to install. You write code in boxes called **cells** and press play."
+      },
+      {
+       "type": "task",
+       "id": "notebook",
+       "title": "Open a new notebook",
+       "text": "Open Colab on your computer, sign in with Google, and choose **New notebook**. If a school account is blocked, use a personal one.",
+       "link": {
+        "title": "Open Google Colab",
+        "url": "https://colab.research.google.com"
+       },
+       "check": "You see an empty cell with a play button next to it."
+      },
+      {
+       "type": "task",
+       "id": "hello",
+       "title": "Run your first line",
+       "text": "Paste this and press the play button. The first run takes a few seconds. Tap **Copy** here, then paste it into a new cell on your computer. If your phone and Mac use the same Apple Account, copying on one lets you paste on the other. You can also tap **Share** and AirDrop it.",
+       "code": "print(\"Hello, neuron\")",
+       "check": "Hello, neuron appears under the cell."
+      },
+      {
+       "type": "task",
+       "id": "neuron",
+       "title": "Write the neuron",
+       "text": "Click **+ Code** for a new cell and run this. It multiplies, adds and decides, with the weights we picked in the lesson.",
+       "code": "def neuron(rain, windy, w_rain, w_windy, bias):\n    total = rain * w_rain + windy * w_windy + bias\n    if total > 0:\n        return 1\n    return 0\n\nprint(neuron(1, 0, 2, 1, -1.5))\nprint(neuron(0, 1, 2, 1, -1.5))",
+       "check": "You see 1, then 0. Rain means umbrella, wind alone doesn't."
+      },
+      {
+       "type": "task",
+       "id": "learn",
+       "title": "Let it learn by itself",
+       "text": "This starts with all zeros and nudges the weights after each mistake. Find the line that works out the error.",
+       "code": "# Each row: rain, windy, right answer (1 = take umbrella)\nexamples = [\n    [0, 0, 0],\n    [0, 1, 0],\n    [1, 0, 1],\n    [1, 1, 1],\n]\n\nw_rain = 0\nw_windy = 0\nbias = 0\nstep = 0.1\n\nfor lap in range(10):\n    mistakes = 0\n    for rain, windy, answer in examples:\n        guess = neuron(rain, windy, w_rain, w_windy, bias)\n        error = answer - guess\n        if error != 0:\n            mistakes = mistakes + 1\n        w_rain = w_rain + step * error * rain\n        w_windy = w_windy + step * error * windy\n        bias = bias + step * error\n    print(\"Round\", lap + 1, \"mistakes:\", mistakes)\n\nprint(\"Learned:\", w_rain, w_windy, bias)",
+       "check": "The number of mistakes drops to 0 after a few rounds."
+      },
+      {
+       "type": "task",
+       "id": "check",
+       "title": "Check what it learned",
+       "text": "This prints its guess next to the right answer for every case.",
+       "code": "for rain, windy, answer in examples:\n    guess = neuron(rain, windy, w_rain, w_windy, bias)\n    print(rain, windy, \"guess:\", guess, \"right:\", answer)",
+       "check": "Every guess matches the right answer."
+      },
+      {
+       "type": "task",
+       "id": "own",
+       "title": "Make it yours",
+       "text": "Change the examples to a new decision. For instance, inputs \"homework is due\" and \"I'm tired\", answer \"study tonight\". Set the three starting numbers back to 0 by running the learning cell again.",
+       "check": "Your own neuron reaches 0 mistakes."
+      },
+      {
+       "type": "task",
+       "id": "break",
+       "title": "Find its limit",
+       "text": "Change the answers so it should say 1 when exactly **one** input is 1, but not both: 0, 1, 1, 0. Run it again.",
+       "check": "The mistakes never reach 0. One neuron can't do this, and the next course shows how to fix it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai-nets",
+   "number": 3,
+   "title": "Neural networks",
+   "subtitle": "Many neurons working and learning together",
+   "color": "teal",
+   "lessons": [
+    {
+     "id": "ai-nets-why",
+     "title": "Why one isn't enough",
+     "symbol": "circle.grid.cross",
+     "steps": [
+      {
+       "type": "read",
+       "title": "The puzzle you hit",
+       "text": "In your last build, one neuron couldn't learn \"exactly one of the two\".\n\nHere's why. Put the examples on a map. One neuron can only separate them with **one straight line**.",
+       "image": "images/ai/ai-xor.png",
+       "alt": "Left: dots separated by one straight line. Right: an X pattern of dots that no single straight line can separate."
+      },
+      {
+       "type": "choice",
+       "prompt": "What can a single neuron draw between two groups?",
+       "choices": [
+        "Any curve",
+        "One straight line",
+        "A circle"
+       ],
+       "correct": 1,
+       "explain": "That's the limit of multiply, add, decide."
+      },
+      {
+       "type": "read",
+       "title": "The fix: teamwork",
+       "text": "Use several neurons. Each draws its own line, and another neuron combines their answers.\n\nTogether they can make corners, curves and complicated shapes."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Combining neurons lets a network learn patterns one neuron can't.",
+       "isTrue": true,
+       "explain": "That's the whole reason neural networks exist."
+      },
+      {
+       "type": "read",
+       "title": "A neural network",
+       "text": "A **neural network** is a group of connected neurons. The output of some becomes the input of others."
+      },
+      {
+       "type": "blank",
+       "prompt": "Many connected neurons form a neural ___.",
+       "accept": [
+        "network",
+        "net"
+       ],
+       "explain": "Often shortened to \"neural net\"."
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-layers",
+     "title": "Layers",
+     "symbol": "square.stack.3d.down.right",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Neurons line up",
+       "text": "Neurons are arranged in **layers**. Numbers flow from left to right, one layer at a time.",
+       "image": "images/ai/ai-network.png",
+       "alt": "A network with three inputs, a hidden layer of four neurons and two outputs, all connected."
+      },
+      {
+       "type": "read",
+       "title": "Three kinds of layer",
+       "text": "The **input layer** holds your data.\nThe **hidden layers** in the middle do the work.\nThe **output layer** gives the answer."
+      },
+      {
+       "type": "choice",
+       "prompt": "Why is it called a hidden layer?",
+       "choices": [
+        "It's switched off",
+        "It's secret by law",
+        "It's between the input and output, so you don't see it directly"
+       ],
+       "correct": 2,
+       "explain": "You see what goes in and what comes out. The middle is hidden."
+      },
+      {
+       "type": "read",
+       "title": "Deep means many",
+       "text": "A network with many hidden layers is called **deep**. That's where \"deep learning\" comes from."
+      },
+      {
+       "type": "read",
+       "title": "What layers learn",
+       "text": "In image networks, early layers often react to simple things like edges. Later layers combine those into shapes, and then into whole objects."
+      },
+      {
+       "type": "number",
+       "prompt": "3 inputs connect to 4 neurons, and every input goes to every neuron. How many weights is that?",
+       "value": 12,
+       "explain": "3 × 4 = 12 connections, and each has one weight.",
+       "hint": "Each connection has its own weight."
+      },
+      {
+       "type": "read",
+       "title": "Parameters",
+       "text": "Weights and biases together are called **parameters**. Those 4 neurons have 12 weights and 4 biases, so 16 parameters.\n\nBig chatbots have billions."
+      },
+      {
+       "type": "number",
+       "prompt": "2 inputs connect to 3 neurons. Each neuron also has a bias. How many parameters in total?",
+       "value": 9,
+       "explain": "2 × 3 = 6 weights, plus 3 biases = 9.",
+       "hint": "Count the weights first, then add one bias per neuron."
+      },
+      {
+       "type": "video",
+       "title": "Watch: a network that reads digits",
+       "video": "https://www.youtube.com/watch?v=aircAruvnKk",
+       "text": "One of the best explanations ever made, by 3Blue1Brown. The math near the end is optional. Look for the layers.",
+       "videoTitle": "But what is a neural network?"
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-loss",
+     "title": "Measuring mistakes",
+     "symbol": "ruler",
+     "steps": [
+      {
+       "type": "read",
+       "title": "One number for \"how wrong\"",
+       "text": "To improve, a network needs a score for how bad its guesses are. That score is called the **loss**.\n\nHigh loss is bad. Low loss is good."
+      },
+      {
+       "type": "read",
+       "title": "A simple loss",
+       "text": "Take the error and square it (multiply it by itself). Squaring makes big mistakes count much more, and removes minus signs."
+      },
+      {
+       "type": "number",
+       "prompt": "The right answer is 10 and the guess is 8. What is the squared error?",
+       "value": 4,
+       "explain": "10 − 8 = 2, and 2 × 2 = 4."
+      },
+      {
+       "type": "number",
+       "prompt": "The right answer is 10 and the guess is 5. What is the squared error?",
+       "value": 25,
+       "explain": "10 − 5 = 5, and 5 × 5 = 25. A bigger miss costs far more."
+      },
+      {
+       "type": "choice",
+       "prompt": "During training, the loss goes from 2.3 to 0.1. What does that mean?",
+       "choices": [
+        "The network is breaking",
+        "The guesses are getting better",
+        "The data is shrinking"
+       ],
+       "correct": 1,
+       "explain": "Lower loss means smaller mistakes."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "The goal of training is to make the loss as high as possible.",
+       "isTrue": false,
+       "explain": "We want the loss low."
+      },
+      {
+       "type": "blank",
+       "prompt": "The score for how wrong a model is is called the ___.",
+       "accept": [
+        "loss",
+        "the loss",
+        "cost"
+       ],
+       "explain": "Some people call it the cost."
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-descent",
+     "title": "Walking downhill",
+     "symbol": "arrow.down.right",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Lost in the fog",
+       "text": "Imagine standing on a hill in thick fog. You want the lowest point but can't see it.\n\nYou can feel which way the ground slopes, so you take a small step down. Then again.",
+       "image": "images/ai/ai-descent.png",
+       "alt": "A valley-shaped curve with a ball stepping down toward the lowest point, where the loss is smallest."
+      },
+      {
+       "type": "read",
+       "title": "Gradient descent",
+       "text": "Training works the same way. The height is the loss, and where you stand is the current weights.\n\nThe **gradient** is the slope. Stepping downhill again and again is **gradient descent**. It uses the same slopes you meet in calculus."
+      },
+      {
+       "type": "choice",
+       "prompt": "In the hill story, what does the height stand for?",
+       "choices": [
+        "The learning rate",
+        "The number of layers",
+        "The loss"
+       ],
+       "correct": 2,
+       "explain": "Lower ground means fewer mistakes."
+      },
+      {
+       "type": "read",
+       "title": "Step size",
+       "text": "The **learning rate** is how big each step is.\n\nToo big and you jump right over the valley. Too small and it takes forever."
+      },
+      {
+       "type": "choice",
+       "prompt": "The loss jumps up and down and never settles. What's a good first thing to try?",
+       "choices": [
+        "A much bigger learning rate",
+        "Deleting the test set",
+        "A smaller learning rate"
+       ],
+       "correct": 2,
+       "explain": "It's probably overshooting the valley."
+      },
+      {
+       "type": "video",
+       "title": "Watch: gradient descent",
+       "video": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+       "text": "The next 3Blue1Brown chapter. It's fine if you only follow the pictures the first time.",
+       "videoTitle": "Gradient descent, how neural networks learn"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Gradient descent takes many small steps toward a lower loss.",
+       "isTrue": true,
+       "explain": "Feel the slope, step down, repeat."
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-backprop",
+     "title": "Sharing the blame",
+     "symbol": "arrow.uturn.backward",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Whose fault was it?",
+       "text": "A network with thousands of weights makes a mistake. Which weights should change?\n\n**Backpropagation** works that out."
+      },
+      {
+       "type": "read",
+       "title": "Backwards",
+       "text": "It starts at the output, where the error is, and works back layer by layer. Each weight learns how much it added to the mistake.\n\nThen every weight gets its own nudge."
+      },
+      {
+       "type": "choice",
+       "prompt": "In which direction does backpropagation move?",
+       "choices": [
+        "From the output back to the input",
+        "From the input to the output",
+        "In a random order"
+       ],
+       "correct": 0,
+       "explain": "Going forward makes the guess. Going backward shares the blame."
+      },
+      {
+       "type": "read",
+       "title": "The full training loop",
+       "text": "1. **Forward:** make a guess.\n2. **Loss:** measure how wrong it is.\n3. **Backward:** find each weight's share.\n4. **Update:** nudge every weight.\n\nThen repeat."
+      },
+      {
+       "type": "choice",
+       "prompt": "What comes right after measuring the loss?",
+       "choices": [
+        "Making the guess",
+        "Collecting new data",
+        "Going backward to find each weight's share"
+       ],
+       "correct": 2,
+       "explain": "Forward, loss, backward, update."
+      },
+      {
+       "type": "read",
+       "title": "Epochs",
+       "text": "One pass through all the training examples is called an **epoch**. Training usually takes many epochs."
+      },
+      {
+       "type": "number",
+       "prompt": "You have 200 training examples and train for 5 epochs. How many examples does the network see in total, counting repeats?",
+       "value": 1000,
+       "explain": "200 × 5 = 1,000."
+      },
+      {
+       "type": "read",
+       "title": "You won't code this by hand",
+       "text": "Tools such as PyTorch do backpropagation for you with one line. Knowing what it does is what matters."
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-overfit",
+     "title": "Memorizing vs. learning",
+     "symbol": "brain.head.profile",
+     "steps": [
+      {
+       "type": "read",
+       "title": "The student who memorized",
+       "text": "A student who memorizes last year's answers fails when the questions change.\n\nA model that memorizes its training data is **overfitting**."
+      },
+      {
+       "type": "read",
+       "title": "How to spot it",
+       "text": "Compare two scores. Great on training data but much worse on test data means overfitting."
+      },
+      {
+       "type": "choice",
+       "prompt": "Which model is overfitting?",
+       "choices": [
+        "Training 99%, test 62%",
+        "Training 91%, test 90%",
+        "Training 55%, test 54%"
+       ],
+       "correct": 0,
+       "explain": "The big gap is the clue."
+      },
+      {
+       "type": "read",
+       "title": "The opposite",
+       "text": "If both scores are low, the model is too simple or hasn't trained enough. That's **underfitting**."
+      },
+      {
+       "type": "choice",
+       "prompt": "Training 52%, test 51%. What is happening?",
+       "choices": [
+        "Underfitting",
+        "Perfect learning",
+        "Overfitting"
+       ],
+       "correct": 0,
+       "explain": "It hasn't even learned the training examples."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which can help against overfitting?",
+       "choices": [
+        "More varied training data",
+        "Testing on the training data",
+        "A smaller model",
+        "Stopping training earlier"
+       ],
+       "answers": [
+        0,
+        2,
+        3
+       ],
+       "explain": "Testing on training data only hides the problem."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "The test score tells you more about real life than the training score.",
+       "isTrue": true,
+       "explain": "Real life is full of examples the model hasn't seen."
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-exam",
+     "title": "Exam: Neural networks",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "choice",
+       "prompt": "Why do we connect many neurons?",
+       "choices": [
+        "One neuron uses too much power",
+        "It looks better",
+        "Together they can learn patterns that one straight line can't separate"
+       ],
+       "correct": 2,
+       "explain": "One neuron can only draw one straight line.",
+       "skill": "Why one isn't enough"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which layer gives the final answer?",
+       "choices": [
+        "The output layer",
+        "The hidden layer",
+        "The input layer"
+       ],
+       "correct": 0,
+       "explain": "Input, hidden, output.",
+       "skill": "Layers"
+      },
+      {
+       "type": "number",
+       "prompt": "4 inputs connect to 2 neurons, each with a bias. How many parameters?",
+       "value": 10,
+       "explain": "4 × 2 = 8 weights plus 2 biases = 10.",
+       "skill": "Layers"
+      },
+      {
+       "type": "number",
+       "prompt": "Right answer 7, guess 4. What is the squared error?",
+       "value": 9,
+       "explain": "7 − 4 = 3, and 3 × 3 = 9.",
+       "skill": "Measuring mistakes"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which loss would you prefer?",
+       "choices": [
+        "0.9",
+        "0.05",
+        "2.3"
+       ],
+       "correct": 1,
+       "explain": "Lower is better.",
+       "skill": "Measuring mistakes"
+      },
+      {
+       "type": "choice",
+       "prompt": "What is gradient descent?",
+       "choices": [
+        "Removing layers",
+        "Adding more data",
+        "Taking small steps that lower the loss"
+       ],
+       "correct": 2,
+       "explain": "Walking downhill in the fog.",
+       "skill": "Walking downhill"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does a learning rate that's far too big do?",
+       "choices": [
+        "Jumps over the best spot",
+        "Deletes weights",
+        "Makes training perfect"
+       ],
+       "correct": 0,
+       "explain": "The steps are so big that it overshoots.",
+       "skill": "Walking downhill"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does backpropagation do?",
+       "choices": [
+        "Draws the picture again",
+        "Splits the data",
+        "Finds how much each weight added to the mistake"
+       ],
+       "correct": 2,
+       "explain": "It works from the output back.",
+       "skill": "Sharing the blame"
+      },
+      {
+       "type": "blank",
+       "prompt": "One full pass through all the training examples is one ___.",
+       "accept": [
+        "epoch",
+        "an epoch"
+       ],
+       "explain": "Training usually takes many.",
+       "skill": "Sharing the blame"
+      },
+      {
+       "type": "choice",
+       "prompt": "Training accuracy 100%, test accuracy 60%. What is this?",
+       "choices": [
+        "Overfitting",
+        "A perfect model",
+        "Underfitting"
+       ],
+       "correct": 0,
+       "explain": "It memorized instead of learning.",
+       "skill": "Memorizing vs. learning"
+      }
+     ]
+    },
+    {
+     "id": "ai-nets-build",
+     "title": "Build: a digit reader",
+     "kind": "project",
+     "goal": "Train a neural network that reads handwritten numbers, then study its mistakes.",
+     "needs": [
+      "A computer",
+      "Google Colab"
+     ],
+     "minutes": 45,
+     "steps": [
+      {
+       "type": "task",
+       "id": "notebook",
+       "title": "Open a new notebook",
+       "text": "On your computer, open Google Colab and choose **New notebook**, like in the neuron build.",
+       "link": {
+        "title": "Open Google Colab",
+        "url": "https://colab.research.google.com"
+       },
+       "check": "You see an empty cell with a play button next to it."
+      },
+      {
+       "type": "task",
+       "id": "look",
+       "title": "Look at the data",
+       "text": "This loads 1,797 tiny pictures of handwritten digits and shows the first one. `import` means \"bring in tools other people wrote\". Tap **Copy** here, then paste it into a new cell on your computer. If your phone and Mac use the same Apple Account, copying on one lets you paste on the other. You can also tap **Share** and AirDrop it.",
+       "code": "from sklearn.datasets import load_digits\nimport matplotlib.pyplot as plt\n\ndigits = load_digits()\nprint(\"Pictures:\", len(digits.images))\n\nplt.imshow(digits.images[0], cmap=\"gray\")\nplt.title(\"Label: \" + str(digits.target[0]))\nplt.show()",
+       "check": "You see Pictures: 1797 and a blurry 0."
+      },
+      {
+       "type": "task",
+       "id": "split",
+       "title": "Split the data",
+       "text": "New cell. Every picture is 8 × 8 = 64 brightness numbers. We keep 20% hidden for testing.",
+       "code": "from sklearn.model_selection import train_test_split\n\nX = digits.data / 16\ny = digits.target\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=1)\nprint(\"Practice:\", len(X_train), \"Test:\", len(X_test))",
+       "check": "Practice: 1437 Test: 360."
+      },
+      {
+       "type": "task",
+       "id": "train",
+       "title": "Train the network",
+       "text": "This network has one hidden layer with 32 neurons. `fit` is the training loop you learned: forward, loss, backward, update.",
+       "code": "from sklearn.neural_network import MLPClassifier\n\nnet = MLPClassifier(hidden_layer_sizes=(32,),\n                    max_iter=500, random_state=1)\nnet.fit(X_train, y_train)\n\nprint(\"Practice score:\", net.score(X_train, y_train))\nprint(\"Test score:\", net.score(X_test, y_test))",
+       "check": "A test score around 0.98, which means about 98% right."
+      },
+      {
+       "type": "task",
+       "id": "wrong",
+       "title": "Look at its mistakes",
+       "text": "Always look at what a model gets wrong. Would you have read these correctly?",
+       "code": "guesses = net.predict(X_test)\nwrong = [i for i in range(len(y_test)) if guesses[i] != y_test[i]]\nprint(\"Mistakes:\", len(wrong))\n\nfor i in wrong[:3]:\n    plt.imshow(X_test[i].reshape(8, 8), cmap=\"gray\")\n    plt.title(\"Guess \" + str(guesses[i]) + \", really \" + str(y_test[i]))\n    plt.show()",
+       "check": "You see a few wrong guesses with pictures."
+      },
+      {
+       "type": "task",
+       "id": "size",
+       "title": "Experiment with size",
+       "text": "This trains four networks of different sizes. Before you run it, predict which one is worst. Ignore any orange warnings.",
+       "code": "for size in [1, 4, 16, 64]:\n    test_net = MLPClassifier(hidden_layer_sizes=(size,),\n                             max_iter=500, random_state=1)\n    test_net.fit(X_train, y_train)\n    print(size, \"neurons, test score:\", test_net.score(X_test, y_test))",
+       "check": "1 neuron does terribly, and past a certain size the score stops growing."
+      },
+      {
+       "type": "task",
+       "id": "explain",
+       "title": "Explain it",
+       "text": "In the box below, write two sentences for a friend: what your network does, and why 64 neurons isn't much better than 16.",
+       "check": "You wrote it in your own words."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai-kinds",
+   "number": 4,
+   "title": "Kinds of models",
+   "subtitle": "Trees, neighbors, groups and rewards",
+   "color": "green",
+   "lessons": [
+    {
+     "id": "ai-kinds-questions",
+     "title": "What are you asking?",
+     "symbol": "questionmark.circle",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Not everything is a network",
+       "text": "Neural networks are one kind of model. For many problems, simpler models are faster, easier to understand and just as good.\n\nFirst, know what kind of answer you want."
+      },
+      {
+       "type": "read",
+       "title": "Pick a group",
+       "text": "**Classification** chooses a category. Spam or not. Cat, dog or bird."
+      },
+      {
+       "type": "read",
+       "title": "Predict a number",
+       "text": "**Regression** predicts an amount. Tomorrow's temperature. The price of a house."
+      },
+      {
+       "type": "choice",
+       "prompt": "Predicting how many minutes a trip will take is…",
+       "choices": [
+        "Regression",
+        "Classification"
+       ],
+       "correct": 0,
+       "explain": "Minutes are an amount."
+      },
+      {
+       "type": "choice",
+       "prompt": "Deciding if a photo shows a ripe or unripe banana is…",
+       "choices": [
+        "Classification",
+        "Regression"
+       ],
+       "correct": 0,
+       "explain": "You're choosing between two groups."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which are regression?",
+       "choices": [
+        "Detecting spam",
+        "Choosing a song's genre",
+        "Guessing someone's height",
+        "Predicting a test score from 0 to 100"
+       ],
+       "answers": [
+        2,
+        3
+       ],
+       "explain": "Scores and heights are amounts. Genre and spam are groups."
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-ways",
+     "title": "Three ways to learn",
+     "symbol": "point.3.connected.trianglepath.dotted",
+     "steps": [
+      {
+       "type": "read",
+       "title": "With answers",
+       "text": "**Supervised learning** uses examples with labels. It's like studying with an answer key.\n\nEverything you've built so far was supervised."
+      },
+      {
+       "type": "read",
+       "title": "Without answers",
+       "text": "**Unsupervised learning** gets examples with no labels and looks for structure by itself, like sorting a pile of mixed photos into similar groups."
+      },
+      {
+       "type": "read",
+       "title": "With rewards",
+       "text": "**Reinforcement learning** learns by trying things and getting points, like getting better at a video game."
+      },
+      {
+       "type": "choice",
+       "prompt": "A shop groups customers by habits, with no labels. Which kind is it?",
+       "choices": [
+        "Unsupervised",
+        "Supervised",
+        "Reinforcement"
+       ],
+       "correct": 0,
+       "explain": "No labels, just finding groups."
+      },
+      {
+       "type": "choice",
+       "prompt": "A program learns a game by playing it millions of times for points. Which kind?",
+       "choices": [
+        "Reinforcement",
+        "Supervised",
+        "Unsupervised"
+       ],
+       "correct": 0,
+       "explain": "Points are the reward."
+      },
+      {
+       "type": "choice",
+       "prompt": "Learning from 10,000 X-rays that doctors labeled. Which kind?",
+       "choices": [
+        "Reinforcement",
+        "Unsupervised",
+        "Supervised"
+       ],
+       "correct": 2,
+       "explain": "The doctors' labels are the answer key."
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-trees",
+     "title": "Decision trees",
+     "symbol": "arrow.triangle.branch",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Twenty questions",
+       "text": "A **decision tree** asks yes or no questions, one after another, until it reaches an answer.",
+       "image": "images/ai/ai-tree.png",
+       "alt": "A decision tree. Slept over 5.5 hours? No leads to rough day. Yes leads to: more than 4 homework tasks? Yes leads to rough day, no leads to good day."
+      },
+      {
+       "type": "choice",
+       "prompt": "Use the tree in the picture: 8 hours of sleep and 2 homework tasks. What does it say?",
+       "choices": [
+        "Good day",
+        "Rough day"
+       ],
+       "correct": 0,
+       "explain": "More than 5.5 hours, then 4 tasks or fewer, leads to a good day.",
+       "image": "images/ai/ai-tree.png",
+       "alt": "The same decision tree about sleep and homework."
+      },
+      {
+       "type": "read",
+       "title": "It finds the questions",
+       "text": "You don't write the questions. The tree tries many and keeps the ones that separate the groups best."
+      },
+      {
+       "type": "read",
+       "title": "The big advantage",
+       "text": "You can read a tree and see exactly why it decided something. That's hard with a neural network."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A decision tree can show the reason for its answer.",
+       "isTrue": true,
+       "explain": "Follow the path of questions."
+      },
+      {
+       "type": "read",
+       "title": "Many trees",
+       "text": "One tree can be a bit wobbly. A **random forest** trains many different trees and lets them vote."
+      },
+      {
+       "type": "choice",
+       "prompt": "What is a random forest?",
+       "choices": [
+        "Many trees that vote",
+        "One very tall tree",
+        "A neural network"
+       ],
+       "correct": 0,
+       "explain": "The group vote is usually steadier than one tree."
+      },
+      {
+       "type": "video",
+       "title": "Watch: decision trees",
+       "video": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+       "text": "StatQuest explains slowly and clearly. Focus on how it picks the first question.",
+       "videoTitle": "Decision and Classification Trees, Clearly Explained"
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-neighbors",
+     "title": "Ask the neighbors",
+     "symbol": "person.3",
+     "steps": [
+      {
+       "type": "read",
+       "title": "You are like those near you",
+       "text": "**K-nearest neighbors** (KNN) has a simple idea: to judge something new, find the most similar examples and let them vote.\n\nK is how many neighbors get a vote.",
+       "image": "images/ai/ai-knn.png",
+       "alt": "A new point surrounded by its three nearest neighbors, two orange and one blue, so it's labeled orange."
+      },
+      {
+       "type": "choice",
+       "prompt": "K is 3. The closest examples are orange, orange and blue. What does it guess?",
+       "choices": [
+        "It can't decide",
+        "Blue",
+        "Orange"
+       ],
+       "correct": 2,
+       "explain": "Orange wins the vote 2 to 1."
+      },
+      {
+       "type": "choice",
+       "prompt": "Why do people often pick an odd K, like 3 or 5, when there are two groups?",
+       "choices": [
+        "Even numbers are illegal",
+        "To avoid ties",
+        "Odd numbers are faster"
+       ],
+       "correct": 1,
+       "explain": "With two groups, an odd number of votes can't end in a tie."
+      },
+      {
+       "type": "read",
+       "title": "The catch",
+       "text": "It hardly trains at all. It just remembers every example, so it gets slower as the data grows."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "KNN needs to keep its examples to make a guess.",
+       "isTrue": true,
+       "explain": "The examples are the model."
+      },
+      {
+       "type": "video",
+       "title": "Watch: nearest neighbors",
+       "video": "https://www.youtube.com/watch?v=HVXime0nQeI",
+       "text": "Short and clear. Notice what happens when K is too small.",
+       "videoTitle": "K-nearest neighbors, Clearly Explained"
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-groups",
+     "title": "Finding groups",
+     "symbol": "circle.grid.3x3",
+     "steps": [
+      {
+       "type": "read",
+       "title": "No labels needed",
+       "text": "**Clustering** puts similar things together without anyone naming the groups. **K-means** is the most famous way.\n\nHere K is how many groups you want."
+      },
+      {
+       "type": "read",
+       "title": "How K-means works",
+       "text": "1. Drop K center points at random.\n2. Each example joins its nearest center.\n3. Move each center to the middle of its group.\n4. Repeat until nothing changes."
+      },
+      {
+       "type": "choice",
+       "prompt": "In K-means, what happens after every example joins a center?",
+       "choices": [
+        "Each center moves to the middle of its group",
+        "It stops at once",
+        "The labels are checked"
+       ],
+       "correct": 0,
+       "explain": "Join, move, repeat."
+      },
+      {
+       "type": "choice",
+       "prompt": "Is clustering supervised or unsupervised?",
+       "choices": [
+        "Unsupervised",
+        "Supervised"
+       ],
+       "correct": 0,
+       "explain": "There are no labels."
+      },
+      {
+       "type": "choice",
+       "prompt": "K-means finds 3 groups of songs. Who decides what the groups mean?",
+       "choices": [
+        "K-means names them",
+        "The songs do",
+        "A person looking at them"
+       ],
+       "correct": 2,
+       "explain": "It finds groups, not meanings."
+      },
+      {
+       "type": "video",
+       "title": "Watch: K-means",
+       "video": "https://www.youtube.com/watch?v=4b5d3muPQmA",
+       "text": "Watch the centers move. That's the whole idea.",
+       "videoTitle": "K-means clustering"
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-reward",
+     "title": "Trial and reward",
+     "symbol": "gamecontroller",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Learning by doing",
+       "text": "In reinforcement learning, the learner is called an **agent**. It looks at the situation, takes an **action**, and gets a **reward**: points for good, or a penalty for bad."
+      },
+      {
+       "type": "choice",
+       "prompt": "A robot vacuum gets points for each clean tile. What are the points?",
+       "choices": [
+        "The agent",
+        "The action",
+        "The reward"
+       ],
+       "correct": 2,
+       "explain": "The vacuum is the agent and moving is an action."
+      },
+      {
+       "type": "read",
+       "title": "Explore or repeat?",
+       "text": "If you always order your favorite pizza, you'll never find a better one. If you always try new ones, you'll eat a lot of bad pizza.\n\nAgents need a balance of **exploring** and using what already works."
+      },
+      {
+       "type": "choice",
+       "prompt": "Trying a new move to see what happens is called…",
+       "choices": [
+        "Exploring",
+        "Overfitting",
+        "Clustering"
+       ],
+       "correct": 0,
+       "explain": "Exploring finds better options."
+      },
+      {
+       "type": "read",
+       "title": "Careful what you reward",
+       "text": "An agent does what you reward, not what you meant. Reward a vacuum only for picking up dirt, and it could dump dirt out to pick it up again."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A badly chosen reward can lead to strange behavior.",
+       "isTrue": true,
+       "explain": "It finds loopholes, because points are all it knows."
+      },
+      {
+       "type": "read",
+       "title": "Where it's used",
+       "text": "Game-playing programs, robots, and also chatbots: people rate answers, and those ratings become rewards."
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-fair",
+     "title": "Choosing well, and fairly",
+     "symbol": "scalemass",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Start simple",
+       "text": "A good habit: try the simplest model first. Only use something bigger if it really does better on the test set."
+      },
+      {
+       "type": "choice",
+       "prompt": "A tree gets 91% and a huge network gets 91.2%. You must explain each decision to people. Which is the better choice?",
+       "choices": [
+        "Neither",
+        "The network",
+        "The tree"
+       ],
+       "correct": 2,
+       "explain": "It's nearly as good, and you can explain it."
+      },
+      {
+       "type": "read",
+       "title": "Unfair data, unfair model",
+       "text": "**Bias** has a second meaning. If the data treats a group unfairly, or leaves them out, the model will too.\n\nThis is different from a neuron's bias number."
+      },
+      {
+       "type": "choice",
+       "prompt": "A hiring model learned from years when a company hired almost only men. What's the risk?",
+       "choices": [
+        "It can't run",
+        "It becomes fair by itself",
+        "It repeats that unfair pattern"
+       ],
+       "correct": 2,
+       "explain": "Models copy patterns, including unfair ones."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which are good habits?",
+       "choices": [
+        "Only look at the overall score",
+        "Ask who is missing from the data",
+        "Check accuracy for each group of people"
+       ],
+       "answers": [
+        1,
+        2
+       ],
+       "explain": "A good average can hide bad results for one group."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Computers can't be unfair because they only use math.",
+       "isTrue": false,
+       "explain": "The math learns from data, and the data comes from people."
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-exam",
+     "title": "Exam: Kinds of models",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "choice",
+       "prompt": "Predicting tomorrow's temperature in degrees is…",
+       "choices": [
+        "Classification",
+        "Regression",
+        "Clustering"
+       ],
+       "correct": 1,
+       "explain": "Degrees are an amount.",
+       "skill": "What are you asking?"
+      },
+      {
+       "type": "choice",
+       "prompt": "Sorting messages into urgent, normal and junk is…",
+       "choices": [
+        "Regression",
+        "Classification",
+        "Reinforcement"
+       ],
+       "correct": 1,
+       "explain": "You're picking a category.",
+       "skill": "What are you asking?"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which kind of learning uses labels?",
+       "choices": [
+        "Unsupervised",
+        "Supervised",
+        "None of them"
+       ],
+       "correct": 1,
+       "explain": "Labels are the answer key.",
+       "skill": "Three ways to learn"
+      },
+      {
+       "type": "choice",
+       "prompt": "Why might a doctor prefer a decision tree?",
+       "choices": [
+        "It needs no data",
+        "They can follow the reasons",
+        "It never makes mistakes"
+       ],
+       "correct": 1,
+       "explain": "The questions show how it decided.",
+       "skill": "Decision trees"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A random forest is many trees voting.",
+       "isTrue": true,
+       "explain": "The votes even out each tree's mistakes.",
+       "skill": "Decision trees"
+      },
+      {
+       "type": "choice",
+       "prompt": "K = 5. Neighbors: cat, dog, cat, cat, dog. What does KNN guess?",
+       "choices": [
+        "A tie",
+        "Cat",
+        "Dog"
+       ],
+       "correct": 1,
+       "explain": "Cat wins 3 to 2.",
+       "skill": "Ask the neighbors"
+      },
+      {
+       "type": "choice",
+       "prompt": "You have 1,000 songs with no labels and want 4 groups. What fits best?",
+       "choices": [
+        "K-means",
+        "Regression",
+        "A labeled test"
+       ],
+       "correct": 0,
+       "explain": "It groups without labels. K would be 4.",
+       "skill": "Finding groups"
+      },
+      {
+       "type": "choice",
+       "prompt": "In reinforcement learning, who takes the actions?",
+       "choices": [
+        "The label",
+        "The reward",
+        "The agent"
+       ],
+       "correct": 2,
+       "explain": "The agent acts and gets rewards.",
+       "skill": "Trial and reward"
+      },
+      {
+       "type": "choice",
+       "prompt": "What should you try first?",
+       "choices": [
+        "Whatever is newest",
+        "The simplest model that might work",
+        "The biggest model you can find"
+       ],
+       "correct": 1,
+       "explain": "Go bigger only if it does better on the test set.",
+       "skill": "Choosing well, and fairly"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A model can be unfair if its training data was unfair.",
+       "isTrue": true,
+       "explain": "It copies the patterns it sees.",
+       "skill": "Choosing well, and fairly"
+      }
+     ]
+    },
+    {
+     "id": "ai-kinds-build",
+     "title": "Build: a good-day predictor",
+     "kind": "project",
+     "goal": "Collect your own data, train two kinds of models, and find out which to trust.",
+     "needs": [
+      "A computer",
+      "Google Colab",
+      "Facts about 12 of your own days"
+     ],
+     "minutes": 45,
+     "steps": [
+      {
+       "type": "task",
+       "id": "notebook",
+       "title": "Open a new notebook",
+       "text": "On your computer, open Google Colab and choose **New notebook**, like in the neuron build.",
+       "link": {
+        "title": "Open Google Colab",
+        "url": "https://colab.research.google.com"
+       },
+       "check": "You see an empty cell with a play button next to it."
+      },
+      {
+       "type": "task",
+       "id": "sample",
+       "title": "Start with sample data",
+       "text": "Each row is a day: hours of sleep, homework tasks, practice or not, and whether it was a good day. Tap **Copy** here, then paste it into a new cell on your computer. If your phone and Mac use the same Apple Account, copying on one lets you paste on the other. You can also tap **Share** and AirDrop it.",
+       "code": "# hours of sleep, homework tasks, practice today (1 = yes), good day? (1 = yes)\ndays = [\n    [8, 2, 1, 1],\n    [5, 6, 0, 0],\n    [7, 3, 1, 1],\n    [6, 5, 1, 0],\n    [9, 1, 0, 1],\n    [4, 4, 0, 0],\n    [8, 5, 1, 1],\n    [6, 2, 0, 1],\n    [5, 3, 1, 0],\n    [7, 6, 0, 0],\n    [8, 3, 0, 1],\n    [5, 5, 1, 0],\n]\nnames = [\"sleep\", \"homework\", \"practice\"]\n\nX = [row[:3] for row in days]\ny = [row[3] for row in days]\nprint(len(X), \"days loaded\")",
+       "check": "12 days loaded."
+      },
+      {
+       "type": "task",
+       "id": "tree",
+       "title": "Grow a tree",
+       "text": "It finds the questions by itself and prints them. Read it out loud like a flow chart.",
+       "code": "from sklearn.tree import DecisionTreeClassifier, export_text\n\ntree = DecisionTreeClassifier(max_depth=2, random_state=1)\ntree.fit(X, y)\nprint(export_text(tree, feature_names=names))",
+       "check": "You see questions about sleep and homework. class: 1 means a good day."
+      },
+      {
+       "type": "task",
+       "id": "knn",
+       "title": "Ask the neighbors",
+       "text": "Now a second kind of model. Both predict tomorrow: 7 hours of sleep, 4 tasks, practice.",
+       "code": "from sklearn.neighbors import KNeighborsClassifier\n\nknn = KNeighborsClassifier(n_neighbors=3)\nknn.fit(X, y)\n\ntomorrow = [[7, 4, 1]]\nprint(\"Tree says:\", tree.predict(tomorrow)[0])\nprint(\"Neighbors say:\", knn.predict(tomorrow)[0])",
+       "check": "Two predictions, one from each model."
+      },
+      {
+       "type": "task",
+       "id": "score",
+       "title": "Test them fairly",
+       "text": "With only 12 days, we take turns hiding a few and average the results. That's called **cross-validation**.",
+       "code": "from sklearn.model_selection import cross_val_score\n\ntree_scores = cross_val_score(tree, X, y, cv=4)\nknn_scores = cross_val_score(knn, X, y, cv=4)\nprint(\"Tree average:\", tree_scores.mean())\nprint(\"Neighbors average:\", knn_scores.mean())",
+       "check": "Two averages. With this sample, the neighbors do clearly better than the tree."
+      },
+      {
+       "type": "task",
+       "id": "own",
+       "title": "Use your own life",
+       "text": "Replace the rows with 12 real days of yours, or pick your own question. You can change the three features, but keep the last number as the 1 or 0 answer. Update `names` too. Keep it private if you like, since only you can see the notebook.",
+       "check": "Both models run on your own data."
+      },
+      {
+       "type": "task",
+       "id": "doubt",
+       "title": "Be suspicious",
+       "text": "Change just two rows and run everything again. Do the scores jump? With so little data, one odd day can change a lot. That's why real projects collect more.",
+       "check": "You can say how much you trust your model, and why."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai-images",
+   "number": 5,
+   "title": "AI that sees and draws",
+   "subtitle": "Pixels, filters, and pictures made from noise",
+   "color": "orange",
+   "lessons": [
+    {
+     "id": "ai-images-pixels",
+     "title": "Pictures are numbers",
+     "symbol": "square.grid.3x3",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Zoom in",
+       "text": "Zoom far enough into a photo and you see tiny squares called **pixels**. To a computer, each one is just a number.\n\nIn a gray picture, 0 is black and 255 is white.",
+       "image": "images/ai/ai-pixels.png",
+       "alt": "A small grid of gray squares next to the same grid written as numbers from 0 to 255."
+      },
+      {
+       "type": "choice",
+       "prompt": "In a gray picture, which number is the brightest?",
+       "choices": [
+        "0",
+        "255",
+        "128"
+       ],
+       "correct": 1,
+       "explain": "0 is black, 255 is white."
+      },
+      {
+       "type": "read",
+       "title": "Color",
+       "text": "Color pixels use three numbers: how much **red**, **green** and **blue**. Mixing those three makes every color on your screen."
+      },
+      {
+       "type": "number",
+       "prompt": "A color picture is 10 × 10 pixels. How many numbers is that?",
+       "value": 300,
+       "explain": "10 × 10 = 100 pixels, and 100 × 3 = 300.",
+       "hint": "Each pixel needs three numbers."
+      },
+      {
+       "type": "choice",
+       "prompt": "A pixel is red 255, green 0, blue 0. What color is it?",
+       "choices": [
+        "Black",
+        "White",
+        "Bright red"
+       ],
+       "correct": 2,
+       "explain": "Full red and nothing else."
+      },
+      {
+       "type": "read",
+       "title": "A lot of numbers",
+       "text": "A phone photo has millions of pixels. Connecting every pixel to every neuron would need far too many weights. Image AI needs a smarter trick."
+      }
+     ]
+    },
+    {
+     "id": "ai-images-filters",
+     "title": "Sliding filters",
+     "symbol": "viewfinder",
+     "steps": [
+      {
+       "type": "read",
+       "title": "A tiny window",
+       "text": "A **filter** is a small grid of weights, often 3 × 3. It slides across the picture and does multiply and add at each spot.\n\nThis is called a **convolution**.",
+       "image": "images/ai/ai-filter.png",
+       "alt": "A 3 by 3 window sliding over a grid of pixels, producing one number in a new grid."
+      },
+      {
+       "type": "read",
+       "title": "Finding an edge",
+       "text": "Take the filter −1, 0, 1. It compares the left pixel with the right one.\n\nWhere brightness is flat, the result is 0. Where it jumps, the result is big. That's an edge."
+      },
+      {
+       "type": "number",
+       "prompt": "Filter −1, 0, 1 on pixels 10, 10, 10. What is the result?",
+       "value": 0,
+       "explain": "−10 + 0 + 10 = 0. Flat area, no edge.",
+       "hint": "Multiply each pair, then add."
+      },
+      {
+       "type": "number",
+       "prompt": "Filter −1, 0, 1 on pixels 10, 10, 50. What is the result?",
+       "value": 40,
+       "explain": "−10 + 0 + 50 = 40. A big jump means an edge."
+      },
+      {
+       "type": "read",
+       "title": "Same filter everywhere",
+       "text": "The same few weights are used across the whole picture. That saves a huge number of weights, and a cat is found whether it's on the left or the right."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "One filter is used at every spot in the picture.",
+       "isTrue": true,
+       "explain": "It slides, keeping the same weights."
+      },
+      {
+       "type": "video",
+       "title": "Watch: what is a convolution?",
+       "video": "https://www.youtube.com/watch?v=KuXjwB4LzSA",
+       "text": "Look for the part where a small grid blurs or sharpens a picture. The rest goes deeper than you need.",
+       "videoTitle": "But what is a convolution?"
+      }
+     ]
+    },
+    {
+     "id": "ai-images-cnn",
+     "title": "Networks that see",
+     "symbol": "eye",
+     "steps": [
+      {
+       "type": "read",
+       "title": "CNN",
+       "text": "A **convolutional neural network** (CNN) has layers of filters. Nobody designs the filters. Training finds them, with the same loop you know."
+      },
+      {
+       "type": "read",
+       "title": "From lines to faces",
+       "text": "First filters find edges. Next layers combine edges into corners and textures. Later ones respond to parts, like an eye or a wheel."
+      },
+      {
+       "type": "choice",
+       "prompt": "What do the first layers of a CNN usually find?",
+       "choices": [
+        "Whole faces",
+        "File names",
+        "Edges and simple patterns"
+       ],
+       "correct": 2,
+       "explain": "Simple pieces first, then bigger ones."
+      },
+      {
+       "type": "read",
+       "title": "Shrinking",
+       "text": "**Pooling** makes the picture smaller by keeping the strongest number in each little square. Less to compute, and small shifts matter less."
+      },
+      {
+       "type": "number",
+       "prompt": "Max pooling keeps the biggest number. What does it keep from 3, 9, 1, 4?",
+       "value": 9,
+       "explain": "9 is the biggest."
+      },
+      {
+       "type": "choice",
+       "prompt": "Who chooses the numbers inside a CNN's filters?",
+       "choices": [
+        "They're the pixels",
+        "A designer types them in",
+        "Training finds them"
+       ],
+       "correct": 2,
+       "explain": "They're weights, so they're learned."
+      },
+      {
+       "type": "read",
+       "title": "Borrowing a trained network",
+       "text": "Training a big CNN takes huge amounts of data. So people take one that's already trained and retrain only the last part.\n\nThat's **transfer learning**, and it's how Teachable Machine learned from only 100 pictures."
+      }
+     ]
+    },
+    {
+     "id": "ai-images-diffusion",
+     "title": "Drawing from noise",
+     "symbol": "wand.and.stars",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Making, not judging",
+       "text": "So far models gave answers about pictures. **Generative** models make new ones. The most common kind for pictures is called **diffusion**."
+      },
+      {
+       "type": "read",
+       "title": "Step one: ruin a picture",
+       "text": "Take a photo and add a little random static, called **noise**. Repeat until only static is left.\n\nWe know exactly how much noise was added each time.",
+       "image": "images/ai/ai-diffusion.png",
+       "alt": "A simple picture slowly covered in noise from left to right, with an arrow back showing the model removing noise."
+      },
+      {
+       "type": "read",
+       "title": "Step two: learn to undo it",
+       "text": "A network is trained to look at a noisy picture and guess the noise. Remove that, and the picture gets a bit cleaner."
+      },
+      {
+       "type": "read",
+       "title": "Step three: start from nothing",
+       "text": "Now give it **pure noise** and let it clean up, step by step. A brand new picture appears.\n\nYour words guide each step, so \"a red bicycle\" pulls it toward a red bicycle."
+      },
+      {
+       "type": "choice",
+       "prompt": "What does a diffusion model start from when it makes a picture?",
+       "choices": [
+        "Random noise",
+        "A blank white page",
+        "A photo it copies"
+       ],
+       "correct": 0,
+       "explain": "It cleans noise until a picture appears."
+      },
+      {
+       "type": "choice",
+       "prompt": "What is the network trained to guess?",
+       "choices": [
+        "The noise in a picture",
+        "The file size",
+        "The artist's name"
+       ],
+       "correct": 0,
+       "explain": "Take the noise away and the picture gets clearer."
+      },
+      {
+       "type": "video",
+       "title": "Watch: diffusion in short",
+       "video": "https://www.youtube.com/watch?v=NJAzce6M5Ac",
+       "text": "Notice the two directions: adding noise and removing it.",
+       "videoTitle": "Diffusion Explained In 5 Minutes"
+      }
+     ]
+    },
+    {
+     "id": "ai-images-trust",
+     "title": "Can you trust a picture?",
+     "symbol": "exclamationmark.triangle",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Deepfakes",
+       "text": "A **deepfake** is a fake picture, video or voice of a real person, made with AI. Some are jokes. Others are used to lie, bully or steal money."
+      },
+      {
+       "type": "read",
+       "title": "How to check",
+       "text": "Look for the original source. See if trusted places report the same thing. Strange hands or text can be a clue, but good fakes don't have them."
+      },
+      {
+       "type": "choice",
+       "prompt": "A shocking video of a famous person shows up in your feed. What's the best first step?",
+       "choices": [
+        "Find where it came from before sharing",
+        "Share it quickly",
+        "Believe it if it looks real"
+       ],
+       "correct": 0,
+       "explain": "Looking real no longer proves anything."
+      },
+      {
+       "type": "read",
+       "title": "Your rule as a builder",
+       "text": "Don't make fake pictures of real people. Ask before using someone's photo or art, and say when something was made with AI."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "If you can't see any mistakes in a picture, it must be real.",
+       "isTrue": false,
+       "explain": "Good fakes can look perfect. Check the source."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which are responsible choices?",
+       "choices": [
+        "Asking before using a friend's photo",
+        "Making a fake video of a classmate",
+        "Saying a picture was made with AI"
+       ],
+       "answers": [
+        0,
+        2
+       ],
+       "explain": "Be open, and ask first."
+      }
+     ]
+    },
+    {
+     "id": "ai-images-exam",
+     "title": "Exam: AI that sees and draws",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "choice",
+       "prompt": "What is a pixel to a computer?",
+       "choices": [
+        "A tiny photo",
+        "One or more numbers",
+        "A word"
+       ],
+       "correct": 1,
+       "explain": "One number for gray, three for color.",
+       "skill": "Pictures are numbers"
+      },
+      {
+       "type": "number",
+       "prompt": "A color picture is 20 × 10 pixels. How many numbers is that?",
+       "value": 600,
+       "explain": "200 pixels × 3 = 600.",
+       "skill": "Pictures are numbers"
+      },
+      {
+       "type": "number",
+       "prompt": "Filter −1, 0, 1 on pixels 20, 30, 100. What is the result?",
+       "value": 80,
+       "explain": "−20 + 0 + 100 = 80.",
+       "skill": "Sliding filters"
+      },
+      {
+       "type": "choice",
+       "prompt": "Why use one small filter across the whole picture?",
+       "choices": [
+        "Far fewer weights, and it works anywhere in the picture",
+        "It removes the labels",
+        "It makes the photo prettier"
+       ],
+       "correct": 0,
+       "explain": "The same few weights are reused everywhere.",
+       "skill": "Sliding filters"
+      },
+      {
+       "type": "choice",
+       "prompt": "In a CNN, what do later layers respond to?",
+       "choices": [
+        "Only single pixels",
+        "Only colors",
+        "Bigger parts, like eyes or wheels"
+       ],
+       "correct": 2,
+       "explain": "Simple first, complex later.",
+       "skill": "Networks that see"
+      },
+      {
+       "type": "number",
+       "prompt": "Max pooling on 7, 2, 5, 6 keeps which number?",
+       "value": 7,
+       "explain": "It keeps the biggest.",
+       "skill": "Networks that see"
+      },
+      {
+       "type": "choice",
+       "prompt": "Reusing a network that was trained on something else is called…",
+       "choices": [
+        "Transfer learning",
+        "Overfitting",
+        "Clustering"
+       ],
+       "correct": 0,
+       "explain": "You transfer what it already learned.",
+       "skill": "Networks that see"
+      },
+      {
+       "type": "choice",
+       "prompt": "How does a diffusion model make a picture?",
+       "choices": [
+        "It searches the internet",
+        "It glues photos together",
+        "It removes noise step by step"
+       ],
+       "correct": 2,
+       "explain": "It starts with noise and cleans it up.",
+       "skill": "Drawing from noise"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Diffusion models practice by looking at pictures with noise added.",
+       "isTrue": true,
+       "explain": "They learn to guess that noise.",
+       "skill": "Drawing from noise"
+      },
+      {
+       "type": "choice",
+       "prompt": "What tells you most about whether a picture is real?",
+       "choices": [
+        "Where it came from",
+        "How sharp it is",
+        "How many likes it has"
+       ],
+       "correct": 0,
+       "explain": "Check the source.",
+       "skill": "Can you trust a picture?"
+      }
+     ]
+    },
+    {
+     "id": "ai-images-build",
+     "title": "Build: teach a network to see",
+     "kind": "project",
+     "goal": "Make your own edge finder, then train a CNN and beat your last digit reader.",
+     "needs": [
+      "A computer",
+      "Google Colab"
+     ],
+     "minutes": 50,
+     "steps": [
+      {
+       "type": "task",
+       "id": "notebook",
+       "title": "Open a new notebook",
+       "text": "On your computer, open Google Colab and choose **New notebook**, like in the neuron build.",
+       "link": {
+        "title": "Open Google Colab",
+        "url": "https://colab.research.google.com"
+       },
+       "check": "You see an empty cell with a play button next to it."
+      },
+      {
+       "type": "task",
+       "id": "photo",
+       "title": "Load a photo",
+       "text": "This opens a sample photo and turns it gray. Tap **Copy** here, then paste it into a new cell on your computer. If your phone and Mac use the same Apple Account, copying on one lets you paste on the other. You can also tap **Share** and AirDrop it.",
+       "code": "import numpy as np\nimport matplotlib.pyplot as plt\nfrom sklearn.datasets import load_sample_image\n\nphoto = load_sample_image(\"china.jpg\").mean(axis=2)\nprint(\"Size:\", photo.shape)\nplt.imshow(photo, cmap=\"gray\")\nplt.show()",
+       "check": "A gray photo of a temple, and Size: (427, 640)."
+      },
+      {
+       "type": "task",
+       "id": "edges",
+       "title": "Slide a filter over it",
+       "text": "The filter compares each pixel with the 8 around it. Flat areas go black and edges light up.",
+       "code": "from scipy.signal import convolve2d\n\nedge_filter = np.array([\n    [-1, -1, -1],\n    [-1,  8, -1],\n    [-1, -1, -1],\n])\n\nedges = convolve2d(photo, edge_filter, mode=\"same\")\nplt.imshow(np.abs(edges), cmap=\"gray\", vmax=150)\nplt.show()",
+       "check": "You see glowing outlines on black."
+      },
+      {
+       "type": "task",
+       "id": "play",
+       "title": "Change the filter",
+       "text": "Try all nine numbers as 1/9. That averages the neighbors. Then make up your own. For the 1/9 filter, change `vmax=150` to `vmax=255`.",
+       "check": "The 1/9 filter blurs the photo. You found one more filter you like."
+      },
+      {
+       "type": "task",
+       "id": "digits",
+       "title": "Get the digits ready",
+       "text": "Now PyTorch, a tool real AI teams use. A **tensor** is just a grid of numbers.",
+       "code": "import torch\nfrom torch import nn\nfrom sklearn.datasets import load_digits\nfrom sklearn.model_selection import train_test_split\n\ndigits = load_digits()\nX = torch.tensor(digits.images / 16, dtype=torch.float32).unsqueeze(1)\ny = torch.tensor(digits.target)\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=1)\nprint(X_train.shape)",
+       "check": "torch.Size([1437, 1, 8, 8]): 1,437 pictures, 1 gray channel, 8 by 8."
+      },
+      {
+       "type": "task",
+       "id": "cnn",
+       "title": "Build the CNN",
+       "text": "Read each line and match it to the lessons: filters, ReLU, pooling, then ten outputs, one per digit.",
+       "code": "torch.manual_seed(1)\n\ncnn = nn.Sequential(\n    nn.Conv2d(1, 16, 3, padding=1),  # 16 small filters\n    nn.ReLU(),\n    nn.MaxPool2d(2),                 # shrink 8x8 to 4x4\n    nn.Flatten(),\n    nn.Linear(16 * 4 * 4, 10),       # one score per digit\n)\nprint(cnn)",
+       "check": "A list of the layers is printed."
+      },
+      {
+       "type": "task",
+       "id": "train",
+       "title": "Train it",
+       "text": "Find the four parts of the training loop: guess, loss, backward, update.",
+       "code": "loss_function = nn.CrossEntropyLoss()\noptimizer = torch.optim.Adam(cnn.parameters(), lr=0.01)\n\nfor epoch in range(60):\n    scores = cnn(X_train)\n    loss = loss_function(scores, y_train)\n    optimizer.zero_grad()\n    loss.backward()\n    optimizer.step()\n    if epoch % 10 == 0:\n        print(\"Epoch\", epoch, \"loss\", round(loss.item(), 3))\n\nright = (cnn(X_test).argmax(dim=1) == y_test).float().mean()\nprint(\"Test score:\", round(right.item(), 3))",
+       "check": "The loss falls, and the test score ends around 0.98."
+      },
+      {
+       "type": "task",
+       "id": "compare",
+       "title": "Compare honestly",
+       "text": "Change 16 filters to 4 in both places it appears, then to 32. Run the last two cells again each time and write the scores down.",
+       "check": "You have three scores and can say which size you'd pick."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai-language",
+   "number": 6,
+   "title": "How chatbots work",
+   "subtitle": "From guessing the next word to ChatGPT and Claude",
+   "color": "pink",
+   "lessons": [
+    {
+     "id": "ai-language-next",
+     "title": "Guess the next word",
+     "symbol": "text.cursor",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Finish the sentence",
+       "text": "\"Peanut butter and ___.\" You thought of a word right away, because you've heard it many times.\n\nThat's the main trick behind chatbots."
+      },
+      {
+       "type": "read",
+       "title": "Language model",
+       "text": "A **language model** predicts what text comes next. It gives every possible next piece a chance, like 70% for one word and 5% for another."
+      },
+      {
+       "type": "read",
+       "title": "One piece at a time",
+       "text": "To write a long answer, it picks the next piece, adds it to the text, and predicts again. Over and over."
+      },
+      {
+       "type": "choice",
+       "prompt": "How does a chatbot write a paragraph?",
+       "choices": [
+        "By copying a web page",
+        "All at once",
+        "One small piece at a time"
+       ],
+       "correct": 2,
+       "explain": "Predict, add, repeat."
+      },
+      {
+       "type": "read",
+       "title": "LLM",
+       "text": "**LLM** means **large language model**: a language model with billions of parameters, trained on an enormous amount of text."
+      },
+      {
+       "type": "blank",
+       "prompt": "LLM stands for large language ___.",
+       "accept": [
+        "model",
+        "models"
+       ],
+       "explain": "Large, because of its parameters and its training text."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A language model gives each possible next piece a chance.",
+       "isTrue": true,
+       "explain": "Then one is picked, usually a likely one."
+      },
+      {
+       "type": "video",
+       "title": "Watch: LLMs, briefly",
+       "video": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+       "text": "A great short overview by 3Blue1Brown. You'll learn each part in this course, so just enjoy it.",
+       "videoTitle": "Large Language Models explained briefly"
+      }
+     ]
+    },
+    {
+     "id": "ai-language-tokens",
+     "title": "Tokens",
+     "symbol": "scissors",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Cutting text up",
+       "text": "Models don't read letters or whole sentences. Text is cut into pieces called **tokens**. A token can be a word, part of a word, or a punctuation mark.",
+       "image": "images/ai/ai-tokens.png",
+       "alt": "The sentence I love basketball! cut into tokens: I, love, basket, ball, exclamation mark. Each has an ID number."
+      },
+      {
+       "type": "read",
+       "title": "Then into numbers",
+       "text": "Every token has an ID number. The model only ever sees those numbers."
+      },
+      {
+       "type": "number",
+       "prompt": "Using the picture's cuts, how many tokens is \"I love basketball!\"?",
+       "value": 5,
+       "explain": "I, love, basket, ball and !",
+       "image": "images/ai/ai-tokens.png",
+       "alt": "The sentence cut into five tokens."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "One token is always one whole word.",
+       "isTrue": false,
+       "explain": "Long or rare words are often split into several tokens."
+      },
+      {
+       "type": "read",
+       "title": "Why it matters",
+       "text": "This explains some odd mistakes. A model may miscount the letters in a word, because it sees tokens and not letters.\n\nPaid AI services also usually charge by the token."
+      },
+      {
+       "type": "choice",
+       "prompt": "Why might a chatbot miscount the letter r in a word?",
+       "choices": [
+        "It sees tokens, not single letters",
+        "It's joking",
+        "It can't read r"
+       ],
+       "correct": 0,
+       "explain": "The letters are hidden inside the tokens."
+      }
+     ]
+    },
+    {
+     "id": "ai-language-embed",
+     "title": "Meaning as a map",
+     "symbol": "map",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Words on a map",
+       "text": "Each token is turned into a long list of numbers called an **embedding**. Think of it as a location on a map of meanings.",
+       "image": "images/ai/ai-embed.png",
+       "alt": "A map with cat, dog and rabbit close together, car and bus close together, and pizza and pasta close together."
+      },
+      {
+       "type": "read",
+       "title": "Close means similar",
+       "text": "\"Cat\" and \"dog\" land near each other. \"Cat\" and \"bus\" are far apart.\n\nNobody drew the map. Training placed the words, based on how they're used."
+      },
+      {
+       "type": "choice",
+       "prompt": "Which pair would be closest on the map?",
+       "choices": [
+        "Happy and bicycle",
+        "Glad and volcano",
+        "Happy and glad"
+       ],
+       "correct": 2,
+       "explain": "They're used in similar ways."
+      },
+      {
+       "type": "choice",
+       "prompt": "What is an embedding?",
+       "choices": [
+        "A dictionary page",
+        "A list of numbers that stands for meaning",
+        "A picture of a word"
+       ],
+       "correct": 1,
+       "explain": "Like a location on a map with hundreds of directions."
+      },
+      {
+       "type": "read",
+       "title": "Useful on its own",
+       "text": "Embeddings let you search by meaning. A search for \"how to fix a flat\" can find \"changing a tire\", even with no words in common."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Search with embeddings can find text that uses different words.",
+       "isTrue": true,
+       "explain": "It compares meaning, not spelling."
+      }
+     ]
+    },
+    {
+     "id": "ai-language-attention",
+     "title": "Paying attention",
+     "symbol": "eye.circle",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Which \"it\"?",
+       "text": "\"The trophy didn't fit in the suitcase because **it** was too big.\"\n\nYou know \"it\" is the trophy. A model has to work that out from the other words."
+      },
+      {
+       "type": "choice",
+       "prompt": "\"The trophy didn't fit in the suitcase because it was too small.\" What is \"it\" now?",
+       "choices": [
+        "The suitcase",
+        "The trophy"
+       ],
+       "correct": 0,
+       "explain": "One word changed the meaning. That's why context matters."
+      },
+      {
+       "type": "read",
+       "title": "Attention",
+       "text": "**Attention** lets every token look at the other tokens and decide which ones matter to it. Then it mixes in information from those.",
+       "image": "images/ai/ai-attention.png",
+       "alt": "The sentence with lines from the word it to other words. The thickest line goes to trophy."
+      },
+      {
+       "type": "choice",
+       "prompt": "What does attention do?",
+       "choices": [
+        "Deletes short words",
+        "Lets each word use the other words that matter",
+        "Makes the text louder"
+       ],
+       "correct": 1,
+       "explain": "Each token gathers context."
+      },
+      {
+       "type": "read",
+       "title": "The transformer",
+       "text": "A network built from many attention layers is a **transformer**. It was introduced in 2017, and it's the T in ChatGPT."
+      },
+      {
+       "type": "blank",
+       "prompt": "The network design behind modern chatbots is the ___.",
+       "accept": [
+        "transformer",
+        "transformers"
+       ],
+       "explain": "GPT stands for generative pre-trained transformer."
+      },
+      {
+       "type": "video",
+       "title": "Go deeper: attention",
+       "video": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+       "text": "Optional and harder. Watch the start, and come back in a few months for the rest.",
+       "videoTitle": "Attention in transformers, step-by-step"
+      }
+     ]
+    },
+    {
+     "id": "ai-language-train",
+     "title": "Making a chatbot",
+     "symbol": "books.vertical",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Stage 1: read a lot",
+       "text": "In **pretraining**, the model reads a huge amount of text and practices guessing the next token. The label is simply the next token, so nobody has to label anything by hand."
+      },
+      {
+       "type": "read",
+       "title": "Stage 2: learn to help",
+       "text": "After that it can continue text, but it isn't helpful yet. In **fine-tuning**, it trains on examples of good answers."
+      },
+      {
+       "type": "read",
+       "title": "Stage 3: feedback",
+       "text": "People compare answers and say which is better. Those choices become rewards, like in reinforcement learning."
+      },
+      {
+       "type": "choice",
+       "prompt": "What does pretraining teach?",
+       "choices": [
+        "Good manners",
+        "Predicting the next token",
+        "How to use a mouse"
+       ],
+       "correct": 1,
+       "explain": "It learns language and many facts along the way."
+      },
+      {
+       "type": "choice",
+       "prompt": "What turns a text predictor into a helpful assistant?",
+       "choices": [
+        "Fine-tuning and feedback",
+        "Deleting its data",
+        "A faster computer"
+       ],
+       "correct": 0,
+       "explain": "Examples of good answers, plus ratings from people."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "In pretraining, people label every sentence by hand.",
+       "isTrue": false,
+       "explain": "The next word in the text is the label."
+      }
+     ]
+    },
+    {
+     "id": "ai-language-wrong",
+     "title": "Why chatbots make things up",
+     "symbol": "exclamationmark.bubble",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Likely isn't the same as true",
+       "text": "A language model writes what's **likely** to come next. Usually that's true. Sometimes it's false but sounds perfect.\n\nThat's called a **hallucination**."
+      },
+      {
+       "type": "choice",
+       "prompt": "A chatbot gives you a quote with a source that doesn't exist. What is that?",
+       "choices": [
+        "An epoch",
+        "A hallucination",
+        "A token"
+       ],
+       "correct": 1,
+       "explain": "It sounded likely, but it was invented."
+      },
+      {
+       "type": "choice",
+       "prompt": "When should you double-check a chatbot?",
+       "choices": [
+        "Only when it says it's unsure",
+        "Whenever being wrong would matter",
+        "Never"
+       ],
+       "correct": 1,
+       "explain": "It can sound sure and still be wrong."
+      },
+      {
+       "type": "read",
+       "title": "Temperature",
+       "text": "**Temperature** is a setting for how adventurous it is. Low picks the most likely tokens, so answers are steady. High takes more chances, so answers are more varied."
+      },
+      {
+       "type": "choice",
+       "prompt": "You want the steadiest, most repeatable answer. Which temperature?",
+       "choices": [
+        "Low",
+        "High"
+       ],
+       "correct": 0,
+       "explain": "Low sticks to the most likely tokens."
+      },
+      {
+       "type": "read",
+       "title": "Memory",
+       "text": "A model can only look at a limited amount of text at once, called its **context window**. In a very long chat, early parts may drop out."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A chatbot that sounds confident is always right.",
+       "isTrue": false,
+       "explain": "It's good at sounding right. Check what matters."
+      }
+     ]
+    },
+    {
+     "id": "ai-language-prompt",
+     "title": "Asking well",
+     "symbol": "text.bubble",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Prompts",
+       "text": "What you type is called a **prompt**. The model only knows what you tell it, so clear prompts get better answers."
+      },
+      {
+       "type": "read",
+       "title": "Four things to include",
+       "text": "**Role:** who should it be?\n**Task:** what do you want?\n**Context:** what should it know?\n**Format:** what should the answer look like?"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which prompt will work best?",
+       "choices": [
+        "\"momentum\"",
+        "\"Explain momentum to a high-school student in 3 short steps, with one example.\"",
+        "\"Tell me stuff about physics\""
+       ],
+       "correct": 1,
+       "explain": "It gives the task, the audience and the format."
+      },
+      {
+       "type": "read",
+       "title": "Show an example",
+       "text": "Giving one or two examples of the answer you want often works better than a long description."
+      },
+      {
+       "type": "choice",
+       "prompt": "You want ten flashcards in a certain style. What helps most?",
+       "choices": [
+        "Asking twice",
+        "Writing in capital letters",
+        "Showing it one finished flashcard"
+       ],
+       "correct": 2,
+       "explain": "An example shows exactly what you mean."
+      },
+      {
+       "type": "read",
+       "title": "System prompts",
+       "text": "Builders give the model hidden instructions first, called a **system prompt**. For example: \"You are a patient tutor. Give hints, not answers.\"\n\nYou'll write one in your build."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Private information, like passwords, is fine to put in a prompt.",
+       "isTrue": false,
+       "explain": "Never share passwords or private details with a chatbot."
+      }
+     ]
+    },
+    {
+     "id": "ai-language-exam",
+     "title": "Exam: How chatbots work",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "choice",
+       "prompt": "What does a language model do at its core?",
+       "choices": [
+        "Looks up answers in a book",
+        "Predicts what text comes next",
+        "Draws letters"
+       ],
+       "correct": 1,
+       "explain": "One piece at a time.",
+       "skill": "Guess the next word"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A long word can be split into several tokens.",
+       "isTrue": true,
+       "explain": "Tokens can be parts of words.",
+       "skill": "Tokens"
+      },
+      {
+       "type": "choice",
+       "prompt": "Two words have embeddings that are close together. What does that suggest?",
+       "choices": [
+        "They rhyme",
+        "They have the same number of letters",
+        "They're used in similar ways"
+       ],
+       "correct": 2,
+       "explain": "Close on the map means similar in use.",
+       "skill": "Meaning as a map"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does attention help with?",
+       "choices": [
+        "Choosing a font",
+        "Saving battery",
+        "Working out which other words matter"
+       ],
+       "correct": 2,
+       "explain": "Like finding what \"it\" refers to.",
+       "skill": "Paying attention"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does the T in ChatGPT stand for?",
+       "choices": [
+        "Temperature",
+        "Transformer",
+        "Token"
+       ],
+       "correct": 1,
+       "explain": "Generative pre-trained transformer.",
+       "skill": "Paying attention"
+      },
+      {
+       "type": "choice",
+       "prompt": "Which comes first?",
+       "choices": [
+        "Fine-tuning",
+        "Pretraining",
+        "Feedback from people"
+       ],
+       "correct": 1,
+       "explain": "Read a lot first, then learn to help.",
+       "skill": "Making a chatbot"
+      },
+      {
+       "type": "choice",
+       "prompt": "Why do hallucinations happen?",
+       "choices": [
+        "It wants to trick you",
+        "It writes what's likely, which isn't always true",
+        "The screen is broken"
+       ],
+       "correct": 1,
+       "explain": "Likely and true aren't the same.",
+       "skill": "Why chatbots make things up"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does a high temperature do?",
+       "choices": [
+        "Makes answers always true",
+        "Makes the text longer",
+        "Makes answers more varied"
+       ],
+       "correct": 2,
+       "explain": "It takes more chances.",
+       "skill": "Why chatbots make things up"
+      },
+      {
+       "type": "multi",
+       "prompt": "Which belong in a good prompt?",
+       "choices": [
+        "The task",
+        "Your password",
+        "The format you want"
+       ],
+       "answers": [
+        0,
+        2
+       ],
+       "explain": "Say what you want and how it should look.",
+       "skill": "Asking well"
+      },
+      {
+       "type": "choice",
+       "prompt": "What is a system prompt?",
+       "choices": [
+        "Instructions a builder gives the model first",
+        "An error",
+        "The last message"
+       ],
+       "correct": 0,
+       "explain": "It sets how the assistant should behave.",
+       "skill": "Asking well"
+      }
+     ]
+    },
+    {
+     "id": "ai-language-build",
+     "title": "Build: your own chatbot",
+     "kind": "project",
+     "goal": "Write a tiny text generator from scratch, then run a real language model and give it a personality.",
+     "needs": [
+      "A computer",
+      "Google Colab",
+      "About 1 GB of data for Colab to download (not on your phone)"
+     ],
+     "minutes": 50,
+     "steps": [
+      {
+       "type": "task",
+       "id": "notebook",
+       "title": "Open a new notebook",
+       "text": "On your computer, open Google Colab and choose **New notebook**, like in the neuron build.",
+       "link": {
+        "title": "Open Google Colab",
+        "url": "https://colab.research.google.com"
+       },
+       "check": "You see an empty cell with a play button next to it."
+      },
+      {
+       "type": "task",
+       "id": "learn",
+       "title": "Learn which word follows which",
+       "text": "This is a language model in its simplest form: for each word, remember every word that came after it. Tap **Copy** here, then paste it into a new cell on your computer. If your phone and Mac use the same Apple Account, copying on one lets you paste on the other. You can also tap **Share** and AirDrop it.",
+       "code": "import random\n\ntext = \"\"\"\nthe cat sat on the mat . the dog sat on the rug .\nthe cat saw the dog and the dog saw the cat .\nthe cat ran to the mat and the dog ran to the rug .\n\"\"\"\nwords = text.split()\n\nnext_words = {}\nfor now, after in zip(words, words[1:]):\n    next_words.setdefault(now, []).append(after)\n\nprint(\"After 'the':\", next_words[\"the\"])",
+       "check": "A list of words that followed \"the\"."
+      },
+      {
+       "type": "task",
+       "id": "write",
+       "title": "Make it write",
+       "text": "It picks a random next word from the list, again and again.",
+       "code": "def write(start, length=15):\n    word = start\n    result = [word]\n    for i in range(length):\n        if word not in next_words:\n            break\n        word = random.choice(next_words[word])\n        result.append(word)\n    return \" \".join(result)\n\nfor i in range(3):\n    print(write(\"the\"))",
+       "check": "Three silly sentences that almost make sense."
+      },
+      {
+       "type": "task",
+       "id": "text",
+       "title": "Feed it your own text",
+       "text": "Replace the text with something longer, like a story you wrote. Put a space before each period. Run both cells again.",
+       "check": "It writes in the style of your text."
+      },
+      {
+       "type": "task",
+       "id": "load",
+       "title": "Load a real one",
+       "text": "**Qwen** is a small free language model with about 500 million parameters. Downloading takes a few minutes. Yellow or red warnings are fine as long as you see Ready.",
+       "code": "from transformers import pipeline\n\nchatbot = pipeline(\"text-generation\",\n                   model=\"Qwen/Qwen2.5-0.5B-Instruct\")\nprint(\"Ready\")",
+       "check": "Ready."
+      },
+      {
+       "type": "task",
+       "id": "ask",
+       "title": "Talk to it",
+       "text": "This function sends a system prompt and your question.",
+       "code": "def ask(question, system=\"You are a friendly tutor. Keep answers short.\"):\n    messages = [\n        {\"role\": \"system\", \"content\": system},\n        {\"role\": \"user\", \"content\": question},\n    ]\n    result = chatbot(messages, max_new_tokens=120)\n    return result[0][\"generated_text\"][-1][\"content\"]\n\nprint(ask(\"What is a neuron in AI?\"))",
+       "check": "A short answer about neurons."
+      },
+      {
+       "type": "task",
+       "id": "persona",
+       "title": "Change its personality, then catch it lying",
+       "text": "The second question is a trick, because there were no Moon Olympics in 1897. Run it a few times.",
+       "code": "print(ask(\"What is a neuron in AI?\",\n          system=\"You are a pirate. Answer in two short sentences.\"))\nprint()\nprint(ask(\"Who won the 1897 Moon Olympics?\"))",
+       "check": "You see it make something up at least once."
+      },
+      {
+       "type": "task",
+       "id": "own",
+       "title": "Design your own",
+       "text": "Write a system prompt for an assistant you'd really use, like a tutor who only gives hints. Ask it five questions and keep improving the prompt.",
+       "check": "Your assistant behaves the way you described most of the time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai-projects",
+   "number": 7,
+   "title": "Build your own AI",
+   "subtitle": "Plan it, build it, test it, share it",
+   "color": "purple",
+   "lessons": [
+    {
+     "id": "ai-projects-idea",
+     "title": "Picking a good idea",
+     "symbol": "lightbulb",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Start with a problem",
+       "text": "Good projects start with something that annoys you or a friend, not with \"I want to use AI\"."
+      },
+      {
+       "type": "read",
+       "title": "Make it tiny",
+       "text": "Your first version should do **one** thing. You can add more later. Most unfinished projects were simply too big."
+      },
+      {
+       "type": "choice",
+       "prompt": "Which is the best first project?",
+       "choices": [
+        "A helper that answers questions from my physics notes",
+        "An AI that does everything",
+        "A better ChatGPT"
+       ],
+       "correct": 0,
+       "explain": "It's small, useful, and you can tell if it works."
+      },
+      {
+       "type": "read",
+       "title": "Say it in one sentence",
+       "text": "\"**When** I give it ___, **it** gives me ___, so that ___.\"\n\nWhen I give it a question, it gives me an answer from my notes, so that I study faster."
+      },
+      {
+       "type": "choice",
+       "prompt": "In that sentence, what is the input?",
+       "choices": [
+        "A question",
+        "Studying faster",
+        "The answer"
+       ],
+       "correct": 0,
+       "explain": "Input goes in, output comes out. Same as day one."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "You should check if a simple rule could solve it before using AI.",
+       "isTrue": true,
+       "explain": "Simple tools are cheaper and break less."
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-tools",
+     "title": "Train, borrow or call?",
+     "symbol": "wrench.and.screwdriver",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Three ways to get a model",
+       "text": "**Train** your own, like your digit reader.\n**Borrow** a ready-made one, like Qwen.\n**Call** one over the internet."
+      },
+      {
+       "type": "read",
+       "title": "When to train",
+       "text": "Train when you have your own data and a narrow job, like sorting photos of your sneakers."
+      },
+      {
+       "type": "read",
+       "title": "When to borrow",
+       "text": "Websites like **Hugging Face** share many trained models for free. Always check what a model's license lets you do."
+      },
+      {
+       "type": "read",
+       "title": "When to call",
+       "text": "An **API** is a way for your code to talk to another company's service. The strongest models are used this way. It usually costs a little per use, so ask a parent before paying for anything."
+      },
+      {
+       "type": "choice",
+       "prompt": "You need to summarize long articles. What makes the least sense?",
+       "choices": [
+        "Borrowing a free model",
+        "Training a giant language model yourself",
+        "Calling one through an API"
+       ],
+       "correct": 1,
+       "explain": "That takes huge amounts of data and money."
+      },
+      {
+       "type": "read",
+       "title": "Keep keys secret",
+       "text": "An **API key** works like a password that spends money. Never put it in code you share."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "It's fine to post your API key on GitHub.",
+       "isTrue": false,
+       "explain": "Anyone could use it, and you'd pay."
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-rag",
+     "title": "Giving it your notes",
+     "symbol": "doc.text.magnifyingglass",
+     "steps": [
+      {
+       "type": "read",
+       "title": "It hasn't read your notes",
+       "text": "A language model doesn't know what's in your notebook. If you ask, it may invent something."
+      },
+      {
+       "type": "read",
+       "title": "Open-book test",
+       "text": "The fix is to find the right notes first, then hand them over with the question.\n\nThis is called **RAG**: retrieval-augmented generation. Retrieval means finding.",
+       "image": "images/ai/ai-rag.png",
+       "alt": "Question goes to search in notes, the best notes and the question go to the language model, which gives an answer."
+      },
+      {
+       "type": "choice",
+       "prompt": "What happens first in RAG?",
+       "choices": [
+        "Write the answer",
+        "Train a new model",
+        "Find the notes that match the question"
+       ],
+       "correct": 2,
+       "explain": "Find, then answer."
+      },
+      {
+       "type": "choice",
+       "prompt": "Why does RAG lead to fewer made-up answers?",
+       "choices": [
+        "It turns off the internet",
+        "It makes the model bigger",
+        "The model can use real text in front of it"
+       ],
+       "correct": 2,
+       "explain": "It's an open-book test instead of guessing from memory."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "RAG means training the model again on your notes.",
+       "isTrue": false,
+       "explain": "The model stays the same. You only add text to the prompt."
+      },
+      {
+       "type": "video",
+       "title": "Watch: RAG explained",
+       "video": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+       "text": "Listen for the two problems it fixes: old information and no sources.",
+       "videoTitle": "What is Retrieval-Augmented Generation?"
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-agents",
+     "title": "AI that takes action",
+     "symbol": "bolt.badge.clock",
+     "steps": [
+      {
+       "type": "read",
+       "title": "From talking to doing",
+       "text": "An **AI agent** is a language model that can use **tools**, like searching, running code or reading a calendar."
+      },
+      {
+       "type": "read",
+       "title": "The loop",
+       "text": "1. Think about the goal.\n2. Use a tool.\n3. Look at the result.\n4. Repeat until it's done."
+      },
+      {
+       "type": "choice",
+       "prompt": "What makes something an agent and not just a chatbot?",
+       "choices": [
+        "It types faster",
+        "It has a face",
+        "It can use tools to do things"
+       ],
+       "correct": 2,
+       "explain": "Tools let it act."
+      },
+      {
+       "type": "read",
+       "title": "More power, more care",
+       "text": "An agent can make mistakes that matter, like deleting a file. Give it only the tools it needs, and have it ask before anything you can't undo."
+      },
+      {
+       "type": "choice",
+       "prompt": "An agent can send emails for you. What's a sensible rule?",
+       "choices": [
+        "It must ask me before sending",
+        "It can send anything",
+        "It needs my bank password"
+       ],
+       "correct": 0,
+       "explain": "Keep a person in charge of things you can't undo."
+      },
+      {
+       "type": "video",
+       "title": "Watch: AI agents",
+       "video": "https://www.youtube.com/watch?v=F8NKVhkZZWI",
+       "text": "Notice how an agent mixes a model with other parts.",
+       "videoTitle": "What are AI Agents?"
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-test",
+     "title": "Does it really work?",
+     "symbol": "checklist",
+     "steps": [
+      {
+       "type": "read",
+       "title": "\"It looked good\" isn't a test",
+       "text": "Trying one question proves nothing. Write a list of test questions with the answers you expect, **before** you improve anything."
+      },
+      {
+       "type": "read",
+       "title": "Include tricky ones",
+       "text": "Add questions it should refuse, empty questions, and spelling mistakes. Real people will do all of that."
+      },
+      {
+       "type": "multi",
+       "prompt": "Which belong in a good test list for a notes helper?",
+       "choices": [
+        "A question the notes answer",
+        "A question the notes don't cover",
+        "Only questions you know it gets right"
+       ],
+       "answers": [
+        0,
+        1
+       ],
+       "explain": "Easy wins don't teach you anything."
+      },
+      {
+       "type": "read",
+       "title": "Change one thing",
+       "text": "Run the list, change **one** thing, run it again. If you change three things, you won't know which one helped."
+      },
+      {
+       "type": "number",
+       "prompt": "Your helper gets 16 of 20 test questions right. What percent is that?",
+       "value": 80,
+       "explain": "16 ÷ 20 = 0.8 = 80%.",
+       "unit": "%"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "You should write the test questions before improving your project.",
+       "isTrue": true,
+       "explain": "Then you can measure if a change helped."
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-share",
+     "title": "Sharing it safely",
+     "symbol": "square.and.arrow.up",
+     "steps": [
+      {
+       "type": "read",
+       "title": "Before you share",
+       "text": "Ask yourself:\n\nWho could this hurt if it's wrong?\nDoes it use anyone's private data?\nDo people know they're talking to an AI?"
+      },
+      {
+       "type": "choice",
+       "prompt": "Your app helps classmates study. What should it tell them?",
+       "choices": [
+        "That it's AI and can be wrong",
+        "That it's always right",
+        "Nothing"
+       ],
+       "correct": 0,
+       "explain": "People should know when to double-check."
+      },
+      {
+       "type": "read",
+       "title": "Write a README",
+       "text": "A **README** is a short page that explains your project: what it does, how to run it, how well it works, and what it can't do."
+      },
+      {
+       "type": "multi",
+       "prompt": "What belongs in a README?",
+       "choices": [
+        "What it can't do",
+        "How well it works",
+        "Your API key"
+       ],
+       "answers": [
+        0,
+        1
+       ],
+       "explain": "Be honest about the limits, and never share keys."
+      },
+      {
+       "type": "read",
+       "title": "Schoolwork",
+       "text": "Know your school's rules on AI. Building a tutor that helps you understand is great. Handing in AI work as your own isn't."
+      },
+      {
+       "type": "truefalse",
+       "prompt": "Being honest about what your project can't do makes it better.",
+       "isTrue": true,
+       "explain": "People trust it more and use it correctly."
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-exam",
+     "title": "Final exam",
+     "kind": "quiz",
+     "pass": 70,
+     "steps": [
+      {
+       "type": "choice",
+       "prompt": "What makes a good first project?",
+       "choices": [
+        "It uses the newest model",
+        "It does one small, useful thing",
+        "It has ten features"
+       ],
+       "correct": 1,
+       "explain": "Small gets finished.",
+       "skill": "Picking a good idea"
+      },
+      {
+       "type": "choice",
+       "prompt": "What is an API?",
+       "choices": [
+        "A test set",
+        "A kind of neuron",
+        "A way for your code to use another service"
+       ],
+       "correct": 2,
+       "explain": "Your code sends a request and gets an answer.",
+       "skill": "Train, borrow or call?"
+      },
+      {
+       "type": "choice",
+       "prompt": "How should you treat an API key?",
+       "choices": [
+        "Like a password",
+        "Like a file name",
+        "Like a username you share"
+       ],
+       "correct": 0,
+       "explain": "It can spend money.",
+       "skill": "Train, borrow or call?"
+      },
+      {
+       "type": "choice",
+       "prompt": "Put RAG in order.",
+       "choices": [
+        "Train, answer, find notes",
+        "Find notes, add them to the prompt, answer",
+        "Answer, find notes, train"
+       ],
+       "correct": 1,
+       "explain": "It's an open-book test.",
+       "skill": "Giving it your notes"
+      },
+      {
+       "type": "choice",
+       "prompt": "What does an agent do after using a tool?",
+       "choices": [
+        "Forgets the goal",
+        "Looks at the result and decides what's next",
+        "Always stops"
+       ],
+       "correct": 1,
+       "explain": "Think, act, look, repeat.",
+       "skill": "AI that takes action"
+      },
+      {
+       "type": "choice",
+       "prompt": "Your score went from 70% to 85% after one change. Why can you trust that the change helped?",
+       "choices": [
+        "You changed everything",
+        "You felt good about it",
+        "You used the same tests and changed one thing"
+       ],
+       "correct": 2,
+       "explain": "One change, same test.",
+       "skill": "Does it really work?"
+      },
+      {
+       "type": "multi",
+       "prompt": "What should you check before sharing?",
+       "choices": [
+        "Who it could hurt if it's wrong",
+        "Whether it uses private data",
+        "Whether it has the most features"
+       ],
+       "answers": [
+        0,
+        1
+       ],
+       "explain": "Safety and privacy come first.",
+       "skill": "Sharing it safely"
+      },
+      {
+       "type": "choice",
+       "prompt": "Think back: how does every neural network learn?",
+       "choices": [
+        "Guess, measure the error, nudge the weights, repeat",
+        "Read the rules once",
+        "Copy the answers"
+       ],
+       "correct": 0,
+       "explain": "The same loop, from one neuron to the biggest chatbot.",
+       "skill": "How a neuron learns"
+      },
+      {
+       "type": "choice",
+       "prompt": "Training 98%, test 65%. What's wrong?",
+       "choices": [
+        "Overfitting",
+        "Underfitting",
+        "Nothing"
+       ],
+       "correct": 0,
+       "explain": "It memorized the training data.",
+       "skill": "Memorizing vs. learning"
+      },
+      {
+       "type": "truefalse",
+       "prompt": "A language model can state something false in a confident way.",
+       "isTrue": true,
+       "explain": "Likely isn't the same as true.",
+       "skill": "Why chatbots make things up"
+      }
+     ]
+    },
+    {
+     "id": "ai-projects-build",
+     "title": "Final build: a study helper",
+     "kind": "project",
+     "goal": "Build an AI that answers questions from your own notes and says so when it doesn't know.",
+     "needs": [
+      "A computer",
+      "Google Colab",
+      "10 or more sentences from your class notes"
+     ],
+     "minutes": 75,
+     "steps": [
+      {
+       "type": "read",
+       "title": "You're putting it all together",
+       "text": "This is RAG: search, a language model, and a test list. It's a real AI project you can show people."
+      },
+      {
+       "type": "task",
+       "id": "plan",
+       "title": "Write your one sentence",
+       "text": "Fill it in on paper or below: when I give it ___, it gives me ___, so that ___.",
+       "check": "One clear sentence."
+      },
+      {
+       "type": "task",
+       "id": "notebook",
+       "title": "Open a new notebook",
+       "text": "On your computer, open Google Colab and choose **New notebook**, like in the neuron build.",
+       "link": {
+        "title": "Open Google Colab",
+        "url": "https://colab.research.google.com"
+       },
+       "check": "You see an empty cell with a play button next to it."
+      },
+      {
+       "type": "task",
+       "id": "notes",
+       "title": "Add some notes",
+       "text": "Start with these five so you can check that everything works. Tap **Copy** here, then paste it into a new cell on your computer. If your phone and Mac use the same Apple Account, copying on one lets you paste on the other. You can also tap **Share** and AirDrop it.",
+       "code": "notes = [\n    \"Momentum is mass times velocity. Its unit is kg m/s.\",\n    \"Impulse is force times time. It equals the change in momentum.\",\n    \"Kinetic energy is one half times mass times velocity squared.\",\n    \"The derivative of x squared is 2x.\",\n    \"A critical point is where the derivative is zero or undefined.\",\n]\nprint(len(notes), \"notes\")",
+       "check": "5 notes."
+      },
+      {
+       "type": "task",
+       "id": "search",
+       "title": "Build the search",
+       "text": "This turns each note into numbers and finds the ones most like your question. It matches words, which is simpler than embeddings.",
+       "code": "from sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\n\nvectorizer = TfidfVectorizer(stop_words=\"english\")\nnote_numbers = vectorizer.fit_transform(notes)\n\ndef find_notes(question, how_many=2):\n    q = vectorizer.transform([question])\n    scores = cosine_similarity(q, note_numbers)[0]\n    best = scores.argsort()[::-1][:how_many]\n    return [notes[i] for i in best if scores[i] > 0]\n\nprint(find_notes(\"What is impulse?\"))",
+       "check": "It finds the note about impulse."
+      },
+      {
+       "type": "task",
+       "id": "answer",
+       "title": "Connect the language model",
+       "text": "The best notes go into the system prompt. If nothing matches, it says so instead of guessing. The first run downloads the model.",
+       "code": "from transformers import pipeline\n\nchatbot = pipeline(\"text-generation\",\n                   model=\"Qwen/Qwen2.5-0.5B-Instruct\")\n\ndef study_helper(question):\n    found = find_notes(question)\n    if not found:\n        return \"That isn't in my notes.\"\n    messages = [\n        {\"role\": \"system\", \"content\":\n            \"Answer in one or two sentences, using only these notes:\\n\"\n            + \"\\n\".join(found)},\n        {\"role\": \"user\", \"content\": question},\n    ]\n    result = chatbot(messages, max_new_tokens=100, do_sample=False)\n    return result[0][\"generated_text\"][-1][\"content\"]\n\nprint(study_helper(\"What is impulse?\"))\nprint(study_helper(\"Who painted the Mona Lisa?\"))",
+       "check": "A sentence about impulse, then: That isn't in my notes."
+      },
+      {
+       "type": "task",
+       "id": "test",
+       "title": "Test it",
+       "text": "Each test is a question and a word the answer must contain.",
+       "code": "tests = [\n    [\"What is momentum?\", \"velocity\"],\n    [\"What is impulse?\", \"force\"],\n    [\"What is the derivative of x squared?\", \"2x\"],\n    [\"What is a critical point?\", \"derivative\"],\n    [\"What is the capital of France?\", \"isn't in my notes\"],\n]\n\nright = 0\nfor question, must_say in tests:\n    answer = study_helper(question)\n    ok = must_say in answer\n    right = right + ok\n    print(\"OK \" if ok else \"BAD\", question, \"->\", answer)\nprint(\"Score:\", right, \"out of\", len(tests))",
+       "check": "A score. Expect about 4 or 5 out of 5."
+      },
+      {
+       "type": "task",
+       "id": "own",
+       "title": "Use your own notes",
+       "text": "Replace the notes with at least 10 sentences from a real class. Write 8 new tests, with 2 it should refuse. Run the search cell again too, because it has to learn the new notes.",
+       "check": "A score on your own notes."
+      },
+      {
+       "type": "task",
+       "id": "improve",
+       "title": "Improve one thing",
+       "text": "Pick one: change `how_many` to 3, reword the system prompt, or write clearer notes. Test again and compare.",
+       "check": "Two scores, and you know what caused the change."
+      },
+      {
+       "type": "task",
+       "id": "share",
+       "title": "Share it",
+       "text": "Write a short README in a text cell: what it does, how to run it, its score, and what it can't do. Use Colab's **Share** button to show someone.",
+       "check": "Someone else tried it, or you're ready to show it."
+      },
+      {
+       "type": "read",
+       "title": "What next?",
+       "text": "Ideas: a quiz maker, a photo sorter, a workout form checker, or a helper for your to-do list. You know how to start: one sentence, smallest version, test list."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

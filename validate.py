@@ -15,7 +15,11 @@ import sys
 
 COLORS = {"blue", "green", "orange", "purple", "teal", "pink"}
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".heic", ".gif", ".webp"}
-STEP_TYPES = ("read", "choice", "multi", "truefalse", "number", "blank", "free")
+STEP_TYPES = ("read", "choice", "multi", "truefalse", "number", "blank", "free", "video", "task")
+TEACHING = ("read", "video", "task")  # no answer to check
+LESSON_KINDS = ("lesson", "quiz", "diagnostic", "project")
+YOUTUBE_RE = re.compile(r"^https://(www\.|m\.)?(youtube\.com/(watch\?(.*&)?v=|shorts/|embed/|live/)|youtu\.be/)[A-Za-z0-9_-]{11}([?&#/].*)?$")
+VIDEO_FILE_RE = re.compile(r"^https://[^\s?#]+\.(mp4|m4v|mov|m3u8)([?#].*)?$", re.I)
 BASE_DIR = "."  # folder of the JSON file; image paths are relative to it
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 KHAN_PATH = re.compile(r"^https://www\.khanacademy\.org/(math|science|test-prep|computing|economics-finance-domain|humanities)/[a-z0-9-]+(/[a-z0-9-]+)*$")
@@ -59,6 +63,25 @@ def check_image(where, path):
         warn(where, f"image {path!r} is {os.path.getsize(full) // 1000} KB; keep images under ~1.5 MB (crop or shrink)")
 
 
+def check_extras(where, s):
+    """Fields any step can have: video, code, say, link."""
+    if "video" in s:
+        v = s["video"]
+        if not (isinstance(v, str) and (YOUTUBE_RE.match(v) or VIDEO_FILE_RE.match(v))):
+            err(where, "\"video\" must be a YouTube link or an https link ending in .mp4, .m4v, .mov or .m3u8")
+        if not is_text(s.get("videoTitle")) and not is_text(s.get("title")):
+            warn(where, "video has no \"videoTitle\"")
+    if "videoStart" in s and not (isinstance(s["videoStart"], int) and not isinstance(s["videoStart"], bool) and s["videoStart"] >= 0):
+        err(where, "\"videoStart\" must be a whole number of seconds")
+    for key in ("code", "say", "check", "videoTitle"):
+        if key in s and not is_text(s[key]):
+            err(where, f"\"{key}\" must be text")
+    if is_text(s.get("code")) and max(len(line) for line in s["code"].split("\n")) > 70:
+        warn(where, "a code line is over 70 characters; shorter lines are easier to read on a phone")
+    if "link" in s:
+        check_resources(where, [s["link"]])
+
+
 def gives_away(s):
     """True if the hint seems to contain the answer."""
     h = (s.get("hint") or "").lower()
@@ -81,16 +104,17 @@ def check_step(where, s, quiz=False, scored=False):
     if not isinstance(s, dict):
         return err(where, "step must be an object")
     t = s.get("type")
+    check_extras(where, s)
     if "hint" in s:
         if not is_text(s["hint"]):
             err(where, "\"hint\" must be text")
-        elif t == "read":
+        elif t in TEACHING:
             warn(where, "hints only show on questions, not read steps")
         elif gives_away(s):
             warn(where, "the hint seems to contain the answer; hints should nudge, not tell")
     if "skill" in s and not is_text(s["skill"]):
         err(where, "\"skill\" must be text, e.g. \"Mean Value Theorem\"")
-    if scored and t in STEP_TYPES and t != "read" and not is_text(s.get("skill")):
+    if scored and t in STEP_TYPES and t not in TEACHING and not is_text(s.get("skill")):
         warn(where, "questions in quizzes and diagnostics need a \"skill\" so the app can track weak spots")
     for key in ("image", "solutionImage"):
         if key in s:
@@ -100,10 +124,22 @@ def check_step(where, s, quiz=False, scored=False):
     if t == "read":
         if quiz:
             warn(where, "read step inside a quiz; quizzes are usually questions only")
-        if not is_text(s.get("text")) and "image" not in s:
-            err(where, "read step needs \"text\" or \"image\"")
+        if not any(k in s for k in ("image", "video", "code")) and not is_text(s.get("text")):
+            err(where, "read step needs \"text\", \"image\", \"video\" or \"code\"")
         elif is_text(s.get("text")) and len(s["text"].split()) > 250:
             warn(where, "read text is very long (over 250 words); it's a phone screen, consider splitting")
+        return
+    if t == "video":
+        if "video" not in s:
+            err(where, "video step needs \"video\" (a link)")
+        if quiz:
+            warn(where, "video step inside a quiz; quizzes are usually questions only")
+        return
+    if t == "task":
+        if not is_text(s.get("title")) and not is_text(s.get("text")):
+            err(where, "task needs \"title\" or \"text\"")
+        if not is_text(s.get("check")):
+            warn(where, "task has no \"check\" (what they should see when it worked)")
         return
     if t not in STEP_TYPES:
         return err(where, f"unknown type {t!r} (use {', '.join(STEP_TYPES)})")
@@ -242,8 +278,8 @@ def main(argv):
                 err(cw, f"id also used by {seen[cid]}")
             else:
                 seen[cid] = cw
-            if card.get("type") == "read":
-                err(cw, "fundamentals must be questions, not read steps")
+            if card.get("type") in TEACHING:
+                err(cw, "fundamentals must be questions, not read, video or task steps")
             else:
                 check_step(cw, card, quiz=True, scored=True)
             if card.get("type") == "free":
@@ -298,8 +334,14 @@ def main(argv):
             if "xp" in l and not (isinstance(l["xp"], int) and l["xp"] > 0):
                 err(lw, "\"xp\" must be a positive whole number")
             kind = l.get("kind", "lesson")
-            if kind not in ("lesson", "quiz", "diagnostic"):
-                err(lw, f"\"kind\" must be \"lesson\", \"quiz\" or \"diagnostic\", not {kind!r}")
+            if kind not in LESSON_KINDS:
+                err(lw, f"\"kind\" must be one of {', '.join(LESSON_KINDS)}, not {kind!r}")
+            if "pass" in l:
+                pw = l["pass"]
+                if not (isinstance(pw, int) and not isinstance(pw, bool) and 1 <= pw <= 100):
+                    err(lw, "\"pass\" must be a percent from 1 to 100")
+                elif kind != "quiz":
+                    warn(lw, "\"pass\" only works on a quiz")
             steps = l.get("steps")
             if not isinstance(steps, list) or not steps:
                 err(lw, "\"steps\" must be a non-empty list")
@@ -307,8 +349,27 @@ def main(argv):
             for si, s in enumerate(steps):
                 check_step(f"{lw} › step {si + 1}", s, quiz=(kind in ("quiz", "diagnostic")),
                            scored=(kind in ("quiz", "diagnostic")))
-            questions = [s for s in steps if isinstance(s, dict) and s.get("type") != "read"]
-            if not questions:
+            tasks = [s for s in steps if isinstance(s, dict) and s.get("type") == "task"]
+            questions = [s for s in steps if isinstance(s, dict) and s.get("type") not in TEACHING]
+            if kind == "project":
+                if not tasks:
+                    err(lw, "a project needs at least one \"task\" step")
+                if questions:
+                    warn(lw, "questions are not shown in a project; use read, video and task steps")
+                if not is_text(l.get("goal")):
+                    warn(lw, "project has no \"goal\" (one sentence: what they will build)")
+                if "needs" in l and not (isinstance(l["needs"], list) and all(is_text(n) for n in l["needs"])):
+                    err(lw, "\"needs\" must be a list of texts")
+                if "minutes" in l and not (isinstance(l["minutes"], int) and not isinstance(l["minutes"], bool) and l["minutes"] > 0):
+                    err(lw, "\"minutes\" must be a positive whole number")
+                ids = [t.get("id") for t in tasks]
+                if any(not (isinstance(i, str) and ID_RE.match(i)) for i in ids):
+                    err(lw, "every task needs an \"id\" (lowercase-with-dashes); its tick is saved by id")
+                elif len(set(ids)) != len(ids):
+                    err(lw, "two tasks in this project have the same \"id\"")
+            elif tasks:
+                err(lw, "\"task\" steps only show in a lesson with \"kind\": \"project\"")
+            elif not questions:
                 warn(lw, "no questions")
             if len(steps) > 40:
                 warn(lw, f"{len(steps)} steps is very long; consider splitting it into two lessons")
@@ -319,7 +380,7 @@ def main(argv):
                 continue
             k = l.get("kind", "lesson")
             for s in l.get("steps") or []:
-                if not isinstance(s, dict) or s.get("type") == "read":
+                if not isinstance(s, dict) or s.get("type") in TEACHING:
                     continue
                 sk = s.get("skill") if is_text(s.get("skill")) else (l.get("title") if k == "lesson" else None)
                 if sk:
